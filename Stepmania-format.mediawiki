@@ -5,5 +5,3 @@ StepMania format is based on .sm text files, which include metadata as well as a
 * Basic notes, holds and mines, STOPS and multiple BPM are supported
 * Lifts and Rolls are currently implemented as normal notes
 * No BGCHANGE, DifficultyMeter or RadarValue support
-
-[[Category:Song Formats]]
