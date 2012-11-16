@@ -4,5 +4,3 @@ See [http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=editor:txt_fi
 
 == Perfomous support status ==
 Performous supports BPM changes through 'B' notes. Multiplayer stuff ('P') is ignored.
-
-[[Category:Song Formats]]
