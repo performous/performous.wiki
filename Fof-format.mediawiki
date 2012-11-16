@@ -1,0 +1,22 @@
+Frets on Fire format is based on a .ini text file (containing metadata) and a MIDI file that contains the actual notes. The format supports multiple vocal/guitar/drum tracks and also lyrics.
+
+See [http://fretsonfire.wikidot.com/ here] for guides and tutorials.
+
+Midi explanation can be found in FoFiX wiki [http://code.google.com/p/fofix/wiki/MidiSectionsMappedOut here] as well as [http://code.google.com/p/fofix/wiki/SongINIInstructions INI documentation].
+
+== Perfomous support status ==
+Supports multiple vocal tracks as well as multiple guitar/drum tracks. Big Rock Endings, drum fills and solos are supported from version 0.6.0 onwards. Performous can use album.png / label.png cover images (used by FoF/FoFiX), but can also guess others (see [[Songs#Visuals|here]]).
+
+=== Supported INI values ===
+
+* name
+* artist
+* cover
+* background
+* video
+* video_start_time
+* preview_start_time
+
+See [http://code.google.com/p/fofix/wiki/SongINIInstructions FoFiX INI documentation] for descriptions.
+
+[[Category:Song Formats]]
