@@ -77,7 +77,7 @@ UltraStar format songs can be modified with a text editor (StepMania too) or wit
 
 It is recommended to use an existing song as a template when making a new one. With all formats, you need audio tracks (background with or without vocals and preferably a separate track for each instrument) in MP3 or other supported format and it is also good to have a cover image and a background video or image.
 
-Here is a list of tools that can aid in the creation of songs: [[Creation_tools]]
+Here is a list of tools that can aid in the creation of songs: [[Creation tools]]
 
 == Visuals ==
 Cover pictures, background images and music videos can be added in the way each format describes them. In addition, Performous can guess suitable files to use if the entries are missing or broken in the song metadata. This also allows you to simply drop media to the song folder so that it gets used without touching the songs themselves.
