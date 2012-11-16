@@ -1,0 +1,136 @@
+In addition to keyboard, you can also use instruments and dance pads for navigation.
+
+== Global shortcuts ==
+
+{{Key|F11}} or {{Key|Alt}} + {{Key|↵}}: Switch between window and full screen.
+
+{{Key|Pause}} or {{Key|Ctrl}} + {{Key|P}}: Pause audio.
+
+{{Key|Alt}} + {{Key|F4}}: Instantly exit Performous (you surely don't want to do it).
+
+{{Key|Esc}} or {{Key|Select}}: Exit a screen or a function.
+
+{{Key|Ctrl}} + {{Key|↑}}/{{Key|↓}}: Adjust volume.
+
+Some of the above keys might be unavailable in some situations, e.g. if needed for other functions.
+
+== Main menu ==
+
+{{Key|↑}}/{{Key|↓}}: Browse menu.
+
+{{Key|↵}} or {{Key|Start}}: Select menu option.
+
+== Practice screen ==
+
+The only inputs are your microphone and drums. Exit when you are done.
+
+== Configuration menu ==
+
+{{Key|↑}}/{{Key|↓}}: Browse configuration options.
+
+{{Key|←}}/{{Key|→}}: Modify the value (only numeric values for now).
+
+{{Key|Ctrl}} + {{Key|R}}: Restore factory/system setting for the value.
+
+{{Key|Ctrl}} + {{Key|S}}: Save the current settings to the user config file.
+
+{{Key|Ctrl}} + {{Key|Alt}} + {{Key|S}}: Save the current settings to the system config file (needs permissions).
+
+== Song selection ==
+
+{{Key|↵}} or {{Key|Start}}: Perform the song.
+
+{{Key|←}}/{{Key|→}}: Browse songs.
+
+{{Key|End}}: Display song hiscores.
+
+=== In normal mode ===
+
+{{Key|A}}{{Key|B}}{{Key|C}}...: Type ahead to find/filter songs ({{Key|Esc}} to clear).
+
+{{Key|↓}}/{{Key|↑}}: Change sort order.
+
+{{Key|PgDn}}/{{Key|PgUp}}: Jump in 10 song steps.
+
+{{Key|Ctrl}} + {{Key|R}}: Rescan and reload all songs.
+
+{{Key|↹}}: Reshuffle the songs.
+
+{{Key|F4}}: Jukebox mode.
+
+{{Key|F5}}/{{Key|F6}}/{{Key|F7}}/{{Key|F8}}: Add vocals/guitars/drums/dance to the filter. You can add just one of them or make combinations (green colour will show which ones are selected).
+
+=== In jukebox mode ===
+
+{{Key|↓}}/{{Key|↑}}: Seek in 5 second steps.
+
+{{Key|PgDn}}/{{Key|PgUp}}: Seek in 30 second steps.
+
+== Performing ==
+
+{{Key|↵}}: Skip over intrumental breaks (when singing only).
+
+{{Key|Ctrl}} + {{Key|S}}: Toggle synthesizer mode.
+
+{{Key|Ctrl}} + {{Key|F1}}/{{Key|F2}}: Adjust A/V delay (when the notes cross the black line).
+
+{{Key|Ctrl}} + {{Key|F3}}/{{Key|F4}}: Adjust audio round-trip latency (easier with the synth mode enabled).
+
+{{Key|Ctrl}} + {{Key|F5}}/{{Key|F6}}: Adjust controller delay.
+
+{{Key|Ctrl}} + {{Key|A}}: Toggle webcam background.
+
+{{Key|Ctrl}} + {{Key|K}}: Karaoke mode (disable scoring and note display).
+
+{{Key|Ctrl}} + {{Key|W}}: Performance mode (disable player's pitch display).
+
+{{Key|Ctrl}} + {{Key|R}}: Reload song file.
+
+{{Key|Ctrl}} + {{Key|Home}}: Seek to the beginning.
+
+{{Key|Ctrl}} + {{Key|←}}/{{Key|→}}: Seek in 5 second steps.
+
+{{Key|Ctrl}}+{{Key|v}} or {{Key|Ctrl}}+{{Key|Shift}}+{{Key|v}}: Mute or enable vocals track when it is possible (when a vocals.ogg file exist; see [[Real karaoke]] documentation).
+
+=== Keyboard as guitar controller ===
+
+'''Note:''' Many keyboards don't allow pressing multiple keys simultaneously e.g. {{Key|F1}}+{{Key|F2}}+{{Key|↵}}, so if you feel you're hits are not registered, try using Right Shift instead of Enter, or switch to numbers. The letter keys are for left-handed mode and the alternative letters for different keyboard layouts.
+
+{{Key|F1}}/{{Key|1}}/{{Key|z}}/{{Key|w}}/{{Key|y}}: Fret (<span style="color:#0f0;">⚫</span>)
+
+{{Key|F2}}/{{Key|2}}/{{Key|x}}: Fret (<span style="color:#f00;">⚫</span>)
+
+{{Key|F3}}/{{Key|3}}/{{Key|c}}: Fret (<span style="color:#ff0;">⚫</span>)
+
+{{Key|F4}}/{{Key|4}}/{{Key|v}}: Fret (<span style="color:#00f;">⚫</span>)
+
+{{Key|F5}}/{{Key|5}}/{{Key|b}}: Fret (<span style="color:#f80;">⚫</span>)
+
+{{Key|↵}}/{{Key|Right Shift}}: Pick
+
+{{Key|Backspace}}: Whammy bar
+
+{{Key|F6}}/{{Key|6}}/{{Key|n}}: Activate GodMode
+
+=== Keyboard as drumkit controller ===
+
+{{Key|U}}: Drum pad (<span style="color:#f00;">⚫</span>)
+
+{{Key|I}}: Drum pad (<span style="color:#ff0;">⚫</span>)
+
+{{Key|O}}: Drum pad (<span style="color:#00f;">⚫</span>)
+
+{{Key|P}}: Drum pad (<span style="color:#0f0;">⚫</span>)
+
+{{Key|Space}}: Kick (<span style="color:#f80;">⚫</span>)
+
+=== Keyboard as dance pad ===
+
+Use arrows or numpad.
+
+=== Note about keyboard instruments ===
+You'll probably need to use the regular ''QWERTY''-layout for some of the keys to work / make sense.
+
+== PC Laptop ==
+=== Note for users that use PC Laptop ===
+If your Return key doesn't work, try starting Performous with NumLock off.
