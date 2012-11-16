@@ -1,0 +1,36 @@
+Composer is a song editor for creating (and converting) notes for music games in various formats. It attempts to make the process easy by automating as much as possible while providing a simple and attractive interface to do the remaining manual work. [http://performous.org/composer See the webpage for full introduction.]
+
+== Download ==
+You can access binaries through the [http://performous.org/download downloads page].
+
+== Building and installing from source ==
+
+=== Dependencies ===
+* CMake (build tool)
+* Qt 4.7 (QtCore, QtGui, QtXml, Phonon)
+* FFmpeg libs (AVFormat)
+
+=== Obtaining source code ===
+# ''Preferred:'' <code>git clone git://git.performous.org/gitroot/performous/editor</code>
+# or download a release tarball from [http://sourceforge.net/projects/performous/files/editor/ SourceForge.net]
+
+=== Building ===
+Use the regular CMake workflow:
+
+  mkdir editor/build
+  cd editor/build
+  cmake ../
+  make
+  ./composer
+
+== Usage ==
+You can find help by pressing F1-key inside the application or by accessing its Help-menu.
+
+== Troubleshooting ==
+* I get a crash on Mac OSX.
+** We are working on it. Feel free to help though.
+* Synthesizer sounds distorted / doesn't work.
+** The audio library used (Phonon) is not well suited for this and the implementation is rather hacky. This will be fixed by dropping Phonon. In the meantime, make sure you are not using some broken phonon-backend, i.e. vlc seems to be horrible, whereas xine adequete and gstreamer the best.
+
+== Support ==
+Composer is supported through the same channels that Performous is, [[Main_Page#Support|see main page for links]].
