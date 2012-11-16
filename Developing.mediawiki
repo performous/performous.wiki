@@ -9,7 +9,7 @@ Use [[Git Help|Git]] to get the latest development version:
  git clone git://git.performous.org/gitroot/performous/performous
 You'll need a Git client, the command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
 
-Then install the dependencies and follow the compilation instructions '''[[Building_and_installing_from_source|here]]'''.
+Then install the dependencies and follow the compilation instructions '''[[Building and installing from source|here]]'''.
 
 === Steps for submitting a patch ===
 
