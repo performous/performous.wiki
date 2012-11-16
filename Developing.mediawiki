@@ -17,10 +17,10 @@ We prefer everyone using Git from the start instead of sending patches etc. This
 
 # Register to [http://sourceforge.net/ SourceForge.net] and tell your username in IRC (see above) so that you can be given access to the version control system.
 # Install Git.
-# Clone Performous repository (see [[#Obtain latest code|above]]).
-# Setup Git with your name, email and SourceForge username and get familiar with the basics (see [[Git_Help]]).
-# Commit your changes. If you have several different things, make a separate commit for each ([[Git_Help]]).
-# Push your changes to the official repository ([[Git_Help]]).
+# Clone Performous repository (see [[Developing#Obtain latest code|above]]).
+# Setup Git with your name, email and SourceForge username and get familiar with the basics (see [[Git Help]]).
+# Commit your changes. If you have several different things, make a separate commit for each ([[Git Help]]).
+# Push your changes to the official repository ([[Git Help]]).
 
 '''Don't be afraid to ask for help if you get stuck or something is unclear!'''
 
