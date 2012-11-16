@@ -1,6 +1,6 @@
 '''Note:''' While these versions contain new features and/or bug fixes compared to the official releases, they are works-in-progress. Our bleeding edge code is generally quite stable, but sometimes new problems arise. These builds are provided so you can help us find those bugs so that we can squeeze them.
 
-See [[Main_Page#Support|the support section]] for info on how to contact us with problems.
+See [[Home#Support|the support section]] for info on how to contact us with problems.
 
 == Windows testing versions ==
 We have an [http://aave.performous.org/ci automated build system] that compiles the code straight from git every night. These builds also include binaries for performous-tools (most notably ss_extract). You are warned though - they haven't been tested at all.
