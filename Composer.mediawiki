@@ -33,4 +33,4 @@ You can find help by pressing F1-key inside the application or by accessing its 
 ** The audio library used (Phonon) is not well suited for this and the implementation is rather hacky. This will be fixed by dropping Phonon. In the meantime, make sure you are not using some broken phonon-backend, i.e. vlc seems to be horrible, whereas xine adequete and gstreamer the best.
 
 == Support ==
-Composer is supported through the same channels that Performous is, [[Main_Page#Support|see main page for links]].
+Composer is supported through the same channels that Performous is, [[Home#Support|see main page for links]].
