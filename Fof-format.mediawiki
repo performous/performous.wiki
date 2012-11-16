@@ -18,5 +18,3 @@ Supports multiple vocal tracks as well as multiple guitar/drum tracks. Big Rock 
 * preview_start_time
 
 See [http://code.google.com/p/fofix/wiki/SongINIInstructions FoFiX INI documentation] for descriptions.
-
-[[Category:Song Formats]]
