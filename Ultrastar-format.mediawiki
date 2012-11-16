@@ -1,0 +1,8 @@
+Ultrastar format is based on .txt text files.
+
+See [http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=editor:txt_file here] or [http://www.ultrastarstuff.com/html/tutorialtxtfile.html here] for documentation and [http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=tools:creation here] for links to different editors and tools.
+
+== Perfomous support status ==
+Performous supports BPM changes through 'B' notes. Multiplayer stuff ('P') is ignored.
+
+[[Category:Song Formats]]
