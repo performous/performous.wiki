@@ -96,15 +96,15 @@ The only inputs are your microphone and drums. Exit when you are done.
 
 '''Note:''' Many keyboards don't allow pressing multiple keys simultaneously e.g. {{Key|F1}}+{{Key|F2}}+{{Key|↵}}, so if you feel you're hits are not registered, try using Right Shift instead of Enter, or switch to numbers. The letter keys are for left-handed mode and the alternative letters for different keyboard layouts.
 
-{{Key|F1}}/{{Key|1}}/{{Key|z}}/{{Key|w}}/{{Key|y}}: Fret (<span style="color:#0f0;">⚫</span>)
+{{Key|F1}}/{{Key|1}}/{{Key|z}}/{{Key|w}}/{{Key|y}}: Fret (<font color="#0f0">⚫</font>)
 
-{{Key|F2}}/{{Key|2}}/{{Key|x}}: Fret (<span style="color:#f00;">⚫</span>)
+{{Key|F2}}/{{Key|2}}/{{Key|x}}: Fret (<font color="#f00">⚫</font>)
 
-{{Key|F3}}/{{Key|3}}/{{Key|c}}: Fret (<span style="color:#ff0;">⚫</span>)
+{{Key|F3}}/{{Key|3}}/{{Key|c}}: Fret (<font color="#ff0">⚫</font>)
 
-{{Key|F4}}/{{Key|4}}/{{Key|v}}: Fret (<span style="color:#00f;">⚫</span>)
+{{Key|F4}}/{{Key|4}}/{{Key|v}}: Fret (<font color="#00f">⚫</font>)
 
-{{Key|F5}}/{{Key|5}}/{{Key|b}}: Fret (<span style="color:#f80;">⚫</span>)
+{{Key|F5}}/{{Key|5}}/{{Key|b}}: Fret (<font color="#f80">⚫</font>)
 
 {{Key|↵}}/{{Key|Right Shift}}: Pick
 
@@ -114,15 +114,15 @@ The only inputs are your microphone and drums. Exit when you are done.
 
 === Keyboard as drumkit controller ===
 
-{{Key|U}}: Drum pad (<span style="color:#f00;">⚫</span>)
+{{Key|U}}: Drum pad (<font color="#f00">⚫</font>)
 
-{{Key|I}}: Drum pad (<span style="color:#ff0;">⚫</span>)
+{{Key|I}}: Drum pad (<font color="#ff0">⚫</font>)
 
-{{Key|O}}: Drum pad (<span style="color:#00f;">⚫</span>)
+{{Key|O}}: Drum pad (<font color="#00f">⚫</font>)
 
-{{Key|P}}: Drum pad (<span style="color:#0f0;">⚫</span>)
+{{Key|P}}: Drum pad (<font color="#0f0">⚫</font>)
 
-{{Key|Space}}: Kick (<span style="color:#f80;">⚫</span>)
+{{Key|Space}}: Kick (<font color="#f80">⚫</font>)
 
 === Keyboard as dance pad ===
 
