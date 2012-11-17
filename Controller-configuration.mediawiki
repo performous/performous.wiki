@@ -1,7 +1,7 @@
 Performous supports and autodetects guitars and drumkits from Guitar Hero and Rock Band and also some generic dance pads. For help on configuring microphones, see [[Audio Configuration]].
 
 == General notes ==
-* Guitar Hero World Tour guitar/drums cannot be differentiated automatically, so if Performous detects them wrong, use [[Controller_Configuration#Forcing_instrument_type|instrument type forcing.]]
+* Guitar Hero World Tour guitar/drums cannot be differentiated automatically, so if Performous detects them wrong, use [[Controller Configuration#Forcing instrument type|instrument type forcing.]]
 * Linux kernel driver doesn't allow detecting the tilt sensor from Guitar Hero guitars.
 * Ensure that CONFIG_INPUT_JOYSTICK=y if you've compiled your kernel from source.
 
