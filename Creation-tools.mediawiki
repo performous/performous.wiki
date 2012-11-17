@@ -1,0 +1,44 @@
+The following are tools that can be used to create or edit the music files that Performous uses.
+
+
+'''Karaoke'''
+* Composer [http://performous.org/composer]
+** OS: Linux and Windows
+** License: GPL3
+** Source available: Yes
+
+
+* Karaoke Lyrics Editor [http://www.karlyriceditor.com/]
+** OS: Linux and Windows
+** License: GPL3
+** Source available: Yes
+
+
+* FoF Lyric Converter [http://www.fretsonfire.net/forums/viewtopic.php?t=31765&f=11]
+** OS: Windows, MacOS and Linux* (*Functions properly wine)
+** License: Unknown
+** Source available: No
+
+
+* YASS [http://www.yass-along.com/]
+** OS: Linux, Windows, MacOS (32 bit only)
+** License: Unknown
+** Source available: No
+
+
+* UltraTools [http://www.ultratools.org/] [http://sourceforge.net/projects/ultratools/]
+** OS: Windows
+** License: GPL3
+** Source available: Yes
+
+
+'''Guitar, Bass and Drums'''
+* Editor on Fire [http://code.google.com/p/editor-on-fire/] [http://www.t3-i.com/eof.htm]
+** OS: Linux, Windows and MacOS
+** License: BSD
+** Source available: Yes
+
+
+== External links ==
+* [http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=tools:creation UltraStar Deluxe wiki page for song creation tools]
+* [http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=tools:conversion UltraStar Deluxe wiki page for song conversion tools]
