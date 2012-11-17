@@ -1,0 +1,22 @@
+== Project links ==
+* [http://performous.org/ Homepage]
+* [http://sourceforge.net/projects/performous/ SF.net project page]
+* [http://www.ohloh.net/projects/performous Ohloh.net]
+* [http://www.facebook.com/performous Facebook]
+* [http://performous.org/awstats/awstats.pl Homepage stats]
+
+== Competitors ==
+=== Singing games ===
+* [http://ultrastar.sourceforge.net/ UltraStar]
+* [http://ultrastardx.sourceforge.net/ UltraStar Deluxe]
+* [http://singthegame.com/ SingSong]
+* [http://www.canta-game.org/ Canta]
+* [http://www.karaokeparty.com/ KaraokeParty]
+=== Guitar/Drum games ===
+* [http://fretsonfire.sourceforge.net/ Frets on Fire]
+* [http://code.google.com/p/fofix/ FoFiX]
+* [http://www.jamlegend.com/ JamLegend]
+* [http://members.multimania.co.uk/bbhood/session/session.html Session Stream]
+=== Dance games ===
+* [http://www.stepmania.com/ StepMania]
+* [http://icculus.org/pyddr/ pydance]
