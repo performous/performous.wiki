@@ -1,4 +1,3 @@
-[[Category:Translation]]
 '''This page is in a draft state'''
 
 {{Translation:TranslationInfo|Status=active|LANG=sv|PERCENT=98|STRINGS=183 / 185|FUZZY=0|NOTRANS=2|Updated=2010-10-24|Contact=[[User:Scientica|scientica]] (Swedish native speaker)}}
