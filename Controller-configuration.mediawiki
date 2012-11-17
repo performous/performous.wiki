@@ -1,7 +1,7 @@
 Performous supports and autodetects guitars and drumkits from Guitar Hero and Rock Band and also some generic dance pads. For help on configuring microphones, see [[Audio Configuration]].
 
 == General notes ==
-* Guitar Hero World Tour guitar/drums cannot be differentiated automatically, so if Performous detects them wrong, use [[Controller Configuration#Forcing instrument type|instrument type forcing.]]
+* Guitar Hero World Tour guitar/drums cannot be differentiated automatically, so if Performous detects them wrong, use [[Controller Configuration#wiki-Forcing_instrument_type|instrument type forcing.]]
 * Linux kernel driver doesn't allow detecting the tilt sensor from Guitar Hero guitars.
 * Ensure that CONFIG_INPUT_JOYSTICK=y if you've compiled your kernel from source.
 
@@ -65,7 +65,7 @@ We are happy to add new mappings and auto-detections to controllers. Follow thes
 # Check if one of the existing mappings work, e.g. for a dance pad, try forcing each of the available DANCEPAD_* values in turn.
 # If that didn't work, launch Performous with parameter <code>--jstest</code> and identify the button/axis IDs (printed on the console, the black window is there to be able to capture the events) of your controller. That means writing down what button you just pressed together with the corresponding line printed to the console (containing the IDs).
 # The name of the controller is also required (as reported to Performous), so check the terminal output (near beginning) and look for a line starting with "SDL joystick:".
-# See if you can make your instrument work by adding an entry (or modifying an existing one) to the <code>controllers.xml</code> as described above in the [[Controller Configuration#Changing mappings|Changing mappings]] section.
+# See if you can make your instrument work by adding an entry (or modifying an existing one) to the <code>controllers.xml</code> as described above in the [[Controller Configuration#wiki-Changing_mappings|Changing mappings]] section.
 # The final step is to come to [irc://irc.freenode.net/performous IRC] with all that information and if there is no problems, we add it to the next release.
 # If axis configuration is needed and you feel adventurous, you can also try mapping them yourself - the code is in joystick.cc.
 
@@ -289,7 +289,7 @@ Band Hero
 | 0b43:0003
 | {{OK}} (>=0.5.2)
 | [[User:Lordheavy|Lordheavy]]
-| <ref>[[Controller Configuration#PS2 Dance Pad with the EMS usb2 adapter]]</ref>
+| <ref>[[Controller Configuration#wiki-PS2_Dance_Pad_with_the_EMS_usb2_adapter]]</ref>
 |-
 | PC / PS2
 | -
@@ -305,7 +305,7 @@ Band Hero
 | 0926:2526
 | {{OK}} (>=0.5.1)
 | [[User:Esver|Esver]]
-| <ref>[[Controller Configuration#Wii Dance Pad with the 3 in 1 Magic Joy Box adapter]]</ref>
+| <ref>[[Controller Configuration#wiki-Wii_Dance_Pad_with_the_3_in_1_Magic_Joy_Box_adapter]]</ref>
 |-
 |}
 
