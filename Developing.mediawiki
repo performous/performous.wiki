@@ -13,7 +13,7 @@ Then install the dependencies and follow the compilation instructions '''[[Build
 
 === Steps for submitting a patch ===
 
-We prefer everyone using Git from the start instead of sending patches etc. This allows easier future maintaining and automatic author tracking.
+We prefer everyone using Git from the start instead of sending patches etc. This allows easier future maintaining and automatic author tracking, not to mention that we'd like you to stay with the project and make further improvements :)
 
 # Get the latest code (see above), then make and commit your changes locally.
 ## Each new feature must be done as a separate branch: git checkout -b myfeature
