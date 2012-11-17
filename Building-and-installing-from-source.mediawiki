@@ -14,18 +14,19 @@ If you happen to be running one of these, please start by installing the followi
 
 === Debian (testing/unstable) and Ubuntu ===
 
- sudo aptitude install git-core cmake build-essential gettext help2man \
-   libglew1.5-dev libsdl1.2-dev libcairo2-dev librsvg2-dev libboost1.40-all-dev \
+ sudo apt-get install git-core cmake build-essential gettext help2man \
+   libglew-dev libsdl1.2-dev libcairo2-dev librsvg2-dev libboost-all-dev \
    libavcodec-dev libavformat-dev libswscale-dev libpng-dev libjpeg-dev \
-   libsamplerate0-dev libxml++2.6-dev portaudio19-dev
+   libsamplerate0-dev libxml++2.6-dev portaudio19-dev \
+   libopencv-dev libportmidi-dev
 
 Instead of the previous, you can do:
  
- sudo aptitude build-dep performous
+ sudo apt-get build-dep performous
 
-which installs all the build dependencies for the version in the repositories. It might not be completely accurate for git version, but should get you pretty far. Obviously you can use apt-get instead of aptitude if you wish.
+which installs all the build dependencies for the version in the repositories. It might not be completely accurate for git version, but should get you pretty far.
 
-For optional ''midi drum support'' you also need the package <code>libportmidi-dev</code>. For ''webcam support'', <code>libcv-dev</code> and <code>libhighgui-dev</code>. If you are packaging Performous, these should be included.
+Packages <code>libopencv-dev</code> and <code>libportmidi-dev</code> are optional and can be left out if no webcam support or MIDI drum support is wanted.
 
 === Gentoo ===
 
