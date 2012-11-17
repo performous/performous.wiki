@@ -1,8 +1,7 @@
-[[CATEGORY:Translation]]
 '''This page is in a draft state'''
 (some of these sections should perhaps be moved to their own pages?)
 
-'''Note:''' The [[#Overview|Overview]] section below is automatically generated with the translation_wiki_helper.sh script in performous git tree, tools/scripts-directory. So instead of directly modifying the table, you should update it by running the script and copy-pasting the output here. Notes and other data are put to lang/TRANSLATORS-file. (This only applies to the overview section, rest of the page can be modified freely.)
+'''Note:''' The [[Translation#Overview|Overview]] section below is automatically generated with the translation_wiki_helper.sh script in performous git tree, tools/scripts-directory. So instead of directly modifying the table, you should update it by running the script and copy-pasting the output here. Notes and other data are put to lang/TRANSLATORS-file. (This only applies to the overview section, rest of the page can be modified freely.)
 
 = Overview =
 
