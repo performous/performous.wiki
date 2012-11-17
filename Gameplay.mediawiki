@@ -68,4 +68,4 @@ Picking or drumming incorrectly will reduce your points, but the score cannot go
 
 = Dancing =
 
-Dancing shares likeness to the instrument gameplay: [[Gameplay#Joining|joining]] is done similarly, the goal is once again to hit the scrolling notes with as good accuracy as possible and even streak is counted. One exception is the addition of mines, which should not be hit as they reduce points. Also, unlike with instruments, false hits won't penalize you with negative points. The maximum score is again 10000.
+Dancing shares likeness to the instrument gameplay: [[Gameplay#wiki-Joining|joining]] is done similarly, the goal is once again to hit the scrolling notes with as good accuracy as possible and even streak is counted. One exception is the addition of mines, which should not be hit as they reduce points. Also, unlike with instruments, false hits won't penalize you with negative points. The maximum score is again 10000.
