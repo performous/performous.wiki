@@ -79,7 +79,7 @@ Also, it has been reported that the latest Windows 7 Intel driver update fixed t
 === Windows 7 RC 32bit ===
 
 * Status: Goldish (a little higher latencies, but configurable to fit)
-* Hardware same as [[Video Configurations#Aave]]
+* Hardware same as [[Video Configurations#wiki-Aave]]
 * Performous: OLD
 
 === Windows XP ===
