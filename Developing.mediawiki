@@ -5,8 +5,8 @@ Anyone is welcome to participate in the development of Performous!
 Most development discussion happens on [irc://irc.freenode.net/performous #performous] on Freenode, so you'd better come there. If you are not familiar with IRC, you can use [http://webchat.freenode.net/?channels=#performous webchat].
 
 === Obtain latest code ===
-Use [[Git Help|Git]] to get the latest development version:
- git clone git://git.performous.org/gitroot/performous/performous
+Use [[Git Help|Git]] to get the latest development version from the public read-only URL:
+ git clone git://github.com/performous/performous.git
 You'll need a Git client, the command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
 
 Then install the dependencies and follow the compilation instructions '''[[Building and installing from source|here]]'''.
@@ -15,12 +15,17 @@ Then install the dependencies and follow the compilation instructions '''[[Build
 
 We prefer everyone using Git from the start instead of sending patches etc. This allows easier future maintaining and automatic author tracking.
 
-# Register to [http://sourceforge.net/ SourceForge.net] and tell your username in IRC (see above) so that you can be given access to the version control system.
-# Install Git.
-# Clone Performous repository (see [[Developing#wiki-Obtain_latest_code|above]]).
-# Setup Git with your name, email and SourceForge username and get familiar with the basics (see [[Git Help]]).
-# Commit your changes. If you have several different things, make a separate commit for each ([[Git Help]]).
-# Push your changes to the official repository ([[Git Help]]).
+# Get the latest code (see [[Developing#wiki-Obtain_latest_code|above]]) and commit your changes locally.
+## Each new feature must be done as a separate branch: git checkout -b myfeature
+## Trivial bugfixes can be done directly to master branch but every bugfix and change should be done as a separate git commit.
+# Register to [https://guthub.com/ Github] and tell your username in IRC (see above) so that you can be given write access there.
+# Setup Git with your name, email and Github keys, and get familiar with the basics (see [[Git Help]]).
+# Use developer-only read/write URL: git remote set-url origin git@github.com:performous/performous.git
+# Push your changes to official repository:
+## If you made a new branch: git push origin myfeature --set-upstream
+## If you made changes to existing branch: git push
+## You may have to git pull and merge any changes that other developers may have done after you last pulled before you are able to push.
+# Most of the above steps only need to be once. Normal development consists mainly of pulling, pushing and making commits.
 
 '''Don't be afraid to ask for help if you get stuck or something is unclear!'''
 
