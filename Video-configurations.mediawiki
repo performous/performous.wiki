@@ -1,0 +1,98 @@
+This page aim to provide working/non-working configurations. Please provide as much as you can.
+
+== Linux ==
+
+=== [[User:Yoda|Yoda]] - configuration 1 ===
+
+* Status: Gold (no problem at all)
+* CPU: Intel(R) Core(TM)2 Quad CPU Q6600 @ 2.40GHz
+* GPU: nVidia Corporation G94 [GeForce 9600 GT]
+* Distribution: Gentoo Linux ~amd64 (up-to-date)
+* Desktop: KDE 4.4.3 with compositing
+* Graphics Driver: nVidia 195.36.24 (with X.Org server 1.8.1)
+
+=== [[User:Yoda|Yoda]] - configuration 2 ===
+
+* Status: Bronze (working but very slowly)
+* CPU: Intel(R) Core(TM)2 CPU 6300 @ 1.86GHz
+* GPU: ATI Technologies Inc RV516 [Radeon X1300/X1550 Series]
+* Distribution: Gentoo Linux ~amd64 (up-to-date)
+* Desktop: KDE 4.4.3 without compositing
+* Graphics Driver: xf86-video-ati 6.13.0 (with X.Org server 1.8.1)
+
+=== [[User:Yoda|Yoda]] - configuration 3 (DELL INSPIRON mini10)===
+
+* Status: Silver (working but slow when multiple ogg/mp3 audio track)
+* CPU: Intel(R) Atom(TM) CPU N270 @ 1.60GHz
+* GPU: Intel Corporation Mobile 945GME Express Integrated Graphics Controller (rev 03)
+* Distribution: Ubuntu 10.04 LTS x86 (up-to-date)
+* Desktop: Gnome 2.30.0 with compositing (Compiz)
+* Graphics Driver: xf86-video-intel 2.9.1 (with X.Org server 1.7.6)
+
+=== [[User:Aave|Aave]] ===
+
+* Status: Gold (no problem at all)
+* CPU: Intel(R) Core(TM)2 CPU T7200 @ 2.00GHz
+* GPU: ATI Mobility Radeon X1600 (R530, 256Mb)
+* Distribution: Ubuntu 10.04 Lucid Lynx 32bit (also tested with karmic and jaunty)
+* Desktop: Gnome 2.30.0 with compositing (Compiz)
+* X.org server: 1.8.1
+* Graphics Driver: xf86-video-ati 6.13.x (no KMS, kernel 2.6.32-22)
+* Graphics Driver2: Gallium 0.4 on RV530 (slower due to requiring KMS, but playable, kernel 2.6.34)
+* Performous: OLD
+
+=== ProphY ===
+
+* Status: Gold (no problem at all)
+* CPU: AMD Athlon 5050e @ 2.60 Ghz
+* GPU: nVidia Corporation G96 [GeForce 9500 GT]
+* Distribution: Arch Linux (AUR-Build)
+* Desktop: KDE 4.4.4 with compositing
+* Graphics Driver: nVidia 195.36.15 (with X.Org server 1.7.6)
+* Performous: OLD
+
+=== Lebkoungcity - configuration 1 ===
+
+* Status: Gold (no problem at all)
+* CPU: AMD Athlon(tm) II X2 260 Processor @ 3,2 GHz
+* GPU: nVidia Corporation GT200 [GeForce 210]
+* Distribution: Gentoo Linux amd64 (up-to-date)
+* Desktop: KDE 4.7.4 with compositing
+* Graphics Driver: x11-drivers/nvidia-drivers-290.10 (with X.Org server 1.11.2-r2)
+* Performous: 0.6.1+ (gentoo-overlay othi: games-arcade/performous-9999) 2012-01-31
+
+=== Lebkoungcity - configuration 2 (IBM ThinkPad R40) ===
+
+* Status: Garbage (FATAL ERROR: OpenGL 2.1 is required but not available)
+* CPU: Intel(R) Pentium(R) M processor @ 1,4 GHz
+* GPU: ATI Technologies Inc Radeon Mobility M7 LW [Radeon Mobility 7500]
+* Distribution: Gentoo Linux x86 (up-to-date)
+* Desktop: KDE 4.7.4 with compositing
+* Graphics Driver: x11-drivers/xf86-video-ati-6.14.3 (with X.Org server 1.11.2-r2)
+* Performous: 0.6.1+ (gentoo-overlay othi: games-arcade/performous-9999) 2012-01-31
+
+== Windows ==
+
+We (the Performous dev team) have been able to determine that the Intel graphics cards' Windows drivers is faulty (it doesn't support one of our OpenGL commands). We haven't yet pin-pointed the trouble-maker exactly, but the bleeding-edge development version has more debug output in hopes of doing that. However, a testing binary/installer is waiting for our Windows packager to appear.
+Also, it has been reported that the latest Windows 7 Intel driver update fixed the issue (latest Intel Windows XP drivers are not known to fix the problem).
+
+=== Windows 7 RC 32bit ===
+
+* Status: Goldish (a little higher latencies, but configurable to fit)
+* Hardware same as [[Video Configurations#Aave]]
+* Performous: OLD
+
+=== Windows XP ===
+* Status: Gold
+* CPU: dual core
+* GPU: nVidia GeForce 8800 GTS
+
+=== Dan ===
+*Staus: N/A (White screen)
+*CPU: Pentium 4, 2.66 GHz
+*GPU: Intel 845G
+*Distribution: Windows XP, SP3
+*Desktop: Dell Dimension 2400
+*Graphics Driver: v. 6.14.10.4342
+
+== Mac OSX ==
