@@ -253,7 +253,7 @@ Band Hero
 | -
 | {{OK}} (>=0.5.1)
 | [[User:Esver|Esver]]
-| <ref>[[Wii_Linux_Controller]]</ref><ref>It's a Bluetooth controller, you need Bluetooth activated on you computer</ref>
+| <ref>[[Wii Linux Controller]]</ref><ref>It's a Bluetooth controller, you need Bluetooth activated on you computer</ref>
 |-
 | Wii
 | RockBand
