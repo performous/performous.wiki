@@ -16,6 +16,6 @@ This page lists problems and possible solutions to issues that are not clearly r
 * Run the game from console with verbose output.
 ** <code>performous --log .*/.*</code> will spam even low priority info from all subsystems.
 * Get a backtrace from a crash.
-** If possible, install a debug version of performous and use a debugger (such as gdb) to get a stack trace of the crash. If you don't know what to do with it, send it to the developers - for them it is great help. Also, if you need assistance, feel free to ask for it through our [[Main_Page#Support|support channels]].
+** If possible, install a debug version of performous and use a debugger (such as gdb) to get a stack trace of the crash. If you don't know what to do with it, send it to the developers - for them it is great help. Also, if you need assistance, feel free to ask for it through our [[Home#Support|support channels]].
 * Check the [http://sourceforge.net/projects/performous/forums/forum/871563 forums]
 ** Although a lot of people ask questions through [irc://irc.freenode.net/performous IRC], your problem might have an answer at the support forums.
