@@ -289,7 +289,7 @@ Band Hero
 | 0b43:0003
 | {{OK}} (>=0.5.2)
 | [[User:Lordheavy|Lordheavy]]
-| <ref>[[Controller Configuration#PS2_Dance_Pad_with_the_EMS_usb2_adapter]]</ref>
+| <ref>[[Controller Configuration#PS2 Dance Pad with the EMS usb2 adapter]]</ref>
 |-
 | PC / PS2
 | -
@@ -305,7 +305,7 @@ Band Hero
 | 0926:2526
 | {{OK}} (>=0.5.1)
 | [[User:Esver|Esver]]
-| <ref>[[Controller Configuration#Wii_Dance_Pad_with_the_3_in_1_Magic_Joy_Box_adapter]]</ref>
+| <ref>[[Controller Configuration#Wii Dance Pad with the 3 in 1 Magic Joy Box adapter]]</ref>
 |-
 |}
 
