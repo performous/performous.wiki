@@ -1,4 +1,4 @@
-This page lists problems and possible solutions to issues that are not clearly related to anything or are otherwise worth promoting in a general sense. For e.g. audio troubleshooting or controller configuration help, see their respective wiki pages. The [[Home#Documentation|front page]] has a list. There are also some general debugging info here.
+This page lists problems and possible solutions to issues that are not clearly related to anything or are otherwise worth promoting in a general sense. For e.g. audio troubleshooting or controller configuration help, see their respective wiki pages. The [[Home#wiki-Documentation|front page]] has a list. There are also some general debugging info here.
 
 == Problems ==
 * Everything seems to work properly, but as soon as I try to start a song, the game crashes.
