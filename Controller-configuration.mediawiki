@@ -24,6 +24,7 @@ From 0.6.0 version onwards, it is possible to change the button mappings of the 
 #* If Performous didn't auto-detect the instrument in step 1, add a new controller entry with a regexp matching your instruments name.
 #* Note that you don't need to have all the entries in there, you can just delete the ones that don't need modifications and the defaults from the master controllers.xml are used.
 
+
 == Forcing instrument type ==
 As described in the previous section, it is possible to add new auto-detections or modify the existing ones. Alternatively, you can force Performous to detect a joystick as a certain type. You may need to do this with e.g. Guitar Hero World Tour instruments or if you want to try if your officially non-supported dancepad works.
 
