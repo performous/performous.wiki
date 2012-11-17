@@ -15,7 +15,7 @@ Then install the dependencies and follow the compilation instructions '''[[Build
 
 We prefer everyone using Git from the start instead of sending patches etc. This allows easier future maintaining and automatic author tracking.
 
-# Get the latest code (see [[Developing#wiki-Obtain_latest_code|above]]) and commit your changes locally.
+# Get the latest code (see above), then make and commit your changes locally.
 ## Each new feature must be done as a separate branch: git checkout -b myfeature
 ## Trivial bugfixes can be done directly to master branch but every bugfix and change should be done as a separate git commit.
 # Register to [https://guthub.com/ Github] and tell your username in IRC (see above) so that you can be given write access there.
