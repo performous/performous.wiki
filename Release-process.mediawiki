@@ -2,7 +2,7 @@
 # Come to an agreement of the project being in a releasable state
 ## No bugs that make it "broken"
 ## No major regressions on old features
-## New features should be either be somewhat usable or disabled
+## New features should either be somewhat usable or disabled
 ## All core developers must agree
 # Bump version number (remove plus and increment)
 # Build packages for all platforms
