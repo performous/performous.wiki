@@ -65,7 +65,7 @@ Use [[Git Help|Git]] to get the latest development version from our public repos
 
  git clone git://github.com/performous/performous.git
 
-You'll need a Git client, the command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
+You'll need a Git client. The command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
 
 ==== Alternative: Source code tarballs ====
 
