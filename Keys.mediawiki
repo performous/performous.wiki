@@ -2,23 +2,23 @@ In addition to keyboard, you can also use instruments and dance pads for navigat
 
 == Global shortcuts ==
 
-{{Key|F11}} or {{Key|Alt}} + {{Key|↵}}: Switch between window and full screen.
+<code>F11</code> or <code>Alt</code> + <code>↵</code>: Switch between window and full screen.
 
-{{Key|Pause}} or {{Key|Ctrl}} + {{Key|P}}: Pause audio.
+<code>Pause</code> or <code>Ctrl</code> + <code>P</code>: Pause audio.
 
-{{Key|Alt}} + {{Key|F4}}: Instantly exit Performous (you surely don't want to do it).
+<code>Alt</code> + <code>F4</code>: Instantly exit Performous (you surely don't want to do it).
 
-{{Key|Esc}} or {{Key|Select}}: Exit a screen or a function.
+<code>Esc</code> or <code>Select</code>: Exit a screen or a function.
 
-{{Key|Ctrl}} + {{Key|↑}}/{{Key|↓}}: Adjust volume.
+<code>Ctrl</code> + <code>↑</code>/<code>↓</code>: Adjust volume.
 
 Some of the above keys might be unavailable in some situations, e.g. if needed for other functions.
 
 == Main menu ==
 
-{{Key|↑}}/{{Key|↓}}: Browse menu.
+<code>↑</code>/<code>↓</code>: Browse menu.
 
-{{Key|↵}} or {{Key|Start}}: Select menu option.
+<code>↵</code> or <code>Start</code>: Select menu option.
 
 == Practice screen ==
 
@@ -26,103 +26,103 @@ The only inputs are your microphone and drums. Exit when you are done.
 
 == Configuration menu ==
 
-{{Key|↑}}/{{Key|↓}}: Browse configuration options.
+<code>↑</code>/<code>↓</code>: Browse configuration options.
 
-{{Key|←}}/{{Key|→}}: Modify the value (only numeric values for now).
+<code>←</code>/<code>→</code>: Modify the value (only numeric values for now).
 
-{{Key|Ctrl}} + {{Key|R}}: Restore factory/system setting for the value.
+<code>Ctrl</code> + <code>R</code>: Restore factory/system setting for the value.
 
-{{Key|Ctrl}} + {{Key|S}}: Save the current settings to the user config file.
+<code>Ctrl</code> + <code>S</code>: Save the current settings to the user config file.
 
-{{Key|Ctrl}} + {{Key|Alt}} + {{Key|S}}: Save the current settings to the system config file (needs permissions).
+<code>Ctrl</code> + <code>Alt</code> + <code>S</code>: Save the current settings to the system config file (needs permissions).
 
 == Song selection ==
 
-{{Key|↵}} or {{Key|Start}}: Perform the song.
+<code>↵</code> or <code>Start</code>: Perform the song.
 
-{{Key|←}}/{{Key|→}}: Browse songs.
+<code>←</code>/<code>→</code>: Browse songs.
 
-{{Key|End}}: Display song hiscores.
+<code>End</code>: Display song hiscores.
 
 === In normal mode ===
 
-{{Key|A}}{{Key|B}}{{Key|C}}...: Type ahead to find/filter songs ({{Key|Esc}} to clear).
+<code>A</code><code>B</code><code>C</code>...: Type ahead to find/filter songs (<code>Esc</code> to clear).
 
-{{Key|↓}}/{{Key|↑}}: Change sort order.
+<code>↓</code>/<code>↑</code>: Change sort order.
 
-{{Key|PgDn}}/{{Key|PgUp}}: Jump in 10 song steps.
+<code>PgDn</code>/<code>PgUp</code>: Jump in 10 song steps.
 
-{{Key|Ctrl}} + {{Key|R}}: Rescan and reload all songs.
+<code>Ctrl</code> + <code>R</code>: Rescan and reload all songs.
 
-{{Key|↹}}: Reshuffle the songs.
+<code>↹</code>: Reshuffle the songs.
 
-{{Key|F4}}: Jukebox mode.
+<code>F4</code>: Jukebox mode.
 
-{{Key|F5}}/{{Key|F6}}/{{Key|F7}}/{{Key|F8}}: Add vocals/guitars/drums/dance to the filter. You can add just one of them or make combinations (green colour will show which ones are selected).
+<code>F5</code>/<code>F6</code>/<code>F7</code>/<code>F8</code>: Add vocals/guitars/drums/dance to the filter. You can add just one of them or make combinations (green colour will show which ones are selected).
 
 === In jukebox mode ===
 
-{{Key|↓}}/{{Key|↑}}: Seek in 5 second steps.
+<code>↓</code>/<code>↑</code>: Seek in 5 second steps.
 
-{{Key|PgDn}}/{{Key|PgUp}}: Seek in 30 second steps.
+<code>PgDn</code>/<code>PgUp</code>: Seek in 30 second steps.
 
 == Performing ==
 
-{{Key|↵}}: Skip over intrumental breaks (when singing only).
+<code>↵</code>: Skip over intrumental breaks (when singing only).
 
-{{Key|Ctrl}} + {{Key|S}}: Toggle synthesizer mode.
+<code>Ctrl</code> + <code>S</code>: Toggle synthesizer mode.
 
-{{Key|Ctrl}} + {{Key|F1}}/{{Key|F2}}: Adjust A/V delay (when the notes cross the black line).
+<code>Ctrl</code> + <code>F1</code>/<code>F2</code>: Adjust A/V delay (when the notes cross the black line).
 
-{{Key|Ctrl}} + {{Key|F3}}/{{Key|F4}}: Adjust audio round-trip latency (easier with the synth mode enabled).
+<code>Ctrl</code> + <code>F3</code>/<code>F4</code>: Adjust audio round-trip latency (easier with the synth mode enabled).
 
-{{Key|Ctrl}} + {{Key|F5}}/{{Key|F6}}: Adjust controller delay.
+<code>Ctrl</code> + <code>F5</code>/<code>F6</code>: Adjust controller delay.
 
-{{Key|Ctrl}} + {{Key|A}}: Toggle webcam background.
+<code>Ctrl</code> + <code>A</code>: Toggle webcam background.
 
-{{Key|Ctrl}} + {{Key|K}}: Karaoke mode (disable scoring and note display).
+<code>Ctrl</code> + <code>K</code>: Karaoke mode (disable scoring and note display).
 
-{{Key|Ctrl}} + {{Key|W}}: Performance mode (disable player's pitch display).
+<code>Ctrl</code> + <code>W</code>: Performance mode (disable player's pitch display).
 
-{{Key|Ctrl}} + {{Key|R}}: Reload song file.
+<code>Ctrl</code> + <code>R</code>: Reload song file.
 
-{{Key|Ctrl}} + {{Key|Home}}: Seek to the beginning.
+<code>Ctrl</code> + <code>Home</code>: Seek to the beginning.
 
-{{Key|Ctrl}} + {{Key|←}}/{{Key|→}}: Seek in 5 second steps.
+<code>Ctrl</code> + <code>←</code>/<code>→</code>: Seek in 5 second steps.
 
-{{Key|Ctrl}}+{{Key|v}} or {{Key|Ctrl}}+{{Key|Shift}}+{{Key|v}}: Mute or enable vocals track when it is possible (when a vocals.ogg file exist; see [[Real karaoke]] documentation).
+<code>Ctrl</code>+<code>v</code> or <code>Ctrl</code>+<code>Shift</code>+<code>v</code>: Mute or enable vocals track when it is possible (when a vocals.ogg file exist; see [[Real karaoke]] documentation).
 
 === Keyboard as guitar controller ===
 
-'''Note:''' Many keyboards don't allow pressing multiple keys simultaneously e.g. {{Key|F1}}+{{Key|F2}}+{{Key|↵}}, so if you feel you're hits are not registered, try using Right Shift instead of Enter, or switch to numbers. The letter keys are for left-handed mode and the alternative letters for different keyboard layouts.
+'''Note:''' Many keyboards don't allow pressing multiple keys simultaneously e.g. <code>F1</code>+<code>F2</code>+<code>↵</code>, so if you feel you're hits are not registered, try using Right Shift instead of Enter, or switch to numbers. The letter keys are for left-handed mode and the alternative letters for different keyboard layouts.
 
-{{Key|F1}}/{{Key|1}}/{{Key|z}}/{{Key|w}}/{{Key|y}}: Fret (<font color="#0f0">⚫</font>)
+<code>F1</code>/<code>1</code>/<code>z</code>/<code>w</code>/<code>y</code>: Fret (<font color="#0f0">⚫</font>)
 
-{{Key|F2}}/{{Key|2}}/{{Key|x}}: Fret (<font color="#f00">⚫</font>)
+<code>F2</code>/<code>2</code>/<code>x</code>: Fret (<font color="#f00">⚫</font>)
 
-{{Key|F3}}/{{Key|3}}/{{Key|c}}: Fret (<font color="#ff0">⚫</font>)
+<code>F3</code>/<code>3</code>/<code>c</code>: Fret (<font color="#ff0">⚫</font>)
 
-{{Key|F4}}/{{Key|4}}/{{Key|v}}: Fret (<font color="#00f">⚫</font>)
+<code>F4</code>/<code>4</code>/<code>v</code>: Fret (<font color="#00f">⚫</font>)
 
-{{Key|F5}}/{{Key|5}}/{{Key|b}}: Fret (<font color="#f80">⚫</font>)
+<code>F5</code>/<code>5</code>/<code>b</code>: Fret (<font color="#f80">⚫</font>)
 
-{{Key|↵}}/{{Key|Right Shift}}: Pick
+<code>↵</code>/<code>Right Shift</code>: Pick
 
-{{Key|Backspace}}: Whammy bar
+<code>Backspace</code>: Whammy bar
 
-{{Key|F6}}/{{Key|6}}/{{Key|n}}: Activate GodMode
+<code>F6</code>/<code>6</code>/<code>n</code>: Activate GodMode
 
 === Keyboard as drumkit controller ===
 
-{{Key|U}}: Drum pad (<font color="#f00">⚫</font>)
+<code>U</code>: Drum pad (<font color="#f00">⚫</font>)
 
-{{Key|I}}: Drum pad (<font color="#ff0">⚫</font>)
+<code>I</code>: Drum pad (<font color="#ff0">⚫</font>)
 
-{{Key|O}}: Drum pad (<font color="#00f">⚫</font>)
+<code>O</code>: Drum pad (<font color="#00f">⚫</font>)
 
-{{Key|P}}: Drum pad (<font color="#0f0">⚫</font>)
+<code>P</code>: Drum pad (<font color="#0f0">⚫</font>)
 
-{{Key|Space}}: Kick (<font color="#f80">⚫</font>)
+<code>Space</code>: Kick (<font color="#f80">⚫</font>)
 
 === Keyboard as dance pad ===
 
