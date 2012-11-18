@@ -11,14 +11,13 @@ You can access binaries through the [http://performous.org/download downloads pa
 * FFmpeg libs (AVFormat)
 
 === Obtaining source code ===
-# ''Preferred:'' <code>git clone git://git.performous.org/gitroot/performous/editor</code>
-# or download a release tarball from [http://sourceforge.net/projects/performous/files/editor/ SourceForge.net]
+ git clone git://github.com/performous/composer.git
 
 === Building ===
 Use the regular CMake workflow:
 
-  mkdir editor/build
-  cd editor/build
+  mkdir composer/build
+  cd composer/build
   cmake ../
   make
   ./composer
