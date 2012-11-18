@@ -19,6 +19,8 @@ run cmake again for it to rescan for files.
 
 === The game folder in detail ===
 
+==== Main loop and GUI ====
+
 main.cc contains not only the main function (including commandline argument
 handling etc) but also the main loop of the game. The main function also owns
 the base objects (that some might consider global) of the game.
@@ -32,11 +34,11 @@ You may currently access ScreenManager by a singleton, but this is discouraged
 and the singleton is to be removed because singletons are evil (but it is not
 buggy at the moment, so we are not rushing that).
 
-Notes of the song and music file parsing are in song.cc/hh and parsers in songparser*.cc/hh.
+==== Notes and parsing ====
 
-Most other files either implement little helpers for loading and displaying
-images (surface), playing sound (audio), decoding video/audio (ffmpeg),
-rendering and displaying text (opengl_text), etc.
+Notes of the song and music file parsing are in note.cc/hh song.cc/hh and parsers in songparser*.cc/hh.
+
+==== Config system ====
 
 The program configuration is stored in a global variable named config, declared
 in configuration.hh. The code there is agnostic about the specific config
@@ -48,10 +50,18 @@ different getters for different types of config variables (get_b is for bool).
 You need to add your new option to data/schema.xml so that it (optionally) appears in
 the config menu and has a suitable default value and data type.
 
+==== Miscellaneous tools ====
+
+Most other files either implement little helpers for loading and displaying
+images (surface), decoding video/audio (ffmpeg),
+rendering and displaying text (opengl_text), etc.
+
 One rather widely used tool is animvalue, which implements variables that change
 their value smoothly over time. This effect is most prominent it the song
 browser, but it is used in various other parts of the UI and we also abuse it
 as a simple timer in some places.
+
+==== Highscore database ====
 
 The database is the access point to static information. There you can add
 players, songitems and - the reason why it was introduced - hiscores. It is also
@@ -61,6 +71,8 @@ they both hold a shared_ptr to the same song (song.cc/hh), but only the songitem
 have a unique id which is used in the highscore. On the other hand the
 songs (songs.cc/hh) are used for the song browser. There is also the code
 for iterating above all files and call the song-parser.
+
+==== Game engine and audio analyzers ====
 
 The game logic runs as a separate thread so that slow OpenGL rendering or other
 such factors don't disturb it (engine.cc/hh). This engine runs in an endless
