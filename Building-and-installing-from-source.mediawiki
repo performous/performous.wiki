@@ -71,7 +71,7 @@ You'll need a Git client. The command line program is fine, but if you prefer gr
 
 If you don't want to bother with git, you can just [https://github.com/performous/performous/archive/master.tar.gz download the bleeding edge code directly].
 
-Tarballs of stable releases are also available for distributors but they are not recommended if you are building it for yourself. You can download the released sources from [http://performous.org/install Performous Download web page].
+Tarballs of stable releases are also available for distributors but they are not recommended if you are building it for yourself. You can download the released sources from [http://performous.org/install Performous Download page].
 
 === Build and install ===
 
