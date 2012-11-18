@@ -37,4 +37,3 @@ Here is a few useful links to aid new developers.
 * [[Development Model]]
 * [[Git Help|Help on using Git]]
 * [[Release Process]]
-* [[Packaging]]
