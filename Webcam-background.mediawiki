@@ -1,6 +1,6 @@
 Webcam background is a feature available on some platforms, at least on Ubuntu (but not necessarily in all packages) and Windows, from 0.6.0 release onwards. It displays video from a webcam (or other supported capture device) as a replacement for music videos or other kinds of song backgrounds.
 
-The feature is automatically enabled if a webcam is found. It can be toggled with key-combo {{Key|Ctrl}} + {{Key|A}} or from the configuration menu (where you can also choose the device if you have many).
+The feature is automatically enabled if a webcam is found. It can be toggled with key-combo Ctrl+A or from the configuration menu (where you can also choose the device if you have many).
 
 == Troubleshooting ==
 * The video is laggy / slow frame rate
