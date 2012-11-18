@@ -45,8 +45,8 @@ options, so you probably don't need to touch it even if you add new options.
 Adding new options is very easy. In C++ you simply use something like
 config["some/identfier"].get_b() to read the value and that's it. There are
 different getters for different types of config variables (get_b is for bool).
-You need to add your new option to data/performous.xml so that it appears in
-the config menu and has a suitable default value.
+You need to add your new option to data/schema.xml so that it (optionally) appears in
+the config menu and has a suitable default value and data type.
 
 One rather widely used tool is animvalue, which implements variables that change
 their value smoothly over time. This effect is most prominent it the song
@@ -65,12 +65,8 @@ for iterating above all files and call the song-parser.
 The game logic runs as a separate thread so that slow OpenGL rendering or other
 such factors don't disturb it (engine.cc/hh). This engine runs in an endless
 loop, polling the audio analyzer code (pitch.cc/hh) for data that it then uses
-to calculate points and to record pitch history. Capture objects (owned by the
-main function) own a set of Analyzers each (one per microphone) and also a libda
-record object (corresponding to a sound card) that uses a callback to deliver
-the Capture object with new PCM data and then the Capture distributes that to
-Analyzers' input buffers (no processing is done here because it would block
-audio libraries for too long time).
+to calculate points and to record pitch history. Audio object (owned by the
+main function) owns Device(s) with a set of Analyzers each (one per microphone). Analyzers receive their audio via callbacks from libda.
 
 === Threading ===
 
@@ -79,4 +75,4 @@ that need to stay responsive even though some other parts of the program might
 block, but also to improve performance. You can largely ignore this fact, as
 the threads are hidden inside classes so that things don't break even when
 you don't realize that there is a thread. Just be aware of that there are
-plenty of them everywhere. Ask Tronic before touching any thread code directly.
+plenty of them everywhere.
