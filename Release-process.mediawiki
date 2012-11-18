@@ -1,16 +1,16 @@
 == Performous release procedures ==
 # Come to an agreement of the project being in a releasable state
-#* No bugs that make it "broken"
-#* No major regressions on old features
-#* New features should be either be somewhat usable or disabled
-#* All core developers must agree
+## No bugs that make it "broken"
+## No major regressions on old features
+## New features should be either be somewhat usable or disabled
+## All core developers must agree
 # Bump version number (remove plus and increment)
 # Build packages for all platforms
 # Test packages thoroughly on all platforms
-#* Allow at least 48 hours of testing for a new major (x.0.0) release
-#* Allow at least 24 hours of testing for a new minor (x.y.0) release
-#* No time limit for patch releases but the fixes need to be tested on every platform.
-#* All core developers need to be around during testing
+## Allow at least 48 hours of testing for a new major (x.0.0) release
+## Allow at least 24 hours of testing for a new minor (x.y.0) release
+## No time limit for patch releases but the fixes need to be tested on every platform.
+## All core developers need to be around during testing
 # Upload packages and post a release announcement
 # Tag release on git and bump version number (add plus)
 
