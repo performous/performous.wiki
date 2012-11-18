@@ -30,6 +30,7 @@ We prefer everyone using Git from the start instead of sending patches etc. This
 '''Don't be afraid to ask for help if you get stuck or something is unclear!'''
 
 === More info ===
+
 Here is a few useful links to aid new developers.
 * [[Code Walkthrough|Where to find stuff in the source tree]]
 * [[Coding Style|Coding Style]]
