@@ -4,7 +4,7 @@ Anyone is welcome to participate in the development of Performous!
 
 Most development discussion happens on [irc://irc.freenode.net/performous #performous] on Freenode, so you'd better come there. If you are not familiar with IRC, you can use [http://webchat.freenode.net/?channels=#performous webchat].
 
-To get started, [[Building and installing from source||retrieve the current development version from Git and build it]].
+To get started, [[Building and installing from source|retrieve the current development version from Git and build it]].
 
 === Steps for submitting a patch ===
 
