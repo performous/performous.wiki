@@ -1,5 +1,8 @@
+== Modern C++ ==
+
 Use good C++ style. No C strings (char*), atoi or other things you may have
-become familiar with when coding "C/C++".
+become familiar with when coding "C/C++". We are still using the old C++03
+standard but switching to C++11 is under consideration.
 
 All header files begin with line #pragma once, which is not standard, but is
 supported by all compilers that we care of. Include guards should not be used
@@ -21,6 +24,8 @@ inheritance (when not directly useful). Errors are always handled by throwing
 std::runtime_error (for errors in input data, etc) or std::logic_error
 (internal errors of Performous), or something derived from those.
 
+== Whitespace and formatting ==
+
 Indentation is one tab character per a pair of {}. Long lines that are
 split over several use "small indent" of two spaces. Labels (public/private,
 case/default) are one level "higher" than they should (i.e. one less tab).
@@ -29,13 +34,17 @@ the alignment wastes time and it also easily breaks with Emacs (which cannot
 understand that it should not convert those spaces that you used for alignment
 into tab characters).
 
+== Conditional statements ==
+
 We prefer short and simple code. E-g- if (foo) bar(); is easiest to read when it
 is all on one line, so don't make it three or four lines long by adding braces,
 no matter what your Java professor said (he is simply wrong).
 
 When you can, use "if" with return, break, continue and throw to handle
 conditional situations instead of using if-elses. This makes the code much
-easier to read.
+easier to read and avoids deep indentation levels.
+
+== Switch statements are evil ==
 
 Do not use switch-case for anything but enum values (and never provide default
 label in that case). Just use ifs that break execution (return, continue,
@@ -49,8 +58,10 @@ no compile warnings for. Additionally, you won't be able to break out of a
 surrounding loop like you can with if-elses. The reason why enum values can and
 should still be handled with switch-case is that GCC gives a warning if you do
 not handle all possible values, therefore catching a class of hard-to-find bugs
-and outweighting the other disadvantages of switch statements.
+and out-weighting the other disadvantages of switch statements.
 
-Write more comments than we do! (to describe the intention, larger logical
-blocks of code and the external behavior of functions, but do not duplicate your
-C++ in English).
+== Code comments ==
+
+Write more comments than we do!
+
+Describe the intention, larger logical blocks of code and the external behavior of functions, but do not duplicate your C++ in English.
