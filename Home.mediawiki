@@ -17,6 +17,9 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[Songs]]
 * [[Keys]]
 * [[Gameplay]]
+* Tools
+** [[Composer]]
+** [[SingStar ripper]]
 
 ||
 == Documentation ==
@@ -31,8 +34,6 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[Microphone Pass-through]]
 * [[Real karaoke]]
 * [[Theming]]
-* [[SingStar ripper]]
-* [[Composer]]
 
 ||
 == Development ==
