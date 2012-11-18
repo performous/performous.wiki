@@ -21,7 +21,7 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
    libopencv-dev libportmidi-dev ttf-mscorefonts-installer
 
 Alternatively, you can do:
- 
+
  sudo apt-get build-dep performous
 
 which installs all the build dependencies for the version in the repositories. It might not be completely accurate for the current git version, but should get you pretty far.
@@ -57,21 +57,38 @@ The dependencies can be cross-compiled for Windows from Debian/Ubuntu linux (pos
 
 == Downloading and installing the sources ==
 
-You can download the latest stable sources from [http://performous.org/install.html# Performous Download web page], but we recommend using the latest code from our [[Git Help|git]] repository. Details can be found from the [[Developing]] page, but if you don't want to bother with git, you can just [https://github.com/performous/performous/archive/master.tar.gz download the bleeding edge code directly].
+=== Obtain latest code ===
 
-Once the download is finished, extract the files and you will get a folder called performous. In the terminal, go to the path where this folder is (i.e. "cd /home/user/Desktop") and do the following:
+==== Recommended: Using Git ====
 
- cd performous
- mkdir build
+Use [[Git Help|Git]] to get the latest development version from our public repository:
+
+ git clone git://github.com/performous/performous.git
+
+You'll need a Git client, the command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
+
+==== Alternative: Source code tarballs ====
+
+If you don't want to bother with git, you can just [https://github.com/performous/performous/archive/master.tar.gz download the bleeding edge code directly].
+
+Tarballs of stable releases are also available for distributors but they are not recommended if you are building it for yourself. You can download the released sources from [http://performous.org/install Performous Download web page].
+
+=== Build and install ===
+
+ cd performous      # Where you downloaded the sources
+ mkdir build        # Make the build in a separate folder that you can easily clean up
  cd build
- cmake ../
- make
- sudo make install
+ cmake ../          # Prepare build and check that all dependencies are in place
+ make -j4           # Compile everything
+ sudo make install  # Install
+ performous         # Start the game
 
-The above commands should build and install the game. If you get errors (especially if they are from the cmake command), you are probably missing some libraries required by the game. Install the needed libraries (development versions, e.g. libboost-dev) and retry the failing step until all dependencies are sorted out.
+If you get errors (especially if they are from the cmake command), you are probably missing some libraries required by the game. Install the needed libraries (development versions, e.g. libboost-dev) and retry the failing step until all dependencies are sorted out.
 
-Optionally, if you want to change installation path or do other compile-time configuration, you can use ccmake command line tool in build directory:
+Optionally, if you want to change installation path or do other compile-time configuration, you can use ccmake command line tool in build directory, after running cmake:
 
  ccmake .
 
-CMake has also graphical interfaces, e.g. cmake-qt-gui on Ubuntu.
+There are also graphical interfaces for CMake, e.g. cmake-qt-gui on Ubuntu. Running cmake or ccmake is not required with GUI tools.
+
+Performous cannot be run directly from the build folder, so installation is always required. Modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
