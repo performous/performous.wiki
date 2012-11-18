@@ -69,23 +69,23 @@ Usually it takes a fraction of a second for the sound to come out of the speaker
 
 This is the difference between the time it takes for the audio and the video to get out of the system. If the setting is incorrect, notes on screen will pass the black line at an incorrect time.
 
-Adjust with {{Key|Ctrl}}+{{Key|F1}} and {{Key|Ctrl}}+{{Key|F2}} in singing screen.
+Adjust with Ctrl+F1 and Ctrl+F2 in singing screen.
 
 === Audio roundtrip latency (singing) ===
 
 This is the time it takes for the audio to go out thru the sound card, to the speakers, and in via the microphone and the sound card back, all around until Performous has detected the tone. If the setting is incorrect, the pitch wave will appear mispositioned on the notes, when the singer matches his timing on what he hears (rather than on the notes seen on screen).
 
-While in singing screen, press {{Key|Ctrl}}+{{Key|S}} to enter synth mode, which will play the notes using synthesized sine waves. Place the microphone near a speaker and adjust with {{Key|Ctrl}}+{{Key|F3}} and {{Key|Ctrl}}+{{Key|F4}} until the pitch wave matches the notes.
+While in singing screen, press Ctrl+S to enter synth mode, which will play the notes using synthesized sine waves. Place the microphone near a speaker and adjust with Ctrl+F3 and Ctrl+F4 until the pitch wave matches the notes.
 
 === Audio/controller latency (instruments and dancing) ===
 
-This setting controls the synchronization between audio output and controller input. The value should be the controller input latency plus the audio output latency. Adjust it with {{Key|Ctrl}}+{{Key|F5}} and {{Key|Ctrl}}+{{Key|F6}} so that you can hit the notes most precisely by ear (without looking on the screen).
+This setting controls the synchronization between audio output and controller input. The value should be the controller input latency plus the audio output latency. Adjust it with Ctrl+F5 and Ctrl+F6 so that you can hit the notes most precisely by ear (without looking at the notes on screen).
 
 === Tips for reducing audio latency ===
 
 In order to see your singing on screen as realtime as possible, you should try to minimize the audio input latency and the video output latency. The video output latency can be affected by frame rate and by your display, but there is little you can do about it, and also the amount of latency is usually not more than 50 milliseconds at most. The audio input latency is affected by resampling/mixing audio servers such as PulseAudio. Preferrably you should use ALSA or JACK directly with your card, as this will provide the minimum latency.
 
-Using analog connection to your stereo instead of S/PDIF can also often reduce the latency slightly.
+Using analog connection to your stereo instead of S/PDIF or HDMI can also often reduce the latency slightly.
 
 == Microphone to speakers ==
 
