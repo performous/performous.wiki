@@ -1,9 +1,14 @@
+__NOTOC__
+
 = Performous Wiki =
 
 Performous is an open-source karaoke, band and dancing game where one or more players perform a song and the game scores their performances.
 
 Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Microphones and instruments from SingStar, Guitar Hero and Rock Band are autodetected as well as some dancepads.
 
+{|width="100%"
+|- valign="top"
+|
 == Getting Started ==
 * Download & Install
 ** [http://performous.org/download Binaries]
@@ -13,6 +18,7 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[Keys]]
 * [[Gameplay]]
 
+||
 == Documentation ==
 * [[Troubleshooting]]
 * [[Audio Configuration]]
@@ -28,8 +34,10 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[SingStar ripper]]
 * [[Composer]]
 
+||
 == Development ==
 * [[Developing]]
 * [[Translation]]
 * [[Open questions]]
 * [[Sourceforge questions (WIP)]]
+|}
