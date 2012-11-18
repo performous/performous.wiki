@@ -1,4 +1,4 @@
-Hack the source, find things that you could do better. We accept small and large changes. Even typos, missing source code comments and other details should be fixed, and it is all there. If you don't know anything about programming, you can still make [[Theming|new themes]] or [[Translate|translations]].
+Hack the source, find things that you could do better. We accept small and large changes. Even typos, missing source code comments and other details should be fixed, and it is all there. If you don't know anything about programming, you can still make [[Theming|new themes]] or [[Translation|translations]].
 
 Anyone is welcome to participate in the development of Performous!
 
