@@ -37,5 +37,4 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 == Support ==
 * [[Troubleshooting]]
 * [irc://irc.freenode.net/performous IRC] Main channel of support
-* [http://sourceforge.net/projects/performous/forums/forum/871563 Support forum]
 * [[Links]]
