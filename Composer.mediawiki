@@ -30,6 +30,3 @@ You can find help by pressing F1-key inside the application or by accessing its 
 ** We are working on it. Feel free to help though.
 * Synthesizer sounds distorted / doesn't work.
 ** The audio library used (Phonon) is not well suited for this and the implementation is rather hacky. This will be fixed by dropping Phonon. In the meantime, make sure you are not using some broken phonon-backend, i.e. vlc seems to be horrible, whereas xine adequete and gstreamer the best.
-
-== Support ==
-Composer is supported through the same channels that Performous is, [[Home#wiki-Support|see main page for links]].
