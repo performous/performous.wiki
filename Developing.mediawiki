@@ -4,12 +4,7 @@ Anyone is welcome to participate in the development of Performous!
 
 Most development discussion happens on [irc://irc.freenode.net/performous #performous] on Freenode, so you'd better come there. If you are not familiar with IRC, you can use [http://webchat.freenode.net/?channels=#performous webchat].
 
-=== Obtain latest code ===
-Use [[Git Help|Git]] to get the latest development version from the public read-only URL:
- git clone git://github.com/performous/performous.git
-You'll need a Git client, the command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
-
-Then install the dependencies and follow the compilation instructions '''[[Building and installing from source|here]]'''.
+To get started, [[Building and installing from source||retrieve the current development version from Git and build it]].
 
 === Steps for submitting a patch ===
 
