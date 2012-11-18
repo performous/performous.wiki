@@ -1,4 +1,4 @@
-Hack the source, find things that you could do better. We accept small and large patches. Even typing mistakes and manual page inaccuraties should be corrected, and it is all there. Another thing that you can do, even if you don't know anything about programming, is making [[Theming|new themes]] (or improving the existing ones): the only things that you need for this are [http://www.inkscape.org Inkscape] and some graphical skill.
+Hack the source, find things that you could do better. We accept small and large changes. Even typos, missing source code comments and other details should be fixed, and it is all there. If you don't know anything about programming, you can still make [[Theming|new themes]] or [[Translate|translations]].
 
 Anyone is welcome to participate in the development of Performous!
 
