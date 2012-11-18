@@ -2,44 +2,42 @@
 
 == Preparations ==
 
-Be sure not to have multiple versions (e.g. 0.4.0 and Git) installed at the same time. It may seem to work, but the graphics will display incorrectly due to wrong theme files being used. To ensure that, clear the following files/folders:
+Be sure not to have multiple Performous versions installed at the same time. It may seem to work, but the graphics may display incorrectly due to wrong theme files being used. To prevent that, clean up old files:
 
-*/usr/local/bin/performous
-*/usr/local/lib/libda
-*/usr/local/share/games/performous
+ rm -rf /usr/local/bin/performous /usr/local/share/games/performous/
 
 == Installing build dependencies ==
 
 If you happen to be running one of these, please start by installing the following packages. If not, just skip this section and follow the instructions. We try to keep these lists accurate and up-to-date with the development version. If you find that something is missing or that there are unnecessary package installs, please fix it.
 
-=== Debian (testing/unstable) and Ubuntu ===
+Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) and PortMidi (MIDI drum support) are optional and can be left out if no support for these functions is required. Microsoft's fonts (mscorefonts) are also optional.
+
+=== Debian and Ubuntu ===
 
  sudo apt-get install git-core cmake build-essential gettext help2man \
    libglew-dev libsdl1.2-dev libcairo2-dev librsvg2-dev libboost-all-dev \
    libavcodec-dev libavformat-dev libswscale-dev libpng-dev libjpeg-dev \
    libsamplerate0-dev libxml++2.6-dev portaudio19-dev \
-   libopencv-dev libportmidi-dev
+   libopencv-dev libportmidi-dev ttf-mscorefonts-installer
 
-Instead of the previous, you can do:
+Alternatively, you can do:
  
  sudo apt-get build-dep performous
 
-which installs all the build dependencies for the version in the repositories. It might not be completely accurate for git version, but should get you pretty far.
-
-Packages <code>libopencv-dev</code> and <code>libportmidi-dev</code> are optional and can be left out if no webcam support or MIDI drum support is wanted.
+which installs all the build dependencies for the version in the repositories. It might not be completely accurate for the current git version, but should get you pretty far.
 
 === Gentoo ===
 
- sudo emerge boost ffmpeg help2man imagemagick libsamplerate libsdl libxmlpp git cmake glew
+ sudo emerge boost ffmpeg help2man imagemagick libsamplerate libsdl libxmlpp git cmake glew opencv portmidi corefonts
 
 === Fedora ===
 
 (You need [http://rpmfusion.org/Configuration RPM Fusion Free] repository for ffmpeg):
 
- su -c 'yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
+ yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
    libsigc++20-devel glibmm24-devel libxml++-devel ImageMagick-c++-devel boost-devel \
    SDL-devel glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
-   portmidi-devel'
+   portmidi-devel
 
 Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts install standard Windows fonts] for better compatibility. Go to the "Non-Free Fonts available on the net" section.
 
