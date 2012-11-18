@@ -44,5 +44,4 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[Release Process]]
 * [[Open questions]]
 * [[Git Help|Getting started with Git]]
-* [[Sourceforge questions (WIP)]]
 |}
