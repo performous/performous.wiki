@@ -2,7 +2,7 @@ This page aim to provide working/non-working configurations. Please provide as m
 
 == Linux ==
 
-=== [[User:Yoda|Yoda]] - configuration 1 ===
+=== Yoda - configuration 1 ===
 
 * Status: Gold (no problem at all)
 * CPU: Intel(R) Core(TM)2 Quad CPU Q6600 @ 2.40GHz
@@ -11,7 +11,7 @@ This page aim to provide working/non-working configurations. Please provide as m
 * Desktop: KDE 4.4.3 with compositing
 * Graphics Driver: nVidia 195.36.24 (with X.Org server 1.8.1)
 
-=== [[User:Yoda|Yoda]] - configuration 2 ===
+=== Yoda - configuration 2 ===
 
 * Status: Bronze (working but very slowly)
 * CPU: Intel(R) Core(TM)2 CPU 6300 @ 1.86GHz
@@ -20,7 +20,7 @@ This page aim to provide working/non-working configurations. Please provide as m
 * Desktop: KDE 4.4.3 without compositing
 * Graphics Driver: xf86-video-ati 6.13.0 (with X.Org server 1.8.1)
 
-=== [[User:Yoda|Yoda]] - configuration 3 (DELL INSPIRON mini10)===
+=== Yoda - configuration 3 (DELL INSPIRON mini10)===
 
 * Status: Silver (working but slow when multiple ogg/mp3 audio track)
 * CPU: Intel(R) Atom(TM) CPU N270 @ 1.60GHz
@@ -29,7 +29,7 @@ This page aim to provide working/non-working configurations. Please provide as m
 * Desktop: Gnome 2.30.0 with compositing (Compiz)
 * Graphics Driver: xf86-video-intel 2.9.1 (with X.Org server 1.7.6)
 
-=== [[User:Aave|Aave]] ===
+=== Aave ===
 
 * Status: Gold (no problem at all)
 * CPU: Intel(R) Core(TM)2 CPU T7200 @ 2.00GHz
