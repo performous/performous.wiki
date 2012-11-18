@@ -90,20 +90,3 @@ Using analog connection to your stereo instead of S/PDIF can also often reduce t
 == Microphone to speakers ==
 
 See [[Microphone Pass-through]]
-
-== Old audio configuration ==
-This section applies to pre-0.6.0 era.
-
-=== Audio playback (if autodetection fails) ===
-
-Use <code>--pdev <device string></code> to set the audio API (alsa, pulse, jack, ...). Some devices also take parameters, e.g. <code>alsa:plughw:0,2</code> will use driver alsa with ALSA device string "plughw:0,2" (conversion plugin + first sound card and the third subdevice of that). Use <code>--pdevhelp</code> to get the list of available devices and further help.
-
-=== Microphones (if autodetection fails) ===
-
-<code>--mics</code> may be used for manual configuration and <code>--michelp</code> displays the list of devices and their usage. You may also specify the mics option multiple times to use more than one sound card, if you have many.
-
-If you don't specify anything, Performous defaults to two microphones and will prefer the SingStar or Rock Band ones, if available.
-
-On Windows the only available driver is pa19, but you can still specify the number of channels (the default is 2) and the sound card to use, e.g. --mics 1@pa19:2 (one mic at sound card 2). Please notice that the most recently plugged device is used automatically, so in most cases no configuration is required.
-
-Windows Vista misdetects SingStar USB microphones as a mono microphone so that only the blue microphone works. You have to change it to stereo (see Advanced tab on the device configuration that you can access by right clicking the volume control icon in systray).
