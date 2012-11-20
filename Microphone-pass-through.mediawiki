@@ -1,6 +1,6 @@
-Currently Performous doesn't support echoing the singer's voice through the speakers. It is a planned feature, but high latency (delay between singing and actually hearing the sound) is problematic. Performous git repository has a branch "pass-through" that contains an unpolished but working implementation. However, there is no information about when and if it will be part of a release.
+Currently Performous doesn't support echoing the singer's voice through the speakers. It is a planned feature, but high latency (delay between singing and actually hearing the sound) is problematic. However, the git repository has a branch <code>pass-through</code> that contains an experimental implementation. If you try that, you should set the ''Suggested latency'' setting as low as possible to reduce of delay in the voice.
 
-Preferrably you should use hardware for this, e.g. see if you can adjust your volume controls to allow this, if the microphones are connected to your sound card. With separate USB microphones you may try to use some external software for forwarding but that haven't been tested.
+Preferrably you should use hardware for this, e.g. see if you can adjust your volume controls to allow this, if the microphones are connected to your sound card. With separate USB microphones you may try to use some external software for forwarding but that hasn't been tested.
 
 == ALSA ==
 Feel free to try:
