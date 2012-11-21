@@ -6,7 +6,7 @@ To get started, [[Building and installing from source|retrieve the current devel
 
 Once you are in the build folder and have already run cmake successfully (compiling is not necessary):
 
- cmake -DCMAKE_BUILD_TYPE=Debug   # The default setting is "RelWithDebInfo"
+ cmake -DCMAKE_BUILD_TYPE=Debug   # Override the default setting "RelWithDebInfo"
  make
  make install
 
