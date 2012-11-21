@@ -10,6 +10,8 @@ Once you are in the build folder and have already run cmake successfully (compil
  make
  make install
 
+This disables optimizations and makes Performous run somewhat slower. Debugging is possible also with optimized builds (RelWithDebInfo) but it is generally much easier without optimization.
+
 == Make sure that you are not in full screen mode ==
 
 First make sure that Performous is not in full screen mode because otherwise you will not be able to Alt+Tab away from it once it gets frozen by the debugger. By default Performous runs in a window but if you have changed the setting, start Performous without debugger, hit Alt+Enter to switch into windowed mode and then hit Ctrl+S in configuration to save the setting.
