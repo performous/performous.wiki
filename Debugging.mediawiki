@@ -1,6 +1,10 @@
 If Performous crashes or otherwise misbehaves, we may need you to get us a backtrace or other information to aid solving the issue (or if you are a developer yourself, this should be most helpful).
 
+To get started, [[Building and installing from source|retrieve the current development version from Git]].
+
 == Compile in debug mode ==
+
+Once you are in the build folder and have already run cmake successfully (compiling is not necessary):
 
  cmake -DCMAKE_BUILD_TYPE=Debug   # The default setting is "RelWithDebInfo"
  make
