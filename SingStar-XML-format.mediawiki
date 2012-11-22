@@ -1,0 +1,31 @@
+== Quirks ==
+
+We have a wrapper class SsDom that takes care of the following: (some of these might only concern SingStar index files, not the notes files, haven't checked / can't remember)
+
+* XML document either with no namespace or "http://www.singstargame.com" (just use ss: prefix for all element and attribute names with SsDom)
+* Often incorrectly escaped so that ampersands appear as "&" instead of "&amp;"
+* Charset may be ISO-8859-1 or UTF-8
+
+== Structure ==
+
+Root element MELODY, with many attributes:
+ <MELODY xmlns="http://www.singstargame.com" Version="1" Tempo="98.78" FixedTempo="No" Resolution="Demisemiquaver" Genre="Bollywood" Year="2001" Duet="Yes" m2xVersion="070706" audioVersion="1">
+
+For duet files, the root will contain two TRACK elements:
+ <TRACK Name="Player1" Artist="Amitabh" PreferredSoloMedley="Yes"/>
+ <TRACK Name="Player2" Artist="Rani" PreferredSoloMedley="Yes"/>
+
+In version 1 (above) the TRACK elements are empty and SENTENCE elements are stored directly inside MELODY. Attributes are optional and in case they are missing, the old values stay in effect. Singer may be "Group", "Solo 1" or "Solo 2". Group sentences are sung by both players where Solo sentences are only sung by the corresponding player. The default for the first sentence is "Solo 1".
+
+ <SENTENCE Singer="Group" Part="Chorus">
+
+In version 4 all SENTENCE elements are inside the corresponding TRACK element. Singer is specified on the first sentence with "Solo 1" or "Solo 2" but it doesn't seem to have much real meaning as it just matches the track number 
+
+ <SENTENCE Part="Verse" Singer="Solo 1">
+
+Sentences contain LABEL (ignored by Performous) and NOTE elements:
+
+ <LABEL Delay="0" Name="Bar Marker"/>
+ <NOTE Duration="6" Lyric="You" MidiNote="61"/>
+
+Durations add up, incrementing the current timestamp (1/16 beats). Pauses are marked with MidiNote="0" (Lyric="").
