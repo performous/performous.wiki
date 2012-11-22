@@ -8,20 +8,28 @@ We have a wrapper class SsDom that takes care of the following: (some of these m
 
 == Structure ==
 
-Root element MELODY, with many attributes:
- <MELODY xmlns="http://www.singstargame.com" Version="1" Tempo="98.78" FixedTempo="No" Resolution="Demisemiquaver" Genre="Bollywood" Year="2001" Duet="Yes" m2xVersion="070706" audioVersion="1">
+Root element MELODY with plenty of attributes:
 
-For duet files, the root will contain two TRACK elements:
+ <MELODY xmlns="http://www.singstargame.com" Version="1" Tempo="98.78" FixedTempo="No" Resolution="Demisemiquaver" Genre="Bollywood" Year="2001" Duet="Yes" m2xVersion="070706" audioVersion="1">
+ <MELODY Version="2" Tempo="101.2" Resolution="Demisemiquaver" Genre="Pop" Year="1984" Duet="Yes">
+ <MELODY xmlns="http://www.singstargame.com" Version="4" Tempo="134.65" FixedTempo="Yes" Resolution="Demisemiquaver" Duet="Yes" m2xVersion="0" audioVersion="1">
+
+The Version attribute, just like the others, may be missing (defaults to 1). Versions 1, 2 and 4 exist and all of them support duet in various forms.
+
+Version 1 is by far the most common. It supports single singer mode (Solo 1) but also single-track duet mode where each sentence is sung either by either player (Solo 1 or Solo 2), or by both of them (Group).
+
+Versions 2 and 4 use proper multi-track format where there may be overlapping sentences for each player, and they seem to be only used in duet (there is always Duet="Yes" specified for MELODY).
+
  <TRACK Name="Player1" Artist="Amitabh" PreferredSoloMedley="Yes"/>
  <TRACK Name="Player2" Artist="Rani" PreferredSoloMedley="Yes"/>
 
-In version 1 (above) the TRACK elements are empty and SENTENCE elements are stored directly inside MELODY. Attributes are optional and in case they are missing, the old values stay in effect. Singer may be "Group", "Solo 1" or "Solo 2". Group sentences are sung by both players where Solo sentences are only sung by the corresponding player. The default for the first sentence is "Solo 1".
+The MELODY element can contain TRACK elements, used for specifying singer names (attribute Artist). The Name attribute is always Player1 for the first track, Player2 for the second one (if it exists). Versions 2 and 4 put SENTENCE elements inside TRACKs so they will always have at least one. Version 1 (above) often has no TRACK elements and SENTENCE elements are always stored directly inside MELODY.
 
  <SENTENCE Singer="Group" Part="Chorus">
 
-In version 4 all SENTENCE elements are inside the corresponding TRACK element. Singer is specified on the first sentence with "Solo 1" or "Solo 2" but it doesn't seem to have much real meaning as it just matches the track number 
+Attributes are optional and in case they are missing, the old values stay in effect. Singer may be "Group", "Solo 1" or "Solo 2". Group sentences are sung by both players where Solo sentences are only sung by the corresponding player. The default for the first sentence is "Solo 1".
 
- <SENTENCE Part="Verse" Singer="Solo 1">
+Notice that even versions 2-4 may use "Group". In this case both tracks should have identical notes for those parts.
 
 Sentences contain LABEL (ignored by Performous) and NOTE elements:
 
