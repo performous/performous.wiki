@@ -4,9 +4,9 @@ To get started, [[Building and installing from source|retrieve the current devel
 
 == Compile in debug mode ==
 
-Once you are in the build folder and have already run cmake successfully (compiling is not necessary):
+Once you are in the build folder:
 
- cmake -DCMAKE_BUILD_TYPE=Debug   # Override the default setting "RelWithDebInfo"
+ cmake ../ -DCMAKE_BUILD_TYPE=Debug   # Override the default setting "RelWithDebInfo"
  make
  make install
 
