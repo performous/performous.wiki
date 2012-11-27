@@ -28,14 +28,14 @@ which installs all the build dependencies for the version in the repositories. I
 
 === Gentoo ===
 
- sudo emerge boost ffmpeg help2man imagemagick libsamplerate libsdl libxmlpp git cmake glew opencv portmidi corefonts
+ sudo emerge boost ffmpeg help2man libsamplerate libsdl libxmlpp git cmake glew opencv portmidi corefonts
 
 === Fedora ===
 
 (You need [http://rpmfusion.org/Configuration RPM Fusion Free] repository for ffmpeg):
 
  yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
-   libsigc++20-devel glibmm24-devel libxml++-devel ImageMagick-c++-devel boost-devel \
+   libsigc++20-devel glibmm24-devel libxml++-devel boost-devel \
    SDL-devel glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
    portmidi-devel
 
@@ -44,7 +44,7 @@ Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts 
 === OS X ===
 
  sudo port install git-core cmake help2man libsdl glew cairo librsvg portaudio \
-   libxmlxx2 boost +complete imagemagick ffmpeg +avfilter
+   libxmlxx2 boost +complete ffmpeg +avfilter
 
 Note: GCC 4.0.1 is very buggy and outdated. We recommend getting at least GCC 4.2 and using that to compile Performous. You will not need to switch the MacPorts default compiler, configuring CMake to use the new compiler is enough.
 
