@@ -12,19 +12,18 @@ Performous' tools haven't been officially released for Windows yet, but you can 
 ==How do you use it==
 
 ====Synopsis====
-  '''ss_extract''' [-h|--help]  [--dvd  arg] [-l|--list] [--song arg] [--video arg] [--audio arg]
-  '''ss_adpcm_decode''' [-h|--help] [archive.pak] input.mib output.wav
-  '''ss_cover_conv''' [-h|--help] [pak_file] [track_id] [output_image]
-  '''ss_ipu_conv''' [-h|--help] infile.ipu outfile.m2v
-  '''ss_ipu_decode''' [-h|--help] input output
-  '''ss_pak_extract''' [-h|--help] file.pak --extract [files]
-  '''ss_pak_extract''' file.pak --dump file
-  '''ss_pak_extract''' file.pak --list itg_pck file.pck<ref>http://manpages.ubuntu.com/manpages/maverick/man7/performous-tools.7.html</ref>
+  ss_extract [-h|--help]  [--dvd  arg] [-l|--list] [--song arg] [--video arg] [--audio arg]
+  ss_adpcm_decode [-h|--help] [archive.pak] input.mib output.wav
+  ss_cover_conv [-h|--help] [pak_file] [track_id] [output_image]
+  ss_ipu_conv [-h|--help] infile.ipu outfile.m2v
+  ss_ipu_decode [-h|--help] input output
+  ss_pak_extract [-h|--help] file.pak --extract [files]
+  ss_pak_extract file.pak --dump file
+  ss_pak_extract file.pak --list itg_pck file.pck
+
+[http://manpages.ubuntu.com/manpages/precise/man7/performous-tools.7.html (source)]
 
 ====Example====
 Assuming you have the DVD mounted to path <code>/media/dvd0</code>, the following command will rip & convert all songs to a directory created under the current working directory.
 
   $ ss_extract --dvd /media/dvd0
-
-==References==
-<references/>
