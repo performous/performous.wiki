@@ -71,7 +71,7 @@ a clone of the performous repository. To be able to push, you need to
 change the project url with this command (substitute your username there,
 without the angle brackets):
 
-<code>$ git config remote.origin.pushurl <SF.net username>@git.performous.org:/gitroot/performous/performous</code>
+<code>$ git config remote.origin.pushurl https://<GitHub username>@github.com/performous/performous.git</code>
 
 To push your changes into the internet simply do:
 
