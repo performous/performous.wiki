@@ -27,7 +27,7 @@ Preferred file extensions are .cc (C++ source), .hh (C++ header) and .ii (C++ in
 
 Each header file begins with #pragma once and a possible Doxygen comment describing the file, followed by the minimal set of #includes needed. Notice that forward declarations can often be used to avoid including another header, and this is preferred to avoid circular dependencies and to cut down compile times.
 
-Source code files begin by including the corresponding header file (if there is one), then any other Performous header files, then external libraries and finally stdlib headers. Within each group, alphabetical order should be maintained if possible as this helps keeping the list as short as possible.
+Source code files begin by including the corresponding header file (if there is one), then any other Performous header files, then external libraries and finally stdlib headers. Within each group, alphabetical order should be maintained if possible as this helps keeping the list as short as possible. Notice that CMakeFiles.txt does not need to be modified when adding new source code files to the game folder as CMake will scan the folder for any .cc files. However, you may need to re-run cmake after adding or removing files.
 
 Include files usually assume certain macros to be defined before they are included, and they call those macros to generate some useful code. Sometimes include files may call themselves recursively. In any case, care must be taken with macros and generally the include file should #undef the macro that it used, when it is finished with it.
 
