@@ -31,7 +31,7 @@ Source code files begin by including the corresponding header file (if there is 
 
 Include files usually assume certain macros to be defined before they are included, and they call those macros to generate some useful code. Sometimes include files may call themselves recursively. In any case, care must be taken with macros and generally the include file should #undef the macro that it used, when it is finished with it.
 
-No license declarations of any kind are used in source code files. Such information belongs to docs/License.txt, should it matter.
+No copyright declarations of any kind are used in source code files. Such information belongs to docs/License.txt, should it matter.
 
 ## Code comments
 
