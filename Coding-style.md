@@ -41,14 +41,14 @@ Describe the intention, larger logical blocks of code and the external behavior 
 
 Source code files should be documented with the following Doxygen comment structure
 
-````cpp
+```cpp
  /// @file
  /// Example file
-````
+```
 
 Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version is preferred for simple functions and data members:
 
-````cpp
+```cpp
  /// Example class
  class Example {
  public:
@@ -61,7 +61,7 @@ Classes should be documented where they are defined. Functions should be documen
  private:
      int m_value;  ///< The stored value
  };
-````
+```
 
 Some Doxygen comments may seem trivial in code but you have to remember that in the documentation the implementation is not visible and those comments should be written with this in mind.
 
@@ -81,11 +81,11 @@ In general, you should always use unsigned types rather than int. Only use signe
 
 The C++11 for-each loop should be used whenever possible:
 
-````cpp
+```cpp
  for (auto const& val: container) {
      // Do something with val
  }
-````
+```
 
 ## Conditional statements
 
@@ -99,10 +99,10 @@ easier to read and avoids deep indentation levels.
 
 Sometimes you may see a sequence construct that is lesser known to C++ programmers (tryWith is a function returning bool):
 
-````cpp
+```cpp
  // Try first with someValue and if that fails, try fallbacks
  tryWith(someValue) || tryWith(fallbackValue) || tryWith(finalFallbackValue);
-````
+```
 
 ## Switch statements are evil
 
