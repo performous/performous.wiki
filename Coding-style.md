@@ -1,12 +1,9 @@
-== Modern C++ ==
+## Modern C++
 
 Use good C++ style. No C strings (char*), atoi or other things you may have
-become familiar with when coding "C/C++". We are still using the old C++03
-standard but switching to C++11 is under consideration.
+become familiar with when coding "C/C++".
 
-All header files begin with line #pragma once, which is not standard, but is
-supported by all compilers that we care of. Include guards should not be used
-even though some older headers might still have them instead of #pragma once.
+We are using the new C++11 standard but since compiler still lack some of the features, we try to be careful not to use any new features not supported by recent versions of GCC, Clang and MSVC. The compiler support is actually very good but you will quickly run into trouble with the new library additions.
 
 We do not use delete, delete[] or new[] and we avoid using "new". Instead,
 standard library containers are used when arrays are needed and
@@ -24,11 +21,11 @@ inheritance (when not directly useful). Errors are always handled by throwing
 std::runtime_error (for errors in input data, etc) or std::logic_error
 (internal errors of Performous), or something derived from those.
 
-== Source code files ==
+## Source code files
 
 Preferred file extensions are .cc (C++ source), .hh (C++ header) and .ii (C++ include file). The last type is only used for code generation, and normally only source and header files are found. Usually source and header come as a matching pair but this is not a requirement.
 
-Each header file begins with #pragma once and a possible Doxygen comment describing the file, followed by the minimal set of #includes needed. Notice that forward declarations can often be used to avoid including another header.
+Each header file begins with #pragma once and a possible Doxygen comment describing the file, followed by the minimal set of #includes needed. Notice that forward declarations can often be used to avoid including another header, and this is preferred to avoid circular dependencies and to cut down compile times.
 
 Source code files begin by including the corresponding header file (if there is one), then any other Performous header files, then external libraries and finally stdlib headers. Within each group, alphabetical order should be maintained if possible as this helps keeping the list as short as possible.
 
@@ -36,7 +33,7 @@ Include files usually assume certain macros to be defined before they are includ
 
 No license declarations of any kind are used in source code files. Such information belongs to docs/License.txt, should it matter.
 
-== Code comments ==
+## Code comments
 
 Write more comments than we do!
 
@@ -44,11 +41,14 @@ Describe the intention, larger logical blocks of code and the external behavior 
 
 Source code files should be documented with the following Doxygen comment structure
 
+````cpp
  /// @file
  /// Example file
+````
 
 Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version is preferred for simple functions and data members:
 
+````cpp
  /// Example class
  class Example {
  public:
@@ -61,10 +61,11 @@ Classes should be documented where they are defined. Functions should be documen
  private:
      int m_value;  ///< The stored value
  };
+````
 
 Some Doxygen comments may seem trivial in code but you have to remember that in the documentation the implementation is not visible and those comments should be written with this in mind.
 
-== Whitespace and formatting ==
+## Whitespace and formatting
 
 Indentation is one tab character per a pair of {}. Long lines that are
 split over several use "small indent" of two spaces. Labels (public/private,
@@ -74,17 +75,19 @@ the alignment wastes time and it also easily breaks with Emacs (which cannot
 understand that it should not convert those spaces that you used for alignment
 into tab characters).
 
-== Integer types and looping ==
+## Integer types and looping
 
 In general, you should always use unsigned types rather than int. Only use signed types when you actually need negative values or when talking with an outside library. Using unsigned avoids sign extension bugs, signed comparison bugs and related compiler warnings. In some cases unsigned types also optimize better. Array and container index values are of type std::size_t (even if unsigned is often used).
 
 The C++11 for-each loop should be used whenever possible:
 
+````cpp
  for (auto const& val: container) {
      // Do something with val
  }
+````
 
-== Conditional statements ==
+## Conditional statements
 
 We prefer short and simple code. E.g. if (foo) bar(); is easiest to read when it
 is all on one line, so don't make it three or four lines long by adding braces,
@@ -96,10 +99,12 @@ easier to read and avoids deep indentation levels.
 
 Sometimes you may see a sequence construct that is lesser known to C++ programmers (tryWith is a function returning bool):
 
+````cpp
  // Try first with someValue and if that fails, try fallbacks
  tryWith(someValue) || tryWith(fallbackValue) || tryWith(finalFallbackValue);
+````
 
-== Switch statements are evil ==
+## Switch statements are evil
 
 Do not use switch-case for anything but enum values (and never provide default
 label in that case). Just use ifs that break execution (return, continue,
