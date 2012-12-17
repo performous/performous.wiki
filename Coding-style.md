@@ -39,14 +39,14 @@ Write more comments than we do!
 
 Describe the intention, larger logical blocks of code and the external behavior of functions, but do not duplicate your C++ in English.
 
-Source code files should be documented with the following Doxygen comment structure
+Source code files should be documented with the following Doxygen comment structure (note: Doxygen comments use three slashes)
 
 ```cpp
  /// @file
  /// Example file
 ```
 
-Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version is preferred for simple functions and data members:
+Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version (///<) is preferred for simple functions and data members:
 
 ```cpp
  /// Example class
