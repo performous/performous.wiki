@@ -47,7 +47,7 @@ Source code files should be documented with the following Doxygen comment struct
  /// @file
  /// Example file
 
-Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version (///<) is preferred for simple functions and data members:
+Classes should be documented where they are defined. Functions should be documented in the class definition (especially public functions) or at function definition (.cc file) but not both. The shorter end-of-the-line version is preferred for simple functions and data members:
 
  /// Example class
  class Example {
