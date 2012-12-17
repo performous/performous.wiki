@@ -52,9 +52,9 @@ Classes should be documented where they are defined. Functions should be documen
  /// Example class
  class Example {
  public:
-     Example(): m_value() {}   ///< Constructor zero-initializes the value
-     int getValue() const { return m_value; }   ///< Get the value
-     void setValue(int value);   ///< Set the value. @throw std::logic_error if value is unacceptable
+     Example(): m_value() {}  ///< Constructor zero-initializes the value
+     int getValue() const { return m_value; }  ///< Get the value
+     void setValue(int value);  ///< Set the value. @throw std::logic_error if value is unacceptable
      /// This function does this and that
      /// @return The result of those
      int process();
