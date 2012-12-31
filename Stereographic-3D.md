@@ -54,4 +54,6 @@ Notice that the height of the 3D modes is more than twice the usual height. This
 
 On Windows it might be possible to use Nvidia's driver-driven 3D support with Performous without actually enabling Stereo3D in Performous itself. Please refer to Nvidia documentation for details.
 
+http://www.nvidia.com/object/3d-vision-main.html
+
 <br clear="both"/>
