@@ -10,16 +10,11 @@ To get started, [[Building and installing from source|retrieve the current devel
 
 We prefer everyone using Git from the start instead of sending patches etc. This allows easier future maintaining and automatic author tracking, not to mention that we'd like you to stay with the project and make further improvements :)
 
-# Get the latest code (see above), then make and commit your changes locally.
-## Each new feature must be done as a separate branch: git checkout -b myfeature
-## Trivial bugfixes can be done directly to master branch but every bugfix and change should be done as a separate git commit.
-# Register to [https://guthub.com/ Github] and tell your username in IRC (see above) so that you can be given write access there.
-# Setup Git with your name, email and Github keys, and get familiar with the basics (see [[Git Help]]).
-# Use developer-only read/write URL: git remote set-url origin git@github.com:performous/performous.git
-# Push your changes to official repository:
-## If you made a new branch: git push origin myfeature --set-upstream
-## If you made changes to existing branch: git push
-## You may have to git pull and merge any changes that other developers may have done after you last pulled before you are able to push.
-# Most of the above steps only need to be once. Normal development consists mainly of pulling, pushing and making commits.
+If you are not familiar with Git, there is plenty of good documentation on Github and elsewhere:
+* [https://help.github.com/articles/set-up-git Set up Git]
+* [https://help.github.com/articles/fork-a-repo Fork a repo]
+* [http://sixrevisions.com/resources/git-tutorials-beginners/ Git tutorials for beginners]
+
+[https://github.com/performous/performous/fork_select Make a fork of Performous] to your own Github account, make your changes and finally send us a pull request, so that we can add your work to Performous. If you wish to join the team and directly commit to Performous, edit this wiki or do other maintenance, tell us your account name and we'll add it.
 
 '''Don't be afraid to ask for help if you get stuck or something is unclear!'''
