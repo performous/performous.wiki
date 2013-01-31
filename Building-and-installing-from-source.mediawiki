@@ -15,9 +15,9 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
 === Debian and Ubuntu ===
 
  sudo apt-get install git-core cmake build-essential gettext help2man \
-   libglew-dev libsdl1.2-dev libcairo2-dev librsvg2-dev libboost-all-dev \
-   libavcodec-dev libavformat-dev libswscale-dev libpng-dev libjpeg-dev \
-   libsamplerate0-dev libxml++2.6-dev portaudio19-dev \
+   libglew-dev libsdl1.2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
+   libboost-all-dev libavcodec-dev libavformat-dev libswscale-dev \
+   libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
    libopencv-dev libportmidi-dev ttf-mscorefonts-installer
 
 Alternatively, you can do:
