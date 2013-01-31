@@ -28,7 +28,7 @@ which installs all the build dependencies for the version in the repositories. I
 
 === Gentoo ===
 
- sudo emerge boost ffmpeg help2man libsamplerate libsdl libxmlpp git cmake glew opencv portmidi corefonts
+ sudo emerge boost git cmake help2man glew libsdl ffmpeg portaudio libxmlpp opencv portmidi corefonts
 
 === Fedora ===
 
