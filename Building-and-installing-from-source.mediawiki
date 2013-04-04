@@ -20,6 +20,8 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
    libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
    libopencv-dev libportmidi-dev ttf-mscorefonts-installer
 
+Notice: Dependency problems may prevent installation of portaudio19-dev. At least with Ubuntu 13.04 this can be solved by first installing libjack-jackd2-dev, even though that package is not actually needed for Performous.
+
 Alternatively, you can do:
 
  sudo apt-get build-dep performous
