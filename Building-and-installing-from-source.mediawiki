@@ -81,7 +81,7 @@ Tarballs of stable releases are also available for distributors but they are not
  mkdir build        # Make the build in a separate folder that you can easily clean up
  cd build
  cmake ../          # Prepare build and check that all dependencies are in place
- make -j4           # Compile everything
+ make -j4           # Compile everything (replace 4 with number of CPU cores)
  sudo make install  # Install
  performous         # Start the game
 
