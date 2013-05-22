@@ -3,8 +3,11 @@
 See [[Home#wiki-Support|the support section]] for info on how to contact us with problems.
 
 == Windows testing versions ==
-We have an [http://aave.performous.org/ci automated build system] that compiles the code straight from git every night. These builds also include binaries for performous-tools (most notably ss_extract). You are warned though - they haven't been tested at all.
+Windows portable 7z archive of version 0.7.0+, Wed 22nd May 2013: http://ubuntuone.com/7aPgtIf2QNxyjR0xtp9cj8
 
+<strike>We have an [http://aave.performous.org/ci automated build system] that compiles the code straight from git every night. These builds also include binaries for performous-tools (most notably ss_extract). You are warned though - they haven't been tested at all.</strike> The CI system is currently broken.
+
+<!--
 == Ubuntu PPA ==
 We have a [https://launchpad.net/~performous-team Launchpad PPA] where .deb binary packages are being built from git for both i386 and amd64 architectures. You can add the repository to your software sources and install the package by issuing the following command (karmic, lucid and maverick):
 
@@ -15,6 +18,7 @@ We have a [https://launchpad.net/~performous-team Launchpad PPA] where .deb bina
 '''Note:''' New packages for karmic are no longer uploaded. The latest one for it is from 2010-07-17.
 
 '''Note:''' The PPA is not updated automatically, but by hand, randomly and rather rarely.
+-->
 
 == Mac OSX ==
 <!-- 10 characters from the Git revision ID is more than enough -->
