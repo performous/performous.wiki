@@ -18,7 +18,7 @@
 |-
 |   [[Translations (Spanish)|es]]  || 3 months ago  || style="background-color:#CCEE00;" | 93 % || 181 || 4 || 8 || '''193''' || [https://github.com/performous/performous/tree/master/lang/es.po lang/es.po] ||
 |-
-|   [[Translations (Persian)|fa]]  || 3 months ago  || style="background-color:#00FF00;" | 98 % || 181 || 3 || 0 || '''184''' || [https://github.com/performous/performous/tree/master/lang/fa.po lang/fa.po] ||
+|   [[Translations (Persian)|fa]]  || 3 months ago  || style="background-color:#00FF00;" | 98 % || 181 || 3 || 0 || '''184''' || [https://github.com/performous/performous/tree/master/lang/fa.po lang/fa.po] || Translation is almost ready.
 |-
 |   [[Translations (Finnish)|fi]]  || 3 months ago  || style="background-color:#00FF00; font-weight: bold;" | 100 % || 193 || 0 || 0 || '''193''' || [https://github.com/performous/performous/tree/master/lang/fi.po lang/fi.po] ||
 |-
@@ -54,8 +54,15 @@ Table last updated: 2011-10-18 17:14:59+02:00 (based on git commit <tt>[http://p
 * the string <tt>"Visit performous.org\nfor free songs"</tt> refers to free as in ... (pending below)
 
 = General questions = 
-(this section needs some formatting love, just dumping my list here for now... possibly a simple template could be used to provide consistency?)
+(this section needs some formatting love, just dumping my list here for now... possibly a simple template could be used to provide consistency? maybe how to in start of each question!)
 
+=== How to start a new translation? ===
+You should first get the source code, create new file inside translation directory (translation file are located at ) then add your new file to your git master branch, commit and push your changes to remote server. for more information on pull, commit and push got to [link to git intro wiki page].
+
+=== How to edit an existing translation? ===
+You should first get the source code, edit the corresponding translation file (translation file are located at ) then commit and push your changes. for more information on pull, commit and push got to [link to git intro wiki page].
+=== Does performous support RTL languages? ===
+Technically performous has no RTL mode, but you can use performous with RTL translation (look at [[Translations (Persian)|fa]]).
 == General ==
 * '''game/instrumentgraph.cc[39]''':
  void InstrumentGraph::setupPauseMenu() {
