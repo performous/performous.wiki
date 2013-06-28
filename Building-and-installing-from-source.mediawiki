@@ -39,7 +39,7 @@ which installs all the build dependencies for the version in the repositories. I
  yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
    libsigc++20-devel glibmm24-devel libxml++-devel boost-devel \
    SDL-devel glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
-   portmidi-devel
+   portmidi-devel libjpeg-turbo-devel
 
 Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts install standard Windows fonts] for better compatibility. Go to the "Non-Free Fonts available on the net" section.
 
