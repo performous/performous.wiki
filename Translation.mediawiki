@@ -18,7 +18,7 @@
 |-
 |   [[Translations (Spanish)|es]]  || 3 months ago  || style="background-color:#CCEE00;" | 93 % || 181 || 4 || 8 || '''193''' || [https://github.com/performous/performous/tree/master/lang/es.po lang/es.po] ||
 |-
-|   [[Translations (Persian)|fa]]  || 3 months ago  || style="background-color:#00FF00;" | 98 % || 181 || 3 || 0 || '''184''' || [https://github.com/performous/performous/tree/master/lang/fa.po lang/fa.po] || Translation is almost ready.
+|   [[Translations (Persian)|fa]]  || 3 months ago  || style="background-color:#00FF00;" | 100 % || 146 || 0 || 0 || '''146''' || [https://github.com/performous/performous/tree/master/lang/fa.po lang/fa.po] || Translation is ready.
 |-
 |   [[Translations (Finnish)|fi]]  || 3 months ago  || style="background-color:#00FF00; font-weight: bold;" | 100 % || 193 || 0 || 0 || '''193''' || [https://github.com/performous/performous/tree/master/lang/fi.po lang/fi.po] ||
 |-
@@ -56,6 +56,17 @@ Table last updated: 2011-10-18 17:14:59+02:00 (based on git commit <tt>[http://p
 = General questions = 
 (this section needs some formatting love, just dumping my list here for now... possibly a simple template could be used to provide consistency? maybe how to in start of each question!)
 
+=== How to run performous with another translation? ===
+The easies way is to override all your localization by setting <tt>LC_ALL</tt>.
+for example for Farsi language you can run the game by following command in terminal:
+
+<tt>LC_ALL=fa_IR.utf8 performous</tt>
+
+or for Finnish you can run:
+
+<tt>LC_ALL=fi_FI.UTF-8 performous</tt>
+
+you can find out about localization with <tt>locale</tt> command. <tt>locale -a</tt> help you find out all locales available in your system. For more information about locale refer to [https://help.ubuntu.com/community/Locale]
 === How to start a new translation? ===
 You should first get the source code, create new file inside translation directory (translation file are located at ) then add your new file to your git master branch, commit and push your changes to remote server. for more information on pull, commit and push got to [link to git intro wiki page].
 
