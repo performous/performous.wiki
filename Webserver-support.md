@@ -16,6 +16,6 @@ You can add songs to the playlist by sending a post-request to [your-IP-address:
 
 _Note: At moment of writing the parser works, but it won't add it to the list yet, this will be implemented in a couple of days._
 
-### Controlling performous remotely <not implemented yet!>
+### Controlling performous remotely _not implemented yet!_
 Eventually you will be able to use your phone/tablet as a remote -control to navigate through performous' menu's and control the sound's volume.
 This will be done by sending POST-requests to [your-IP-address:8000/api/control] with messages like NAV_ENTER, NAVMENU_B_NEXT, NAVMENU_B_PREV etc. in it's request-body.
