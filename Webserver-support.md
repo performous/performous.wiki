@@ -1,5 +1,3 @@
-# Webserver support
-
 _Currently web-server support is still experimental and only available through the webserver-branch, this page will be updated frequently_
 
 at current state, the web-server listens to all incoming messages, this will become a configuration option later in development.
