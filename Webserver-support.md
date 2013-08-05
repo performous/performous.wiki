@@ -7,7 +7,7 @@ You can get a JSON-list of all the songs in your database by loading [your-IP-ad
 A JSON-list of the current playlist can be obtained from [your-IP-address:8000/api/getCurrentPlaylist.json].
 
 ### Adding songs to the database
-_Note: The page you get from loading [your-IP-address:8000] doesn't do anything at the moment, this will be implemented once the api is done._
+_Note: The page you get from loading [your-IP-address:8000] is only capable of viewing the playlist on page #2 i'm currently working on getting page 1 implemented.
 
 You can add songs to the playlist by sending a post-request to [your-IP-address:8000/api/add] with a single JSON-object put in the request-body from the database-list above. It will return <success> if it has been added properly and it will return <failure> when the song doesn't exist, you can test this with curl:
 `curl -X POST -H "Content-Type: application/json" -d '{ "Title": "ki-zu-na - haruka naru mono he",
