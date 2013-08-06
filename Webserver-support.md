@@ -21,4 +21,4 @@ Eventually you will be able to use your phone/tablet as a remote -control to nav
 This will be done by sending POST-requests to [your-IP-address:8000/api/control] with messages like NAV_ENTER, NAVMENU_B_NEXT, NAVMENU_B_PREV etc. in it's request-body.
 
 ### Known issues
-" characters in song descriptions aren't escaped yet.
+program sometimes segfaults due to improper thread locking.
