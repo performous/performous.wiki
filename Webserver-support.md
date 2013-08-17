@@ -5,6 +5,7 @@ at default it's disabled, you can choose to either:
 * enable it for all connections, this will allow you to access it from any device in your current network by accessing the IP-address of the pc that is running performous.
 
 note: the default web interface uses Jquery mobile and is therefore not compatible with android 2.3's default browser, however you can install an updated version of firefox or google chrome which does work.
+for full compatibility list see: http://jquerymobile.com/gbs/
 
 ### Reading the database
 You can get a JSON-list of all the songs in your database by loading [your-IP-address:8000/api/getDataBase.json] from any device (or use localhost if you're using the same machine to run performous)
