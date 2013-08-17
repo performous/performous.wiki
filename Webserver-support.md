@@ -1,6 +1,8 @@
-_Currently web-server support is still experimental and only available through the webserver-branch, this page will be updated frequently_
-
-at current state, the web-server listens to all incoming messages, this will become a configuration option later in development.
+###Enabling the webserver
+you can enable the webserver in options -> game -> Webserver access
+at default it's disabled, you can choose to either:
+* enable it for localhost only, this way you can open up a browser on a second screen for adding songs.
+* enable it for all connections, this will allow you to access it from any device in your current network by accessing the IP-address of the pc that is running performous.
 
 ### Reading the database
 You can get a JSON-list of all the songs in your database by loading [your-IP-address:8000/api/getDataBase.json] from any device (or use localhost if you're using the same machine to run performous)
@@ -17,9 +19,6 @@ You can remove songs from the playlist by sending the number of the song to /api
 pressing a song in the playlist-tab on the mobile website will display a confirm box, pressing OK will remove it from the list, pressing cancel, will do nothing.
 
 
-### Controlling performous remotely _[not implemented yet!]_
-Eventually you will be able to use your phone/tablet as a remote -control to navigate through performous' menu's and control the sound's volume.
-This will be done by sending POST-requests to [your-IP-address:8000/api/control] with messages like NAV_ENTER, NAVMENU_B_NEXT, NAVMENU_B_PREV etc. in it's request-body.
-
-### Known issues
-program sometimes segfaults due to improper thread locking.
+### Customizable options
+The web interface is a single index.html file inside the themes folder, if you create a different theme you can change the web interface too.
+in the options you can also specify the port on which the server should listen.
