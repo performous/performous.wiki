@@ -2,6 +2,7 @@ Performous currently supports songs in [[UltraStar format|UltraStar]] (singing),
 
 == Finding songs ==
 * Some free songs are available on [http://performous.org/songs performous.org]
+* [http://usdb.animux.de/ usdb.animux.de] has alot of songs in txt format, due to copyright issue's only the timecodes are provided, you need to find the corresponding song yourself.
 * Search the homepages / wikis / forums of the other games; e.g. there are some guitar-only songs at [http://fretsonfire.sourceforge.net/ Frets on Fire website]
 * Use [http://www.google.com Google] to search for songs / song torrents in specific format, e.g. [http://www.google.com/search?q=ultrastar+djpo UltraStar] or [http://www.google.com/search?q=frets+on+fire+filetype:torrent FoF].
 * Additionally, Performous comes with a tool named <b>[[ss_extract]]</b> that can be used for extracting your SingStar DVDs.
