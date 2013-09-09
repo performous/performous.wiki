@@ -3,7 +3,10 @@
 See [[Home#wiki-Support|the support section]] for info on how to contact us with problems.
 
 == Windows testing versions ==
-Windows portable 7z archive of version 0.7.0+, 9th June 2013 (f39f1f2): http://ubuntuone.com/5wsTajGr81ntG0DyDL5byV
+Windows portable 7z testing archive of version 0.7.0+:
+
+* 18th August 2013 (unknown commit) "WindowsTest10": http://ubuntuone.com/4ojVcCb02ik4gAQcBbvrOQ
+* 9th June 2013 (f39f1f2) "WindowsTest6": http://ubuntuone.com/5wsTajGr81ntG0DyDL5byV
 
 <strike>We have an [http://aave.performous.org/ci automated build system] that compiles the code straight from git every night. These builds also include binaries for performous-tools (most notably ss_extract). You are warned though - they haven't been tested at all.</strike> The CI system is currently broken.
 
