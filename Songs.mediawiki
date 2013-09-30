@@ -80,11 +80,18 @@ It is recommended to use an existing song as a template when making a new one. W
 
 Here is a list of tools that can aid in the creation of songs: [[Creation tools]]
 
-== Visuals ==
-Cover pictures, background images and music videos can be added in the way each format describes them. In addition, Performous can guess suitable files to use if the entries are missing or broken in the song metadata. This also allows you to simply drop media to the song folder so that it gets used without touching the songs themselves.
+=== Visuals and song files ===
+Cover pictures, background images and music videos and instruments can be added in the way each format describes them. In addition, Performous can guess suitable files to use if the entries are missing or broken in the song metadata. This also allows you to simply drop media to the song folder so that it gets used without touching the songs themselves.
+
+The general song is played along with all present instrument songs. When playing an instrument the according song (if present) is muted when missing notes.
 
 ==== File name rules ====
 * All rules are case-insensitive
 * '''Cover:''' <code>cover / album / label</code> with extension <code>png / jpeg / jpg / svg</code>
 * '''Background image:''' <code>bg / background</code> with extension <code>png / jpeg / jpg / svg</code>
 * '''Video:''' any name with extension <code>avi / mpg / mpeg / flv / mov / mp4</code>
+* '''General song:''' <code>song</code> with extension <code>ogg / mp3 / aac</code>
+* '''Guitar song:''' <code>guitar</code> with extension <code>ogg / mp3 / aac</code>
+* '''Bass song:''' <code>rhythm</code> with extension <code>ogg / mp3 / aac</code>
+* '''Drums song:''' <code>drums</code> with extension <code>ogg / mp3 / aac</code>
+* '''Vocal song:''' <code>vocals</code> with extension <code>ogg / mp3 / aac</code>
