@@ -25,3 +25,9 @@ pressing a song in the playlist-tab on the mobile website will display a confirm
 ### Customizable options
 The web interface is a single index.html file inside the themes folder, if you create a different theme you can change the web interface too.
 in the options you can also specify the port on which the server should listen.
+
+### Search 2.0
+for improved speed we'll migrate to "server-sided-search" instead of "client-side-search" (which turned out to be slow with large song databases).
+this works by sending a string to /api/search
+you can test this with:
+`curl -X POST -H "Content-Type: application/json" -d 'search-string' http://localhost:8000/api/search`
