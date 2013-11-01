@@ -18,3 +18,10 @@ Supports multiple vocal tracks as well as multiple guitar/drum tracks. Big Rock 
 * preview_start_time
 
 See [http://code.google.com/p/fofix/wiki/SongINIInstructions FoFiX INI documentation] for descriptions.
+
+=== Full band mode ===
+If you want to have a full-band song you have to use composer to export the song to midi and then use a midi editor (rosegarden) to merge the vocals with the frets-on-fire-midi file make sure the midi-tracks are named correctly!
+Vocals: PART VOCAL
+Guitar: PART GUITAR
+Drums: PART DRUMS
+Full band with dance is currently not supported.
