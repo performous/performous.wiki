@@ -10,13 +10,13 @@ This page is an attempt to document some of its internal behavior (which is high
 
 **Button** uniquely identifies a particular button on some device (not unique across different devices). Possible id values are generated with macros from controllers-buttons.ii include file and they have useful meanings such as "GENERIC_UP" or "GUITAR_RED".
 
-**Event** the main type of input event, contains very detailed info on any type of user input. Does not do auto-repeat, but gives abstraction and type detection of guitars and other types of devices.
+**Event** the main type of input event, contains very detailed info on any type of user input. Does not do auto-repeat, but gives abstraction and type detection of guitars and other types of devices. Emitted for key press, release or any other change of state (e.g. whammy bar).
 
-**NavButton** is a simple generic value describing a menu/navigational key (e.g. NAV_UP). 
+**NavButton** is a simple generic value describing a menu/navigational key (e.g. NAV_UP).
 
 **NavMenu** is closely related to NavButton but it abstracts the vertical and horizontal direction into primary axis (A) and secondary axis (B) menu navigation. This is used e.g. to allow guitar (vertical pick) to navigate menus where horizontal direction is required (song browser).
 
-**NavEvent** is a menu navigation event, generalized for all controller type so that the user doesn't need to know about controllers. Used in menus when controller type is not significant (such info is not available). Provides auto-repeat for NavButton values smaller than NAV_REPEAT. No information is available on on device type (e.g. guitar).
+**NavEvent** is a menu navigation event, generalized for all controller type so that the user doesn't need to know about controllers. Used in menus when controller type is not significant (such info is not available). Provides auto-repeat for NavButton enum values that follow NAV_REPEAT. Not emitted for key release.
 
 ## Receiving Events
 
