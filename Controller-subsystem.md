@@ -20,15 +20,15 @@ This page is an attempt to document some of its internal behavior (which is high
 
 ## Receiving Events
 
-In order to receive Events, a Device handle needs to be registered. Whenever a hardware event is received and detected by the controller subsystem internals, the device gets added to a queue called "orphans". Once there, it may be registered for receiving events by calling Controllers::getDevice(). This is currently polled by ScreenSing::prepare so that players can be joined when they press some button (and thus end up on the orphans list). The Device handle is shared and will be automatically disposed of when the associated DevicePtr smart pointer goes out of scope. This happens when the player "dies" due to inactivity or when the song ends.
+In order to receive Events, a Device needs to be registered. Whenever a hardware event is received and detected by the controller subsystem internals, the device gets added to a list called "orphans". Once there, it may be registered for receiving events by calling Controllers::registerDevice(SourceId). Listen to NavEvents for SourceIds. The Device will be automatically disposed of when the associated DevicePtr smart pointer goes out of scope. This happens when the player "dies" due to inactivity or when the song ends.
 
-Events may be disabled globally via Controllers::enableEvents(bool), in which case no devices get added to orphans and no events are queued until after re-enabled.
-
-When event processing is on, all received events are queued no matter if the device is in orphans or actually in use.
+Events may be disabled globally via Controllers::enableEvents(bool), in which case no devices get added to orphans and no events are queued until after re-enabled. This avoids infinitely growing orphan list and event queues when you don't plan to register any instruments. When event processing is on, all received events are queued no matter if the device is in orphans or actually in use.
 
 ## Receiving NavEvents
 
 This is simple, just call Controllers::getNav(). However, notice that this is called only by the main loop which then delivers the events to active screen's manageEvent function, so most likely you should never call that function directly.
+
+NavEvents are always enabled, even when the device is registered or when events are disabled.
 
 ## Hardware backends
 
