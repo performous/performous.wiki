@@ -31,6 +31,15 @@ The following are tools that can be used to create or edit the music files that 
 ** License: GPL3
 ** Source available: Yes
 
+* SongEasy [http://people.umass.edu/jvight/SongEasy/]
+** OS: Windows
+** License: CC BY-NC-SA 3.0 
+** Source available: Yes
+
+* Ultrastar Creator [http://sourceforge.net/projects/usc/]
+** OS: Windows
+** License: Unknown
+** Source available: Yes
 
 '''Guitar, Bass and Drums'''
 * Editor on Fire [http://code.google.com/p/editor-on-fire/] [http://www.t3-i.com/eof.htm]
