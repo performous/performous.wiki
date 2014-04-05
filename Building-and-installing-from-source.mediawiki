@@ -60,6 +60,21 @@ Building in Windows is a bit trickier since you cannot get the dependencies as e
 ==== Cross-compilation ====
 The dependencies can be cross-compiled for Windows from Debian/Ubuntu linux (possibly others too), using mingw32 cross compiler. The script in win32/cross-from-debian should download and compile everything automatically and there is also a script to cross-compile Performous itself after the dependencies. The process is quite long and can easily take over an hour (took 2 hours on a single-core 1.8GHz laptop). Note that you should use as new compiler as possible - GCC 4.5.0 seems to provide good results, whereas GCC 4.4.x's build is horribly unstable.
 
+download mxe (http://www.mxe.cc)
+```git clone -b master https://github.com/mxe/mxe.git```
+and edit the settings.mk file until it looks like this:
+```JOBS := 4
+MXE_TARGETS :=  i686-w64-mingw32.shared
+LOCAL_PKG_LIST := gettext sdl sdl2 boost portaudio ffmpeg portmidi pango gdk-pixbuf librsvg libsigc++ libxml++ glew libcdio
+.DEFAULT local-pkg-list:
+local-pkg-list: $(LOCAL_PKG_LIST)```
+then the usual "make" until it finishes (you can speedup the process by doing "make -j3", where 3 is the number of cpu cores you wish to use)
+then create a subdirectory in performous' source code directory and create a shellscript with the following contents:
+```MXE_PREFIX=/where/mxe/is/installed
+MXE_TARGET=i686-w64-mingw32.shared
+cmake .. -DPKG_CONFIG_EXECUTABLE=$MXE_PREFIX/usr/bin/$MXE_TARGET-pkg-config -DCMAKE_TOOLCHAIN_FILE=$MXE_PREFIX/usr/$MXE_TARGET/share/cmake/mxe-conf.cmake -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/lib/libboost_thread_win32-mt.dll -DENABLE_WEBCAM=OFF```
+Now you have the build files all set up, then it's the usual "make" and "make install".
+
 == Downloading and installing the sources ==
 
 === Obtain latest code ===
