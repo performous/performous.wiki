@@ -33,23 +33,24 @@ if done correctly you should have the file: /usr/include/boost/network/protocol/
 
 === Gentoo ===
 
- sudo emerge boost git cmake help2man glew libsdl ffmpeg portaudio libxmlpp opencv portmidi corefonts
+ sudo emerge boost git cmake help2man glew libsdl2 ffmpeg portaudio libxmlpp \
+   opencv portmidi corefonts
 
 === Fedora ===
 
 (You need [http://rpmfusion.org/Configuration RPM Fusion Free] repository for ffmpeg):
 
  yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
-   libsigc++20-devel glibmm24-devel libxml++-devel boost-devel \
-   SDL-devel glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
+   libsigc++20-devel glibmm24-devel libxml++-devel boost-devel SDL2-devel \
+   glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
    portmidi-devel libjpeg-turbo-devel
 
 Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts install standard Windows fonts] for better compatibility. Go to the "Non-Free Fonts available on the net" section.
 
 === OS X ===
 
- sudo port install git-core cmake help2man libsdl glew cairo librsvg portaudio \
-   libxmlxx2 boost +complete ffmpeg +avfilter
+ sudo port install git-core cmake help2man libsdl glew cairo librsvg boost \
+   libxmlxx2 portaudio +complete ffmpeg +avfilter
 
 Note: GCC 4.0.1 is very buggy and outdated. We recommend getting at least GCC 4.2 and using that to compile Performous. You will not need to switch the MacPorts default compiler, configuring CMake to use the new compiler is enough.
 
@@ -58,28 +59,31 @@ Note: GCC 4.0.1 is very buggy and outdated. We recommend getting at least GCC 4.
 Building in Windows is a bit trickier since you cannot get the dependencies as easily as in other systems. You should download the Git version (see [[Developing]]) and look at the scripts in win32 folder. They attempt to automatically set up the build environment (download and compile dependencies). Currently Visual Studio version seems to work better than GCC.
 
 ==== Cross-compilation ====
-The dependencies can be cross-compiled for Windows from Debian/Ubuntu linux (possibly others too), using mingw32 cross compiler. The script in win32/cross-from-debian should download and compile everything automatically and there is also a script to cross-compile Performous itself after the dependencies. The process is quite long and can easily take over an hour (took 2 hours on a single-core 1.8GHz laptop). Note that you should use as new compiler as possible - GCC 4.5.0 seems to provide good results, whereas GCC 4.4.x's build is horribly unstable.
 
-download mxe (http://www.mxe.cc)
+The dependencies can be cross-compiled for Windows from Debian/Ubuntu Linux (possibly others, too), using the MinGW32/MinGW54 cross compiler. Best results are currently achieved using the "M cross environment" aka. [MXE http://mxe.cc/]:
 
-git clone -b master https://github.com/mxe/mxe.git
+Get MXE:
+ git clone -b master https://github.com/mxe/mxe.git
 
-and edit the settings.mk file until it looks like this:
+Set up the settings.mk file (adjust JOBS to your number of CPU cores):
 
-JOBS := 4
-MXE_TARGETS :=  i686-w64-mingw32.shared
-LOCAL_PKG_LIST := gettext sdl sdl2 boost portaudio ffmpeg portmidi pango gdk-pixbuf librsvg libsigc++ libxml++ glew libcdio
-.DEFAULT local-pkg-list:
-local-pkg-list: $(LOCAL_PKG_LIST)
+ JOBS := 4
+ MXE_TARGETS :=  i686-w64-mingw32.shared
+ LOCAL_PKG_LIST := gettext sdl2 boost portaudio ffmpeg portmidi pango \
+   gdk-pixbuf librsvg libsigc++ libxml++ glew
+ .DEFAULT local-pkg-list:
+ local-pkg-list: $(LOCAL_PKG_LIST)
 
-then the usual "make" until it finishes (you can speedup the process by doing "make -j3", where 3 is the number of cpu cores you wish to use)
-then create a subdirectory in performous' source code directory and create a shellscript with the following contents:
+Run "make" to build the cross-compiler and packages (you can speed up the process by doing "make -j3", where 3 is the number of CPU cores you wish to use).
 
-MXE_PREFIX=/where/mxe/is/installed
-MXE_TARGET=i686-w64-mingw32.shared
-cmake .. -DPKG_CONFIG_EXECUTABLE=$MXE_PREFIX/usr/bin/$MXE_TARGET-pkg-config -DCMAKE_TOOLCHAIN_FILE=$MXE_PREFIX/usr/$MXE_TARGET/share/cmake/mxe-conf.cmake -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/lib/libboost_thread_win32-mt.dll -DENABLE_WEBCAM=OFF
+When building later, replace the plain cmake command with these commands:
 
-Now you have the build files all set up, then it's the usual "make" and "make install".
+ MXE_PREFIX=/where/mxe/is/installed
+ MXE_TARGET=i686-w64-mingw32.shared
+ cmake .. -DPKG_CONFIG_EXECUTABLE=$MXE_PREFIX/usr/bin/$MXE_TARGET-pkg-config \
+  -DCMAKE_TOOLCHAIN_FILE=$MXE_PREFIX/usr/$MXE_TARGET/share/cmake/mxe-conf.cmake \
+  -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/lib/libboost_thread_win32-mt.dll \
+  -DENABLE_WEBCAM=OFF
 
 == Downloading and installing the sources ==
 
@@ -104,7 +108,7 @@ Tarballs of stable releases are also available for distributors but they are not
  cd performous      # Where you downloaded the sources
  mkdir build        # Make the build in a separate folder that you can easily clean up
  cd build
- cmake ../          # Prepare build and check that all dependencies are in place
+ cmake ..           # Prepare build and check that all dependencies are in place
  make -j8           # Compile everything (replace 8 with number of CPU cores)
  sudo make install  # Install
  performous         # Start the game
