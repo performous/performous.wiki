@@ -60,7 +60,7 @@ Building in Windows is a bit trickier since you cannot get the dependencies as e
 
 ==== Cross-compilation ====
 
-The dependencies can be cross-compiled for Windows from Debian/Ubuntu Linux (possibly others, too), using the MinGW32/MinGW54 cross compiler. Best results are currently achieved using the "M cross environment" aka. [MXE http://mxe.cc/]:
+The dependencies can be cross-compiled for Windows from Debian/Ubuntu Linux (possibly others, too), using the MinGW32/MinGW54 cross compiler. Best results are currently achieved using the "M cross environment" aka. [http://mxe.cc/ MXE]:
 
 Get MXE:
  git clone -b master https://github.com/mxe/mxe.git
