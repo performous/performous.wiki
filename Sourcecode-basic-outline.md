@@ -5,6 +5,7 @@ performous' main.cc will initialize all components (create instances of the Game
 while(!game.isfinished()) {
 * draw
 * process input
+
 }
 
 ### Game object
