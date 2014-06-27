@@ -1,10 +1,11 @@
 A quick guide to understanding the program's structure and get developing fast.
 ### main
 performous' main.cc will initialize all components (create instances of the Game singlethon, screens and song/webserver/playlist objects) and then start the mainloop, the mainloop is pretty basic. The structure is somewhat similar to this:
-` while(!game.isfinished()) {
+
+while(!game.isfinished()) {
 * draw
 * process input
-} `
+}
 
 ### Game object
 The game object manages the drawing and the input of the game, it was formerly called screenmanager but that name was misleading since it did more than just managing screens. Unfortunately, due to it's history it's still declared in screen.hh
