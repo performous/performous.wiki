@@ -49,10 +49,82 @@ Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts 
 
 === OS X ===
 
- sudo port install git-core cmake help2man libsdl glew cairo librsvg boost \
-   libxmlxx2 portaudio +complete ffmpeg +avfilter
+* This instruction has been tested with OS X 10.9.3 and XCode 5.1.1
 
-Note: GCC 4.0.1 is very buggy and outdated. We recommend getting at least GCC 4.2 and using that to compile Performous. You will not need to switch the MacPorts default compiler, configuring CMake to use the new compiler is enough.
+* Install macports first, clean installation is preferred to avoid conflicts. Especially you should not have libsdl installed for compatibility reasons, and make sure that the ports that need to be compiled from source actually are compiled.
+
+* Update macports and its port list via '''sudo port selfupdate'''
+
+* Install gcc 4.8 via '''sudo port install gcc48''', we need it because compiling with the default compiler will not work. This will take a few minutes.
+
+* Install a version of boost compiled with gcc 4.8 via '''sudo port install boost +gcc48'''. This will currently compile boost from source and will take some time. For my MacBook it took 36 minutes, so grab a cup of coffee while compiling.
+
+* Install glib2 via '''sudo port install glib2-devel'''
+
+* Install libsigc++ and libxmlc++ and their dependencies from sources with gcc 4.8 via '''sudo port install -sR libsigcxx2 configure.compiler=macports-gcc-4.8''' and '''sudo port -sR install libxmlxx2 configure.compiler=macports-gcc-4.8'''. This will take you a little under 20 minutes in total.
+
+* Patch the portfile of ffmpeg to include a variant for SDL support. This way we can disable the variant to lift ffmpeg's dependency on SDL. This prevents problems with SDL and SDL2 interfering with each other.
+```
+cd $(port dir ffmpeg)
+sudo curl -O https://trac.macports.org/raw-attachment/ticket/43100/patch-sdl-variant.diff
+sudo patch -p0 < patch-sdl-variant.diff
+```
+
+In case the patch disappears, here it is in it's entirety.
+```
+Index: Portfile
+===================================================================
+--- Portfile	(revision 119813)
++++ Portfile	(working copy)
+@@ -74,7 +74,6 @@
+                 port:freetype \
+                 path:lib/libspeex.dylib:speex \
+                 port:libvpx \
+-                port:libsdl \
+                 port:bzip2 \
+                 port:zlib
+ 
+@@ -120,6 +119,8 @@
+         --enable-libfreetype \
+         --disable-indev=jack \
+         --disable-outdev=xv \
++        --disable-outdev=sdl \
++        --disable-ffplay \
+         --disable-vda \
+         --mandir=${prefix}/share/man \
+         --enable-shared --enable-pthreads \
+@@ -198,6 +199,14 @@
+     configure.args-append --enable-libdc1394
+ }
+ 
++variant sdl description {Enable SDL support including sdl outdev and ffplay} {
++    depends_lib-append      port:libsdl
++    configure.args-delete   --disable-outdev=sdl \
++                            --disable-ffplay
++}
++  
++default_variants +sdl
++
+ variant gpl2 description {Enable GPL code, license will be GPL-2+} {
+     configure.args-append   --enable-gpl \
+                             --enable-postproc \
+```
+
+* Install libsdl2 via '''sudo port install libsdl2'''
+
+* Install ffmpeg via '''sudo port install ffmpeg +avfilter -sdl'''. This will take you around 5 minutes.
+
+* Install rest of the dependencies via '''sudo port install cmake help2man glew cairo librsvg portaudio +complete portmidi opencv dylibbundler'''
+
+* Clone from git as per the other build instructions
+
+* Run the provided build script '''performous-app-build.sh''' in osx-tools
+
+* This should create a file '''Performous.dmg''' in that directory. Mount that and drag Performous to Applications to install.
+
+* You'll most likely need to visit the audio configuration first in the configure menu. Also check the wiki for supported paths for songs.
+
+* Play and have fun!
 
 === Windows ===
 
