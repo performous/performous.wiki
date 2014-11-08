@@ -54,6 +54,8 @@ Once you have found a working configuration, go to the configuration menu (acces
 ** The audio library has trouble aquiring devices. Make sure other apps are not using them, try configuring different device into use, or disable the device that causes trouble (you might get help on identifying it by running <code>performous --log audio/.*</code>
 * '''The game crashes/quits after entering new settings in audio devices screen.'''
 ** The audio backend library has hanged, it has some trouble closing the devices so Performous detects this and quits. Your new settings are saved beforehand so a simple restart of the program should apply them.
+* '''The vocals in the audio track are distorted or muted.'''
+** Center channel suppression might be enabled. Check the setting Suppress Center Channel in the audio configuration and disable it.
 
 One problem worth a special mention is PulseAudio, an audio server used by modern Linux distros. If you are having any audio issues, try starting Performous with PulseAudio suspended:
 
