@@ -92,6 +92,8 @@ The only inputs are your microphone and drums. Exit when you are done.
 
 <code>Ctrl</code>+<code>v</code> or <code>Ctrl</code>+<code>Shift</code>+<code>v</code>: Mute or enable vocals track when it is possible (when a vocals.ogg file exist; see [[Real karaoke]] documentation).
 
+<code>Ctrl</code> + <code>C</code>: Toggle center channel suppression (in audio track).
+
 === Keyboard as guitar controller ===
 
 '''Note:''' Many keyboards don't allow pressing multiple keys simultaneously e.g. <code>F1</code>+<code>F2</code>+<code>↵</code>, so if you feel you're hits are not registered, try using Right Shift instead of Enter, or switch to numbers. The letter keys are for left-handed mode and the alternative letters for different keyboard layouts.
