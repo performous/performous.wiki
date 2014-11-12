@@ -27,10 +27,10 @@ the base objects (that some might consider global) of the game.
 
 screen*.cc/hh contain implementation of screens. A screen should ideally by only
 a "view" with as little game logic or other things in it as possible. Keyboard
-input, being tightly coupled with UIs, is also handled there. ScreenManager's
+input, being tightly coupled with UIs, is also handled there. Game*'s
 activateScreen("foo") function is used for moving from one screen to another.
 
-You may currently access ScreenManager by a singleton, but this is discouraged
+You may currently access Game* by a singleton, but this is discouraged
 and the singleton is to be removed because singletons are evil (but it is not
 buggy at the moment, so we are not rushing that).
 
