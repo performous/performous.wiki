@@ -8,7 +8,7 @@ The following are tools that can be used to create or edit the music files that 
 ** Source available: Yes
 
 
-* Karaoke Lyrics Editor [http://www.karlyriceditor.com/]
+* Karaoke Lyrics Editor [http://sourceforge.net/projects/karlyriceditor/]
 ** OS: Linux and Windows
 ** License: GPL3
 ** Source available: Yes
