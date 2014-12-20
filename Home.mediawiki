@@ -36,6 +36,7 @@ Performous supports songs in UltraStar, Frets on Fire and StepMania formats. Mic
 * [[Stereoscopic 3D]]
 * [[Theming]]
 * [[Sourcecode basic outline]]
+* [[ultrastar-txt tags]]
 
 ||
 == Development ==
