@@ -10,7 +10,7 @@ Be sure not to have multiple Performous versions installed at the same time. It 
 
 If you happen to be running one of these, please start by installing the following packages. If not, just skip this section and follow the instructions. We try to keep these lists accurate and up-to-date with the development version. If you find that something is missing or that there are unnecessary package installs, please fix it.
 
-Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) and PortMidi (MIDI drum support) are optional and can be left out if no support for these functions is required. Microsoft's fonts (mscorefonts) are also optional.
+Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) and PortMidi (MIDI drum support) are optional and can be left out if no support for these functions is required.
 
 === Debian and Ubuntu ===
 
@@ -18,7 +18,7 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
    libglew-dev libsdl2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
    libboost-all-dev libavcodec-dev libavformat-dev libswscale-dev libavresample-dev \
    libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
-   libopencv-dev libportmidi-dev ttf-mscorefonts-installer
+   libopencv-dev libportmidi-dev
 
 Notice: Dependency problems may prevent installation of portaudio19-dev. At least with Ubuntu 13.04 this can be solved by first installing libjack-jackd2-dev, even though that package is not actually needed for Performous.
 
@@ -28,24 +28,21 @@ Alternatively, you can do:
 
 which installs all the build dependencies for the version in the repositories. It might not be completely accurate for the current git version, but should get you pretty far.
 
-note: when building the webserver-branch you need CPP-netlib get the latest version from:http://cpp-netlib.org/ and unpack the folder named "boost" into /usr/include.
+Note: when building the webserver-branch you need CPP-netlib get the latest version from:http://cpp-netlib.org/ and unpack the folder named "boost" into /usr/include.
 if done correctly you should have the file: /usr/include/boost/network/protocol/http/server.hpp among some others.
 
 === Gentoo ===
 
  sudo emerge boost git cmake help2man glew libsdl2 ffmpeg portaudio libxmlpp \
-   opencv portmidi corefonts
+   opencv portmidi
 
 === Fedora ===
 
 (You need [http://rpmfusion.org/Configuration RPM Fusion Free] repository for ffmpeg):
 
- yum install git cmake gcc-c++ gettext gtk2-devel cairo-devel librsvg2-devel \
-   libsigc++20-devel glibmm24-devel libxml++-devel boost-devel SDL2-devel \
-   glew-devel ffmpeg-devel portaudio-devel help2man redhat-lsb opencv-devel \
-   portmidi-devel libjpeg-turbo-devel
-
-Maybe you would like to [http://fedorasolved.org/Members/khaytsus/improve-fonts install standard Windows fonts] for better compatibility. Go to the "Non-Free Fonts available on the net" section.
+ yum install git cmake gcc-c++ gettext cairo-devel librsvg2-devel libsigc++20-devel \
+   glibmm24-devel libxml++-devel boost-devel SDL2-devel glew-devel ffmpeg-devel \
+   portaudio-devel help2man redhat-lsb opencv-devel portmidi-devel libjpeg-turbo-devel
 
 === OS X ===
 
@@ -128,7 +125,7 @@ Index: Portfile
 
 === Windows ===
 
-Building in Windows is a bit trickier since you cannot get the dependencies as easily as in other systems. You should download the Git version (see [[Developing]]) and look at the scripts in win32 folder. They attempt to automatically set up the build environment (download and compile dependencies). Currently Visual Studio version seems to work better than GCC.
+Building in Windows is a bit trickier since you cannot get the dependencies as easily as in other systems. You should download the Git version (see [[Developing]]) and look at the scripts in win32 folder. They attempt to automatically set up the build environment (download and compile dependencies). Native builds should work with MSYS2, but have not been tested by anyone recently (that we know of, test reports welcome). The commonly used method is cross-compiling from Linux via MXE.
 
 ==== Cross-compilation ====
 
