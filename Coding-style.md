@@ -3,7 +3,7 @@
 Use good C++ style. No C strings (char*), atoi or other things you may have
 become familiar with when coding "C/C++".
 
-We are using the new C++11 standard but since compiler still lack some of the features, we try to be careful not to use any new features not supported by recent versions of GCC, Clang and MSVC. The compiler support is actually very good but you will quickly run into trouble with the new library additions.
+We are using the new C++11 standard but since the compiler still lacks some of the features, we try to be careful not to use any new features not supported by recent versions of GCC, Clang and MSVC. The compiler support is actually very good but you will quickly run into trouble with the new library additions.
 
 We do not use delete, delete[] or new[] and we avoid using "new". Instead,
 standard library containers are used when arrays are needed and
