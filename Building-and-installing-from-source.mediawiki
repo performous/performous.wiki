@@ -15,10 +15,10 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
 === Debian and Ubuntu ===
 
  sudo apt-get install git-core cmake build-essential gettext help2man \
-   libglew-dev libsdl2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
+   libepoxy-dev libsdl2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
    libboost-all-dev libavcodec-dev libavformat-dev libswscale-dev libavresample-dev \
    libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
-   libopencv-dev libportmidi-dev libepoxy-dev
+   libopencv-dev libportmidi-dev
 
 Notice: Dependency problems may prevent installation of portaudio19-dev. At least with Ubuntu 13.04 this can be solved by first installing libjack-jackd2-dev, even though that package is not actually needed for Performous.
 
@@ -41,7 +41,7 @@ if done correctly you should have the file: /usr/include/boost/network/protocol/
 (You need [http://rpmfusion.org/Configuration RPM Fusion Free] repository for ffmpeg):
 
  yum install git cmake gcc-c++ gettext cairo-devel librsvg2-devel libsigc++20-devel \
-   glibmm24-devel libxml++-devel boost-devel SDL2-devel glew-devel ffmpeg-devel \
+   glibmm24-devel libxml++-devel boost-devel SDL2-devel libepoxy-devel ffmpeg-devel \
    portaudio-devel help2man redhat-lsb opencv-devel portmidi-devel libjpeg-turbo-devel
 
 === OS X ===
@@ -111,7 +111,7 @@ Index: Portfile
 
 * Install ffmpeg via '''sudo port install ffmpeg +avfilter -sdl'''. This will take you around 5 minutes.
 
-* Install rest of the dependencies via '''sudo port install cmake help2man glew cairo librsvg portaudio +complete portmidi opencv dylibbundler'''
+* Install rest of the dependencies via '''sudo port install cmake help2man libepoxy cairo librsvg portaudio +complete portmidi opencv dylibbundler'''
 
 * Clone from git as per the other build instructions
 
@@ -139,7 +139,7 @@ Set up the settings.mk file (adjust JOBS to your number of CPU cores):
  JOBS := 4
  MXE_TARGETS :=  i686-w64-mingw32.shared
  LOCAL_PKG_LIST := gettext sdl2 boost portaudio ffmpeg portmidi pango \
-   gdk-pixbuf librsvg libsigc++ libxml++ glew
+   gdk-pixbuf librsvg libsigc++ libxml++ libepoxy
  .DEFAULT local-pkg-list:
  local-pkg-list: $(LOCAL_PKG_LIST)
 
@@ -151,7 +151,7 @@ When building later, replace the plain cmake command with these commands:
  MXE_TARGET=i686-w64-mingw32.shared
  cmake .. -DPKG_CONFIG_EXECUTABLE=$MXE_PREFIX/usr/bin/$MXE_TARGET-pkg-config \
   -DCMAKE_TOOLCHAIN_FILE=$MXE_PREFIX/usr/$MXE_TARGET/share/cmake/mxe-conf.cmake \
-  -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/lib/libboost_thread_win32-mt.dll \
+  -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/bin/libboost_thread_win32-mt.dll \
   -DENABLE_WEBCAM=OFF
 
 == Downloading and installing the sources ==
@@ -190,4 +190,4 @@ Optionally, if you want to change installation path or do other compile-time con
 
 There are also graphical interfaces for CMake, e.g. cmake-qt-gui on Ubuntu. Running cmake or ccmake is not required with GUI tools.
 
-Performous cannot be run directly from the build folder, so installation is always required. Modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
+Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
