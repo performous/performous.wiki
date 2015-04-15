@@ -1,3 +1,7 @@
+###compiling the webserver branch
+For the webserver branch you need cpp-netlib, installing cpp-netlib is as easy as copying the "boost" folder to /usr/include
+note that cpp-netlib 0.10 needs boost 1.54 to work and cpp-netlib 0.11 needs boost 1.57 and libssl-dev to work!
+
 ###Enabling the webserver
 you can enable the webserver in options -> game -> Webserver access
 at default it's disabled, you can choose to either:
