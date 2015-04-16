@@ -1,5 +1,5 @@
 ###compiling the webserver branch
-For the webserver branch you need cpp-netlib, installing cpp-netlib is as easy as copying the "boost" folder to /usr/include
+For the webserver branch you need cpp-netlib, installing cpp-netlib is as easy as copying the "boost" folder to /usr/include (when using MXE place it in /where/mxe/is/installed/usr/i686-W64-mingw32.shared/include")
 note that cpp-netlib 0.10 needs boost 1.54 to work and cpp-netlib 0.11 needs boost 1.57 and libssl-dev to work!
 
 ###Enabling the webserver
