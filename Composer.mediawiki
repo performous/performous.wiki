@@ -7,7 +7,7 @@ You can access binaries through the [http://performous.org/download downloads pa
 
 === Dependencies ===
 * CMake (build tool)
-* Qt 4.7 (QtCore, QtGui, QtXml, Phonon) Qt5 multimedia lib
+* Qt 5 or higher (QtCore, QtGui, QtXml, Phonon) Qt5 multimedia lib
 * FFmpeg libs (AVFormat)
 
 === Obtaining source code ===
