@@ -1,7 +1,7 @@
 # Getting Started
 * Download & Install
  * [[Binaries|http://performous.org/download]]
- * [[Building and installing from source]]
+ * [[From Source|Building and installing from source]]
  * [[Nightly Builds]]
 * [[Songs]]
 * [[Keys]]
@@ -23,13 +23,12 @@
 * [[Real karaoke]]
 * [[Stereoscopic 3D]]
 * [[Theming]]
-* [[Sourcecode basic outline]]
 * [[ultrastar-txt tags]]
-
 
 # Development
 * [[Developing]]
 * [[Code Walkthrough]]
+* [[Sourcecode basic outline]]
 * [[Translation]]
 * [[Debugging]]
 * [[Coding Style]]
