@@ -6,15 +6,13 @@ There are currently no nightly Windows builds available.
 
 # Ubuntu PPA 
 
-We have a [Launchpad PPA] where .deb binary packages are being built from git for both i386 and amd64 architectures. You can add the repository to your software sources and install the package by issuing the following command (
-
-
-
-karmic, lucid and maverick):
+We have a [Launchpad PPA] where .deb binary packages are being built from git for both i386 and amd64 architectures. You can add the repository to your software sources and install the package by issuing the following command:
 
     $ sudo add-apt-repository ppa:performous-team/daily && sudo apt-get update && sudo apt-get install performous
 
-We currently support Trusty, Vivid, Wily and Xenial. Users of Trusty should also add ppa:tobix/epoxy or Performous will just crash.
+We currently support Trusty (14.04), Vivid (15.04), Wily (15.10) and Xenial (16.04).
+
+**WARNING:** Users of Trusty should also add ppa:tobix/epoxy or Performous will just crash.
 
 [Launchpad PPA]: https://launchpad.net/~performous-team/+archive/ubuntu/daily 
 
