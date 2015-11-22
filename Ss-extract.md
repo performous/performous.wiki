@@ -1,1 +1,0 @@
-The page has been renamed to [[SingStar ripper]]. Please update your links.
