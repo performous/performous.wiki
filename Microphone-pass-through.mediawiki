@@ -36,3 +36,60 @@ pcm.usbrec {
   }
 }
 </pre>
+
+== JACK Audio Connection Kit ==
+To have lowest latency when using USB microphones, it's probably best to use the JACK Audio Connection Kit. It can be installed from package 'jackd' in Debian or Ubuntu. The simplest configuration is provided here for reference, assuming the use of the original Singstar red/blue USB microphones.<br><br>
+
+* Configuration
+Edit the following settings located on the Settings tab behind the Setup button:<br>
+- Input device: select you mic hardware<br>
+- Output device: select the output device<br>
+- Sample rate: change to 48000, 44100 doesn't seem to be supported by Performous (connection to JACK will fail)<br>
+- Channels I/O: set both to 2<br><br>
+
+* Connection
+For microphone pass through, system capture and playback must be connected for both channels (left/right).<br>
+Create a file called "jackd_connections.xml" in your home dir with the following contents:<br>
+
+<pre>
+<!DOCTYPE patchbay>
+<patchbay version="0.3.12" name="jackd_connections">
+ <output-sockets>
+  <socket exclusive="off" client="system" type="jack-audio" name="system">
+   <plug>capture_1</plug>
+   <plug>capture_2</plug>
+  </socket>
+ </output-sockets>
+ <input-sockets>
+  <socket exclusive="off" client="system" type="jack-audio" name="system">
+   <plug>playback_1</plug>
+   <plug>playback_2</plug>
+  </socket>
+ </input-sockets>
+ <slots/>
+ <cables>
+  <cable output="system" input="system" type="jack-audio"/>
+ </cables>
+</patchbay>
+</pre>
+
+Configure JACK to auto-load these connections by enabling "Activate Patchbay persistence" on the Options tab behind the Setup button, and entering the path to the file "jackd_connections.xml" there.<br><br>
+
+* Start JACK
+
+JACK must be started using the Start button. Tapping the microphone should now be audible on the speakers. If not, check the volume levels in the mixer and verify that mute is disabled.<br><br>
+
+* Use JACK in Performous
+
+In Performous:<br>
+- choose "Configure"<br>
+- choose "Audio Devices"<br>
+- change the output device to "system (2 in, 2 out)"<br>
+- change two mic devices to "system (2 in, 2 out)"<br><br>
+
+If there is an error in opening the system device:<br>
+- verify in JACK that the sample rate was set to 48000<br>
+- click the "Messages" button in JACK to check the log for connections and possible errors<br>
+- start Performous from a terminal window to and check the output for possible errors<br>
+
+Also note that Pulseaudio doesn't work well next to JACK, it's best to uninstall it or Google for a workaround.
