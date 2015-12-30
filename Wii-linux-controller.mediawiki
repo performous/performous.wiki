@@ -1,7 +1,7 @@
 Installation and configuration of cwiid : the linux wiimote driver
 
 == General notes ==
-The cwiid driver in the Ubuntu 9.10 repository doesn't work with the GHWT Guitar, you need to install the driver from the GIT repository.
+As of 4.0 the linux kernel has bluetooth support for wii hardware we still need to create controller mappings for these but at least they work.
 
 == Install the driver ==
 Extract the code of the repository and compile it :
