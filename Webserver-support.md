@@ -11,6 +11,9 @@ at default it's disabled, you can choose to either:
 note: the default web interface uses Jquery mobile and is therefore not compatible with android 2.3's default browser, however you can install an updated version of firefox or google chrome which does work.
 for full compatibility list see: http://jquerymobile.com/gbs/
 
+### API
+An API spec of the webserver can be found here: [Webserver API](https://github.com/performous/performous/wiki/Webserver-API)
+
 ### Reading the database
 You can get a JSON-list of all the songs in your database by loading [your-IP-address:8000/api/getDataBase.json] from any device (or use localhost if you're using the same machine to run performous)
 A JSON-list of the current playlist can be obtained from [your-IP-address:8000/api/getCurrentPlaylist.json].
