@@ -88,34 +88,6 @@ success
 ```
 failure
 ```
-# POST `/api/moveup`
-Moves a song up in the current playlist. Where post-data is the current place of the song in the playlist starting at 0.
-# Request post-data
-```
-1
-```
-### Success
-```
-ok
-```
-### Failure
-```
-failure
-```
-# POST `/api/movedown`
-Moves a song down in the current playlist. Where post-data is the current place of the song in the playlist starting at 0.
-# Request post-data
-```
-0
-```
-### Success
-```
-ok
-```
-### Failure
-```
-failure
-```
 # POST `/api/setposition`
 Sets a song to a specific position in the current playlist.
 # Request JSON post-data
