@@ -51,6 +51,21 @@ Gets configurable playlist timeout. The time to wait between songs.
 ```
 15
 ```
+# GET `/api/language`
+Gets all key-valuepairs regarding the webserver. This can be used to localize the webserver frontend.
+## Response
+```
+[  
+   {  
+      "msgid":"Artist",
+      "msgstr":"Artist"
+   },
+   {  
+      "msgid":"Creator",
+      "msgstr":"Creator"
+   }
+]
+```
 # POST `/api/add`
 Adds a song to back the current playlist.
 ## Request post-data
