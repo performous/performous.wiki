@@ -124,6 +124,49 @@ Index: Portfile
 
 * Play and have fun!
 
+=== macOS ===
+
+These instructions are slightly different from the OS X instructions, but have a lot in common. The descriptions for OS X are not sufficient to build Performous under macOS Sierra (10.12.5). Also, building with this tutorial makes the internal webserver work.
+
+* These instruction have been tested with macOS 10.12.5 and XCode 8.3.3.
+
+* Install macports first, clean installation is preferred to avoid conflicts.
+
+* Update macports and its port list via '''sudo port selfupdate'''
+
+* Install all dependencies necessary to build Performous with the integrated build-script using '''sudo port install'''
+
+** npm
+** boost
+** glib2-devel
+** libsigcxx2
+** libxmlxx2
+** libsdl2
+** ffmpeg +avfilter -sdl
+** cmake
+** help2man
+** libepoxy
+** cairo
+** librsvg
+** portaudio +complete
+** portmidi
+** opencv
+** dylibbundler
+
+* Clone Performous from git as per the other build instructions
+
+* Download cpp-netlib version 0.11.2 and extract the archive. 
+* Copy the content of the containing boost folder to /opt/local/include/boost
+
+* Run the provided build script '''performous-app-build.sh''' in osx-tools
+** There might be messages stating you need to install further dependencies for the build process. Follow on-screen instructions here
+
+* This should create a file '''Performous.dmg''' in that directory. Mount that and drag Performous to Applications to install.
+
+* You'll most likely need to visit the audio configuration first in the configure menu. The integrated webserver can also be configured. Also check the wiki for supported paths for songs.
+
+* Play and have fun!
+
 === Windows ===
 
 Building in Windows is a bit trickier since you cannot get the dependencies as easily as in other systems. You should download the Git version (see [[Developing]]) and look at the scripts in win32 folder. They attempt to automatically set up the build environment (download and compile dependencies). Native builds should work with MSYS2, but have not been tested by anyone recently (that we know of, test reports welcome). The commonly used method is cross-compiling from Linux via MXE.
