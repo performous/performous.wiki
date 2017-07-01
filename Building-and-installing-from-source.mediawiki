@@ -93,6 +93,7 @@ and also these, in ~/.macports/macports.conf (largely they're the same things as
 * libsdl2
 * ffmpeg
 * cmake
+* jsoncpp
 * help2man
 * libepoxy
 * librsvg
@@ -106,7 +107,9 @@ and also these, in ~/.macports/macports.conf (largely they're the same things as
 *** Note: Libraries that are required by other dependencies are absent from this list (since they will be installed automatically) in order to simplify the instructions.
 *** Note: Dependencies marked with an asterisk are not available or are outdated in Macports and should be obtained elsewhere.
 
-4. Download asioc++ and cpp-netlib version 0.11.2
+4. Download dylibbundler, asioc++ and cpp-netlib version 0.11.2
+
+* Download dylibbundler from https://github.com/auriamg/macdylibbundler/ and install it according to the README.
 * Download asioc++ from http://think-async.com/Asio/Download, extract it, and open a terminal. Navigate to the folder where the asio folder is, and type the following:
 
  mkdir asio-build && cd asio-build
