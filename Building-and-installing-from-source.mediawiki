@@ -45,127 +45,105 @@ if done correctly you should have the file: /usr/include/boost/network/protocol/
    portaudio-devel help2man redhat-lsb opencv-devel portmidi-devel libjpeg-turbo-devel \
    pango-devel jsoncpp-devel 
 
-=== OS X ===
-
-* This instruction has been tested with OS X 10.9.3 and XCode 5.1.1
-
-* Install macports first, clean installation is preferred to avoid conflicts. Especially you should not have libsdl installed for compatibility reasons, and make sure that the ports that need to be compiled from source actually are compiled.
-
-* Update macports and its port list via '''sudo port selfupdate'''
-
-* Install gcc 4.8 via '''sudo port install gcc48''', we need it because compiling with the default compiler will not work. This will take a few minutes.
-
-* Install a version of boost compiled with gcc 4.8 via '''sudo port install boost +gcc48'''. This will currently compile boost from source and will take some time. For my MacBook it took 36 minutes, so grab a cup of coffee while compiling.
-
-* Install glib2 via '''sudo port install glib2-devel'''
-
-* Install libsigc++ and libxmlc++ and their dependencies from sources with gcc 4.8 via '''sudo port install -sR libsigcxx2 configure.compiler=macports-gcc-4.8''' and '''sudo port -sR install libxmlxx2 configure.compiler=macports-gcc-4.8'''. This will take you a little under 20 minutes in total.
-
-* Patch the portfile of ffmpeg to include a variant for SDL support. This way we can disable the variant to lift ffmpeg's dependency on SDL. This prevents problems with SDL and SDL2 interfering with each other.
-```
-cd $(port dir ffmpeg)
-sudo curl -O https://trac.macports.org/raw-attachment/ticket/43100/patch-sdl-variant.diff
-sudo patch -p0 < patch-sdl-variant.diff
-```
-
-In case the patch disappears, here it is in it's entirety.
-```
-Index: Portfile
-===================================================================
---- Portfile	(revision 119813)
-+++ Portfile	(working copy)
-@@ -74,7 +74,6 @@
-                 port:freetype \
-                 path:lib/libspeex.dylib:speex \
-                 port:libvpx \
--                port:libsdl \
-                 port:bzip2 \
-                 port:zlib
- 
-@@ -120,6 +119,8 @@
-         --enable-libfreetype \
-         --disable-indev=jack \
-         --disable-outdev=xv \
-+        --disable-outdev=sdl \
-+        --disable-ffplay \
-         --disable-vda \
-         --mandir=${prefix}/share/man \
-         --enable-shared --enable-pthreads \
-@@ -198,6 +199,14 @@
-     configure.args-append --enable-libdc1394
- }
- 
-+variant sdl description {Enable SDL support including sdl outdev and ffplay} {
-+    depends_lib-append      port:libsdl
-+    configure.args-delete   --disable-outdev=sdl \
-+                            --disable-ffplay
-+}
-+  
-+default_variants +sdl
-+
- variant gpl2 description {Enable GPL code, license will be GPL-2+} {
-     configure.args-append   --enable-gpl \
-                             --enable-postproc \
-```
-
-* Install libsdl2 via '''sudo port install libsdl2'''
-
-* Install ffmpeg via '''sudo port install ffmpeg +avfilter -sdl'''. This will take you around 5 minutes.
-
-* Install rest of the dependencies via '''sudo port install cmake help2man libepoxy cairo librsvg portaudio +complete portmidi opencv dylibbundler'''
-
-* Clone from git as per the other build instructions
-
-* Run the provided build script '''performous-app-build.sh''' in osx-tools
-
-* This should create a file '''Performous.dmg''' in that directory. Mount that and drag Performous to Applications to install.
-
-* You'll most likely need to visit the audio configuration first in the configure menu. Also check the wiki for supported paths for songs.
-
-* Play and have fun!
-
 === macOS ===
 
-These instructions are slightly different from the OS X instructions, but have a lot in common. The descriptions for OS X are not sufficient to build Performous under macOS Sierra (10.12.5). Also, building with this tutorial makes the internal webserver work.
+These instructions will walk you through building Performous for macOS (10.9+) and bundling and packaging it inside a DMG ready to install. By default these instructions build the internal webserver, the extra tools (such as Singstar extractor; note, not all are currently working in macOS, even if they all do build succesfully), and support for webcam (via OpenCV)
 
 * These instruction have been tested with macOS 10.12.5 and XCode 8.3.3.
 
-* Install macports first, clean installation is preferred to avoid conflicts.
+1.  Install macports first, clean installation is preferred to avoid conflicts.
+2.  Update macports and its port list via 
+ sudo port selfupdate
 
-* Update macports and its port list via '''sudo port selfupdate'''
+* Most dependencies required to use the provided build script must be installed using MacPorts. A couple of them (marked with asterisks, below) are not available in this manner and will have to be obtained and built separately.
+You can use the default 
+  sudo port install <dependency_name>
+to install the dependencies and it's reported to work. However, official macOS releases are built using the following configuration parameters:
 
-* Install all dependencies necessary to build Performous with the integrated build-script using '''sudo port install'''
+ sudo /opt/local/bin/port -vsf install <package_name> -universal configure.compiler="clang" \ 
+ configure.cxx_stdlib="libc++" configure.macosx_deployment_target="10.9" \
+ configure.sdkroot="/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk" \
+ configure.cxxflags="-std=c++11 -mmacosx-version-min=10.9 -m64 -arch x86_64 -stdlib=libc++ \ 
+ -Wl,-headerpad_max_install_names" configure.cflags="-m64 -arch x86_64 -mmacosx-version-min=10.9 \
+ -Wl,-headerpad_max_install_names" configure.ldflags="-m64 -arch x86_64 -stdlib=libc++ \ 
+ -headerpad_max_install_names -mmacosx-version-min=10.9"
 
-** npm
-** boost
-** glib2-devel
-** libsigcxx2
-** libxmlxx2
-** libsdl2
-** ffmpeg +avfilter -sdl
-** cmake
-** help2man
-** libepoxy
-** cairo
-** librsvg
-** portaudio +complete
-** portmidi
-** opencv
-** dylibbundler
+and also these, in ~/.macports/macports.conf (largely they're the same things as the commandline parameters, but Macports is sometimes... well, special, in deciding which things can be configured via command-line and which cannot.
 
-* Clone Performous from git as per the other build instructions
+  build_arch          	x86_64
+  cxx_stdlib		libc++
+  configure.cxx_stdlib	libc++
+  macosx_deployment_target 10.9
+  configure.cxxflags  "-mmacosx-version-min=10.9 -m64 -arch x86_64 -stdlib=libc++ -Wl,-headerpad_max_install_names"
+  configure.cflags  "-mmacosx-version-min=10.9 -m64 -arch x86_64 -Wl,-headerpad_max_install_names"
+  configure.ldflags "-m64 -arch x86_64 -stdlib=libc++ -headerpad_max_install_names -mmacosx-version-min=10.9"
+  cxxflags  "-mmacosx-version-min=10.9 -m64 -arch x86_64 -stdlib=libc++ -Wl,-headerpad_max_install_names"
+  cflags  "-mmacosx-version-min=10.9 -m64 -arch x86_64 -Wl,-headerpad_max_install_names"
+  ldflags "-m64 -arch x86_64 -stdlib=libc++ -headerpad_max_install_names -mmacosx-version-min=10.9"
+  configure.sdkroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+  sdkroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk
+  universal_archs     	x86_64 noarch
+  buildmakejobs       	0
 
-* Download cpp-netlib version 0.11.2 and extract the archive. 
-* Copy the content of the containing boost folder to /opt/local/include/boost
+3. Dependencies
 
-* Run the provided build script '''performous-app-build.sh''' in osx-tools
-** There might be messages stating you need to install further dependencies for the build process. Follow on-screen instructions here
+* npm
+* boost
+* libxmlxx2
+* libsdl2
+* ffmpeg
+* cmake
+* help2man
+* libepoxy
+* librsvg
+* portaudio
+* portmidi
+* opencv
+* dylibbundler (*)
+* asio-c++ (*)
+* cppnetlib (*)
 
-* This should create a file '''Performous.dmg''' in that directory. Mount that and drag Performous to Applications to install.
+*** Note: Libraries that are required by other dependencies are absent from this list (since they will be installed automatically) in order to simplify the instructions.
+*** Note: Dependencies marked with an asterisk are not available or are outdated in Macports and should be obtained elsewhere.
 
-* You'll most likely need to visit the audio configuration first in the configure menu. The integrated webserver can also be configured. Also check the wiki for supported paths for songs.
+4. Download asioc++ and cpp-netlib version 0.11.2
+* Download asioc++ from http://think-async.com/Asio/Download, extract it, and open a terminal. Navigate to the folder where the asio folder is, and type the following:
 
-* Play and have fun!
+ mkdir asio-build && cd asio-build
+  ASIO_STANDALONE=1 CXXFLAGS="-std=c++11 -stdlib=libc++" CC="/usr/bin/clang" CXX="/usr/bin/clang++" ../asio-1.10.6/configure --prefix=/opt/local --with-boost=no
+ make check && sudo make install
+* Note: Make sure the path to configure is correct, here I am using the default folder to which asioc++ is extracted. 
+
+* Download cpp-netlib 0.11.2 from https://github.com/cpp-netlib/cpp-netlib/releases/tag/cpp-netlib-0.11.2-final
+* Extract it, and once again open a terminal. Navigate to where the cpp-netlib-0.11.2-final folder is, and type the following:
+
+ mkdir cppnetlib-build && cd cppnetlib-build
+ cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_CXX_FLAGS="-std=c++11 \
+ -stdlib=libc++ -arch x86_64 -Wl,-headerpad_max_install_names" -DCMAKE_OSX_DEPLOYMENT_TARGET=10.9 \ 
+ -DCMAKE_C_FLAGS="-Wl,-headerpad_max_install_names -arch x86_64" -DCMAKE_INSTALL_PREFIX=/opt/local/ \ 
+ -DCMAKE_EXE_LINKER_FLAGS=-headerpad_max_install_names -DCPP-NETLIB_BUILD_SHARED_LIBS=ON -DBUILD_SHARED_LIBS=ON \
+ -DCMAKE_SHARED_LINKER_FLAGS=-headerpad_max_install_names -DCMAKE_MACOSX_RPATH=ON -DCMAKE_OSX_ARCHITECTURES=x86_64 \
+ ../cpp-netlib-0.11.2-final
+ make -j0 test && sudo make install
+
+* Note: In Sierra, it is possible the mime-roundtrip test fails with a SIGSEGV while using boost 1.59. If this happens you need to install boost 1.60+ (instructions on doing so will require creating a custom port; you can find instructions to do this and the required files in the macports website)
+
+* Note: Make sure the path to configure is correct, here I am using the default folder to which asioc++ is extracted. 
+
+5. Clone Performous from git as per the other build instructions
+
+6. Run the provided build script
+* Open a terminal and navigate to performous/osx-tools/, then type
+ chmod +x ./performous-app-build.sh && ./performous-app-build.sh
+
+** Note: There might be messages stating you need to install further dependencies for the build process. Follow on-screen instructions here
+** Note: Make sure to edit the performous-app-build.sh script and change the MAKE_JOBS variable to a number suitable to your machine, as a rule-of-thumb, you should change it to the lesser of how many CPU cores or Gb of RAM your computer has. 
+
+7. This should create a file '''Performous.dmg''' in that directory. Mount that and drag Performous to Applications to install.
+
+8. You'll most likely need to visit the audio configuration first in the configure menu. The integrated webserver can also be configured. Also check the wiki for supported paths for songs.
+
+9. Play and have fun!
 
 === Windows ===
 
