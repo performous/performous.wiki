@@ -24,7 +24,7 @@
 |-
 | [[Translations (French)|French (fr)]] || style="background-color: #00FF00;" | 99&nbsp;% || 251 || 0 || 2 || '''253''' || [https://github.com/performous/performous/tree/master/lang/fr.po fr.po] || 
 |-
-| [[Translations (Hungarian)|Hungarian (hu)]] || style="background-color: #CCEE00;" | 88&nbsp;% || 224 || 0 || 29 || '''253''' || [https://github.com/performous/performous/tree/master/lang/hu.po hu.po] || 
+| [[Translations (Hungarian)|Hungarian (hu)]] || style="background-color: #CCEE00;" | 92&nbsp;% || 233 || 0 || 20 || '''253''' || [https://github.com/performous/performous/tree/master/lang/hu.po hu.po] || 
 |-
 | [[Translations (Italian)|Italian (it)]] || style="background-color: #CC9900;" | 63&nbsp;% || 160 || 21 || 72 || '''253''' || [https://github.com/performous/performous/tree/master/lang/it.po it.po] || 
 |-
@@ -40,7 +40,7 @@
 |-
 | [[Translations (Chinese)|Chinese (zh)]] || style="background-color: #CC9900;" | 62&nbsp;% || 157 || 20 || 76 || '''253''' || [https://github.com/performous/performous/tree/master/lang/zh.po zh.po] || 
 |}
-Table last updated: 2015-11-05 20:56:23+01:00 (based on git commit <tt>[https://github.com/performous/performous/commit/97a4e49098ba93797ae5a823363e8bda5063bfd3 97a4e49]</tt> @ 2015-11-05 20:55:33 +0100)
+Table last updated: 2017-07-17 23:42:28+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/e1737aeea762e2b19228a05bbdcb23c6dad7a173 e1737aee]</tt> @ 2017-07-17 22:27:37 +0200)
 
 = General consistency stuff =
 * ''Ctrl + K'' vs ''Ctrl+K'', ''Enter'' vs ''enter'' vs ''ENTER'', etc
