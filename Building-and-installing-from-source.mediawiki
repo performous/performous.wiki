@@ -152,7 +152,8 @@ and also these, in ~/.macports/macports.conf (largely they're the same things as
 
 Building with Homebrew is easier than with MacPorts. However, creation of a software bundle from a Homebrew-build fails, so you will need to run Performous from console.
 
- brew install boost cmake ffmpeg help2man icu4c portaudio portmidi opencv libepoxy librsvg libxml++3 sdl2
+ brew install boost cmake ffmpeg help2man icu4c portaudio portmidi \
+    opencv libepoxy librsvg libxml++3 sdl2
 
 Then follow the usual Performous build instructions. No special flags are required and you can do make install without sudo.
 
