@@ -28,7 +28,7 @@ Alternatively, you can do:
 
 which installs all the build dependencies for the version in the repositories. It might not be completely accurate for the current git version, but should get you pretty far.
 
-Note: when building the webserver-branch you need CPP-netlib get the latest version from:http://cpp-netlib.org/ and unpack the folder named "boost" into /usr/include.
+Note: when building the webserver-branch you need CPP-netlib version `0.11.2` which can be downloaded from here: https://github.com/cpp-netlib/cpp-netlib/archive/cpp-netlib-0.11.2-final.zip and unpack the folder named "boost" into /usr/include.
 if done correctly you should have the file: /usr/include/boost/network/protocol/http/server.hpp among some others.
 
 === Gentoo ===
