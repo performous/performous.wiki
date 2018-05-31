@@ -18,7 +18,7 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
    libepoxy-dev libsdl2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
    libboost-all-dev libavcodec-dev libavformat-dev libswscale-dev libavresample-dev \
    libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
-   libopencv-dev libportmidi-dev libcppnetlib-dev libjsoncpp-dev
+   libopencv-dev libportmidi-dev libcpprest-dev
 
 Notice: Dependency problems may prevent installation of portaudio19-dev. At least with Ubuntu 13.04 this can be solved by first installing libjack-jackd2-dev, even though that package is not actually needed for Performous.
 
@@ -27,9 +27,6 @@ Alternatively, you can do:
  sudo apt-get build-dep performous
 
 which installs all the build dependencies for the version in the repositories. It might not be completely accurate for the current git version, but should get you pretty far.
-
-Note: when building the webserver-branch you need CPP-netlib version `0.11.2` which can be downloaded from here: https://github.com/cpp-netlib/cpp-netlib/archive/cpp-netlib-0.11.2-final.zip and unpack the folder named "boost" into /usr/include.
-if done correctly you should have the file: /usr/include/boost/network/protocol/http/server.hpp among some others.
 
 === Gentoo ===
 
