@@ -1,14 +1,14 @@
 # Getting Started
 * Download & Install
- * [[Binaries|http://performous.org/download]]
- * [[From Source|Building and installing from source]]
- * [[Nightly Builds]]
+  * [[Binaries|http://performous.org/download]]
+  * [[From Source|Building and installing from source]]
+  * [[Nightly Builds]]
 * [[Songs]]
 * [[Keys]]
 * [[Gameplay]]
 * Tools
- * [[Composer]]
- * [[SingStar ripper]]
+  * [[Composer]]
+  * [[SingStar ripper]]
 
 # Documentation
 * [[Troubleshooting]]
