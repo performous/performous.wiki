@@ -53,7 +53,7 @@ mic channels which you can connect to USB audio interfaces for multitrack record
 Most mixers also have one or more aux-send/fx channels, which allow you to setup a monitor speaker.
 This is especially useful when you run performous in a stage setup where the performers will face the public.
 As seen in this picture:
-![](https://imgur.com/a/RM2gsMm)
+[Imgur](https://i.imgur.com/VR2328v.jpg)
 
 
 ### completely over the top
