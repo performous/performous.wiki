@@ -54,7 +54,8 @@ Most mixers also have one or more aux-send/fx channels, which allow you to setup
 This is especially useful when you run performous in a stage setup where the performers will face the public.
 As seen in this picture:
 ![](https://i.imgur.com/VR2328v.jpg)
-
+Usually the monitor speaker will have the microphone volume higher than the main mix for the public.
+Because the monitor speaker is facing the microphones it is essential to have dynamic microphones in this setup since they are less likely to end up in a feedback loop.
 
 ### completely over the top
 If you're going really professional we recommend a digital mixer. 
@@ -66,4 +67,7 @@ some examples are:
 Most, if not all, digital mixers offer multitrack USB recording for performous' pitch recognition.
 These digital mixers also offer the ability to connect stage boxes to them.
 This allows you to dump this box under the stage or under a table and connect all your mics and speakers to this box,
-which is than 
+which is than connected to your console via a single Ethernet cable.
+This also opens up the possibilities for using multiple monitor speakers and giving each participant it's own mix.
+This results in the following setup:
+![](https://i.imgur.com/RgVOmgR.jpg)
