@@ -26,7 +26,7 @@ some examples of good quality dynamic microphones:
  - Shure SM58
 
 Next up you need some way of connecting it to your PC.
-There are a lot of cheap USB audio interfaces that offer XLR inputs. (most mics use XLR cables)
+There are a lot of cheap USB audio interfaces that offer [XLR inputs](https://en.wikipedia.org/wiki/XLR_connector). (most mics use XLR cables)
 some examples:
 - Behringer U-Phoria UM2 USB (1 input)
 - Behringer Xenyx 302USB (1 input)
