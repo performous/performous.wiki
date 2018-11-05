@@ -26,7 +26,7 @@ some examples of good quality dynamic microphones:
  - Shure SM58
 
 Next up you need some way of connecting it to your PC.
-There are a lot of cheap USB audio interfaces that offer XLR inputs. (most mic's use XLR cables)
+There are a lot of cheap USB audio interfaces that offer XLR inputs. (most mics use XLR cables)
 some examples:
 - Behringer U-Phoria UM2 USB (1 input)
 - Behringer Xenyx 302USB (1 input)
@@ -67,7 +67,7 @@ some examples are:
 Most, if not all, digital mixers offer multitrack USB recording for performous' pitch recognition.
 These digital mixers also offer the ability to connect stage boxes to them.
 This allows you to dump this box under the stage or under a table and connect all your mics and speakers to this box,
-which is than connected to your console via a single Ethernet cable.
+which is then connected to your console via a single Ethernet cable.
 This also opens up the possibilities for using multiple monitor speakers and giving each participant it's own mix.
 This results in the following setup:
 ![](https://i.imgur.com/RgVOmgR.jpg)
