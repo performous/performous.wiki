@@ -13,7 +13,8 @@ There are several types of microphones but the most common are the dynamic and c
     - requires 48V phantom power
     - picks up a large area around the mic.
     - mainly used for phone calls, studio-recording or live youtube broadcasts.
-other types like ribbon microphones or carbon microphones are usually very expensive and mainly used for instruments.
+
+Other types like ribbon microphones or carbon microphones are usually very expensive and mainly used for instruments.
 For performous we recommend dynamic microphones as they are most commonly used with live singing performances
 and are the best in suppressing environment noise like for example the speakers you're using to play back the music.
 some examples of good quality dynamic microphones:
