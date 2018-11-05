@@ -32,6 +32,7 @@ some examples:
 - ESI MAYA 22 USB (1 input)
 - Behringer U-Phoria UMC202HD (2 inputs)
 - Presonus AudioBox USB 96 (2 inputs)
+
 This however does only provide an microphone input to your PC, it does not allow you to echo your voice over the speakers. for that you need a mixer. 
 
 ### advanced equipment
