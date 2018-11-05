@@ -13,6 +13,7 @@
 # Documentation
 * [[Troubleshooting]]
 * [[Audio Configuration]]
+* [[Audio equipment guide]]
 * [[Controller Configuration]]
 * [[Command Line Arguments]]
 * [[Video Configurations]]
