@@ -2,7 +2,7 @@ For the optimal experience when using performous we recommend using some good au
 This guide is here to offer some suggestions, it is not meant as a hard requirement.
 
 ### Basic requirements
-For the absolute basics you only need a microphone and some way to connect it to a pc.
+For the absolute basics you only need a microphone and some way to connect it to a PC.
 There are several types of microphones but the most common are the dynamic and condenser microphones.
 * Dynamic microphones - recommended.
     - Use a spool connected to a membrane.
@@ -10,41 +10,41 @@ There are several types of microphones but the most common are the dynamic and c
     - Used for singing in a live environment.
 * Condenser microphones - not recommended.
     - Uses a plate connected to an amplification circuit.
-    - requires 48V phantom power
-    - picks up a large area around the mic.
-    - mainly used for phone calls, studio-recording or live youtube broadcasts.
+    - Requires 48V phantom power.
+    - Picks up a large area around the mic.
+    - Mainly used for phone calls, studio-recording or live youtube broadcasts.
 
 Other types like ribbon microphones or carbon microphones are usually very expensive and mainly used for instruments.
 For performous we recommend dynamic microphones as they are most commonly used with live singing performances
 and are the best in suppressing environment noise like for example the speakers you're using to play back the music.
-some examples of good quality dynamic microphones:
- - behringer XM8500S (sold as single unit)
- - behringer XM1800S (sold in a pack of 3)
+Some examples of good quality dynamic microphones:
+ - Behringer XM8500S (sold as single unit)
+ - Behringer XM1800S (sold in a pack of 3)
  - Samson R21S
  - American audio VPS-20
  - Numark WM200
  - Shure SM58
 
 Next up you need some way of connecting it to your PC.
-There are a lot of cheap USB audio interfaces that offer [XLR inputs](https://en.wikipedia.org/wiki/XLR_connector). (most mics use XLR cables)
-some examples:
+There are a lot of cheap USB audio interfaces that offer [XLR inputs](https://en.wikipedia.org/wiki/XLR_connector) (most mics use XLR cables).
+Some examples:
 - Behringer U-Phoria UM2 USB (1 input)
 - Behringer Xenyx 302USB (1 input)
 - ESI MAYA 22 USB (1 input)
 - Behringer U-Phoria UMC202HD (2 inputs)
 - Presonus AudioBox USB 96 (2 inputs)
 
-This however does only provide an microphone input to your PC, it does not allow you to echo your voice over the speakers. for that you need a mixer. 
+This however does only provide a microphone input to your PC, it does not allow you to echo your voice over the speakers. For that you need a mixer. 
 
-### advanced equipment
+### Advanced equipment
 Going up from a simple audio interface we have an audio mixer, most cheap analog mixers will do.
 Keep in mind that most of these mixers only have a single stereo USB input (if any) so they may still require additional USB audio interfaces if you plan to use performous' pitch recognition. 
 If you use performous in karaoke mode (without pitch recognition) 
 you can ignore the audio interface requirement and only use the mixer instead.
 Some mixers to start with:
-- behringer Xenyx 802 / Xenyx 802 USB (only USB variant has 2ch USB recording)
+- Behringer Xenyx 802 / Xenyx 802 USB (only USB variant has 2ch USB recording)
 - Power Dynamics PDM-D301BT (with 2ch USB)
-- samson MDR430 (NO USB)
+- Samson MDR430 (NO USB)
 - Alesis Multimix 4 USB FX (with 2ch USB)
 
 These are fine for small scale karaoke at home comparable to a karaoke box in Asia where you get a small room with 2 mics. If you want more than 2 microphones however we start expanding to bigger mixers like for example the Midas DM12 (no USB) or the Behringer XENYX UFX1604 (16 track USB recording) 
@@ -57,7 +57,7 @@ As seen in this picture:
 Usually the monitor speaker will have the microphone volume higher than the main mix for the public.
 Because the monitor speaker is facing the microphones it is essential to have dynamic microphones in this setup since they are less likely to end up in a feedback loop.
 
-### completely over the top
+### Completely over the top
 If you're going really professional we recommend a digital mixer. 
 some examples are:
 - Behringer X32 (X32 / X32 compact / X32 producer / X32 RACK) 
