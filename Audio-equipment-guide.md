@@ -36,9 +36,14 @@ Some examples:
 
 This however does only provide a microphone input to your PC, it does not allow you to echo your voice over the speakers. For that you need a mixer. 
 
+> Q: let's say I am fine with not echoing my voice how do these USB interfaces work? Will I get another capture-only USB soundcard? How's the support of operating system? Will using Linux make me feel like a 2nd class citizen?
+
 ### Advanced equipment
 Going up from a simple audio interface we have an audio mixer, most cheap analog mixers will do.
 Keep in mind that most of these mixers only have a single stereo USB input (if any) so they may still require additional USB audio interfaces if you plan to use performous' pitch recognition. 
+
+> Q: why do I need USB input? My understanding is that the signal goes from singer to microphone connected to the mixer (most likely via XLR interface) and then ideally to both speakers and PC (USB *output* from the mixer point of view) where it is picked up by performous. The question regarding driver support for different platforms is the same as with XLR USB interfaces.   
+
 If you use performous in karaoke mode (without pitch recognition) 
 you can ignore the audio interface requirement and only use the mixer instead.
 Some mixers to start with:
