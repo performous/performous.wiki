@@ -11,7 +11,7 @@ First question you should ask yourself is how you're planning to use performous.
 
 * pitch-detection mode - scoring, voice visualization
 
-  Here a single microphone is an absolute minimum. In addition if you want to mix your voice with the song track (preferably containing suppressed original voice) you'll need a mixer with a USB input. Number of channels will limit number of players who can play simultaneously.
+  Here a single microphone is an absolute minimum. In addition if you want to mix your voice with the song track (preferably containing suppressed original voice) you'll need a mixer with USB outputs. What you are aiming for is a mixer with direct USB outputs, one direct output port for each microphone input.
 
 ### Basic requirements
 For the absolute basics you only need a microphone and some way to connect it to a PC.
