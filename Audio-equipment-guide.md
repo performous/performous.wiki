@@ -1,6 +1,17 @@
+
 For the optimal experience when using performous we recommend using some good audio equipment.
 This guide is here to offer some suggestions, it is not meant as a hard requirement.
 Performous may have some issues with microphones built into webcams or other equipment, but this equipment is not meant for singing/karaoke in the first place and is therefore not recommended.
+
+### Planning ###
+First question you should ask yourself is how you're planning to use performous. You may use performous in
+* karaoke mode - no scoring, no pitch detection
+
+  In theory you don't really need microphone if you're just sitting at the computer and want to learn lyrics or singing "into" speakers is not desired. For more true-karaoke-like feeling you should buy an external mixer. In this case USB mixer output is *not* required. Pass-through mode can be used as an alternative for mixer but usually gives sub-optimal results. 
+
+* pitch-detection mode - scoring, voice visualization
+
+  Here a single microphone is an absolute minimum. In addition if you want to mix your voice with the song track (preferably containing suppressed original voice) you'll need a mixer with a USB input. Number of channels will limit number of players who can play simultaneously.
 
 ### Basic requirements
 For the absolute basics you only need a microphone and some way to connect it to a PC.
