@@ -34,7 +34,7 @@ Some examples:
 - ESI MAYA 22 USB (1 input)
 - Behringer U-Phoria UMC202HD (2 inputs)
 - Presonus AudioBox USB 96 (2 inputs)
-- Singstar adapter -> the USB adapter that came with the PS2 game Singstar.
+- Singstar adapter (2 inputs) -> the USB adapter that came with the PS2 game Singstar.
 
 This however does only provide a microphone input to your PC, it does not allow you to echo your voice over the speakers. For that you need a mixer. Most, if not all USB audio interfaces are HID-compliant meaning that they will work with any operating system. They'll just appear as another sound card in your system's audio settings.
 
