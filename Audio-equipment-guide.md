@@ -1,9 +1,6 @@
-> Q: what is a "SingStar adapter" and will it work in Linux?
-
-> Tip: it probably would not be bad to mention possible issues a user can run into when using (probably too old) webcams with integrated mics (#417)
-
 For the optimal experience when using performous we recommend using some good audio equipment.
 This guide is here to offer some suggestions, it is not meant as a hard requirement.
+Performous may have some issues with microphones built into webcams or other equipment, but this equipment is not meant for singing/karaoke in the first place and is therefore not recommended.
 
 ### Basic requirements
 For the absolute basics you only need a microphone and some way to connect it to a PC.
@@ -37,16 +34,13 @@ Some examples:
 - ESI MAYA 22 USB (1 input)
 - Behringer U-Phoria UMC202HD (2 inputs)
 - Presonus AudioBox USB 96 (2 inputs)
+- Singstar adapter -> the USB adapter that came with the PS2 game Singstar.
 
-This however does only provide a microphone input to your PC, it does not allow you to echo your voice over the speakers. For that you need a mixer. 
-
-> Q: let's say I am fine with not echoing my voice how do these USB interfaces work? Will I get another capture-only USB soundcard? How's the support of operating system? Will using Linux make me feel like a 2nd class citizen?
+This however does only provide a microphone input to your PC, it does not allow you to echo your voice over the speakers. For that you need a mixer. Most, if not all USB audio interfaces are HID-compliant meaning that they will work with any operating system. They'll just appear as another sound card in your system's audio settings.
 
 ### Advanced equipment
 Going up from a simple audio interface we have an audio mixer, most cheap analog mixers will do.
-Keep in mind that most of these mixers only have a single stereo USB input (if any) so they may still require additional USB audio interfaces if you plan to use performous' pitch recognition. 
-
-> Q: why do I need USB input? My understanding is that the signal goes from singer to microphone connected to the mixer (most likely via XLR interface) and then ideally to both speakers and PC (USB *output* from the mixer point of view) where it is picked up by performous. The question regarding driver support for different platforms is the same as with XLR USB interfaces.   
+Keep in mind that most of these mixers only have a single stereo USB output (if any) so they may still require additional USB audio interfaces if you plan to use performous' pitch recognition. 
 
 If you use performous in karaoke mode (without pitch recognition) 
 you can ignore the audio interface requirement and only use the mixer instead.
