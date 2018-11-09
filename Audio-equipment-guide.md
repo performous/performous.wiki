@@ -62,9 +62,10 @@ Some mixers to start with:
 - Alesis Multimix 4 USB FX (with 2ch USB)
 
 These are fine for small scale karaoke at home comparable to a karaoke box in Asia where you get a small room with 2 mics. If you want more than 2 microphones however we start expanding to bigger mixers like for example the Midas DM12 (no USB) or the Behringer XENYX UFX1604 (16 track USB recording) 
-Some mixers like the Xenyx X2442 only have 2 channel USB but they provide direct outputs on the
+Please do some research on the USB capabilities of your mixer if you want to use performous' built-in pitch recognition! to use that you need some way of routing the raw microphone input to your pc. this can be done either with seperate USB audio interfaces using direct output, aux send or subgroup channels connected to them. or you can get a mixer that has multichannel recording like the Behringer XENYX UFX1604, but these are usually more expensive.
+Some mixers like, for example, the Xenyx X2442, only have 2 channel USB but they provide direct outputs on the
 mic channels which you can connect to USB audio interfaces for multitrack recording.
-Most mixers also have one or more aux-send/fx channels, which allow you to setup a monitor speaker.
+Most mixers also have one or more aux-send/fx channels, which can be routed to either a PC (for pitch recognition) or a monitor speaker.
 This is especially useful when you run performous in a stage setup where the performers will face the public.
 As seen in this picture:
 ![](https://i.imgur.com/VR2328v.jpg)
