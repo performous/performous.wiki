@@ -1,15 +1,14 @@
-###compiling the webserver branch
-For the webserver branch you need cpp-netlib, installing cpp-netlib is as easy as copying the "boost" folder from the cpp-netlib archive to /usr/include (when using MXE place it in /where/mxe/is/installed/usr/i686-W64-mingw32.shared/include")
-note that cpp-netlib 0.10 needs boost 1.54 to work and cpp-netlib 0.11 needs boost 1.57 and libssl-dev to work!
+### Compiling the webserver branch
+For the webserver branch you need `cpp-netlib`, installing `cpp-netlib` is as easy as copying the "boost" folder from the `cpp-netlib` archive to `/usr/include` (when using MXE place it in `/where/mxe/is/installed/usr/i686-W64-mingw32.shared/include`).
+Note that `cpp-netlib 0.10` needs `boost 1.54` to work and `cpp-netlib 0.11` needs `boost 1.57` and `libssl-dev` to work!
 
-###Enabling the webserver
-you can enable the webserver in options -> game -> Webserver access
-at default it's disabled, you can choose to either:
+### Enabling the webserver
+You can enable the webserver in options -> game -> Webserver access. By default it's disabled, you can choose to either:
 * enable it for localhost only, this way you can open up a browser on a second screen for adding songs.
 * enable it for all connections, this will allow you to access it from any device in your current network by accessing the IP-address of the pc that is running performous.
 
-note: the default web interface uses Jquery mobile and is therefore not compatible with android 2.3's default browser, however you can install an updated version of firefox or google chrome which does work.
-for full compatibility list see: http://jquerymobile.com/gbs/
+Note: the default web interface uses Jquery mobile and is therefore not compatible with android 2.3's default browser, however you can install an updated version of firefox or google chrome which does work.
+for full compatibility list see: http://jquerymobile.com/gbs/.
 
 ### API
 An API spec of the webserver can be found here: [Webserver API](https://github.com/performous/performous/wiki/Webserver-API)
