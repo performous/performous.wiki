@@ -86,3 +86,16 @@ which is then connected to your console via a single Ethernet cable.
 This also opens up the possibilities for using multiple monitor speakers and giving each participant it's own mix.
 This results in the following setup:
 ![](https://i.imgur.com/RgVOmgR.jpg)
+
+## Considerations for going wireless ##
+
+There are certain benefits of using wireless equipment - less clutter, avoiding tripping over cables and better flexibility to name a few. However some limitations should be taken into account as well:
+- latency
+
+  Several types of latency issues can be compensated in Performous, there is one type that cannot be. It is the time drift between a player singing into microphone and hearing his/her voice in the speakers. This problem is often seen when using bluetooth protocol with A2DP profile where latency typically achieve 100-150 ms. A possible solution is to use aptX low-latency codec (if the device supports it) but this is yet to be confirmed by a Performous user.
+
+- interference
+
+  Consider getting wireless microphones with configurable frequencies - especially if you want to use more than one unit at once. Note that older wireless microphones with fixed frequency of 800MHz are likely to get in trouble sharing the same bandwidth as 5G cellular networks. 
+
+- range, battery life, time to charge, etc.
