@@ -99,3 +99,17 @@ There are certain benefits of using wireless equipment - less clutter, avoiding 
   Consider getting wireless microphones with configurable frequencies - especially if you want to use more than one unit at once. Note that older wireless microphones with fixed frequency of 800MHz are likely to get in trouble sharing the same bandwidth as 5G cellular networks. 
 
 - range, battery life, time to charge, etc.
+
+## Example configurations
+
+### Setup using TV-internal speakers
+
+Requirements:
+- TV with AV RCA input for audio and video (this is sadly becoming less of a standard)
+- HDMI2AV adapter (you definitely want one with a power supplied by a USB port)
+
+Benefits:
+- you do not need a separate (set of) speakers saving some space in the room
+
+Limitations:
+- HDMI2AV adapter only outputs SD resolution
