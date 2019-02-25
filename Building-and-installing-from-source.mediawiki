@@ -18,7 +18,7 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
    libepoxy-dev libsdl2-dev libcairo2-dev libpango1.0-dev librsvg2-dev \
    libboost-all-dev libavcodec-dev libavformat-dev libswscale-dev libavresample-dev \
    libpng-dev libjpeg-dev libxml++2.6-dev portaudio19-dev \
-   libopencv-dev libportmidi-dev libcpprest-dev
+   libopencv-dev libportmidi-dev libcpprest-dev libglm-dev
 
 Notice: Dependency problems may prevent installation of portaudio19-dev. At least with Ubuntu 13.04 this can be solved by first installing libjack-jackd2-dev, even though that package is not actually needed for Performous.
 
@@ -194,6 +194,9 @@ When building later, replace the plain cmake command with these commands:
 Use [[Git Help|Git]] to get the latest development version from our public repository:
 
  git clone git://github.com/performous/performous.git
+ cd performous
+ git submodule init
+ git submodule update
 
 You'll need a Git client. The command line program is fine, but if you prefer graphical interface, you can install e.g. git-gui on Linux and [http://code.google.com/p/tortoisegit/ TortoiseGIT] on Windows.
 
