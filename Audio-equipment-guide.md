@@ -113,3 +113,4 @@ Benefits:
 
 Limitations:
 - HDMI2AV adapter only outputs SD resolution
+![](https://i.ibb.co/VYv87pW/hdmiav-performous.jpg)
