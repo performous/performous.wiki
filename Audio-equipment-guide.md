@@ -112,5 +112,5 @@ Benefits:
 - you do not need a separate (set of) speakers saving some space in the room
 
 Limitations:
-- HDMI2AV adapter only outputs SD resolution
+- HDMI2AV adapter only outputs SD resolution (some tv's also have audio in for VGA video which is another option)
 ![](https://i.ibb.co/VYv87pW/hdmiav-performous.jpg)
