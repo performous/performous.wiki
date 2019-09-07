@@ -20,10 +20,10 @@ The following are tools that can be used to create or edit the music files that 
 ** Source available: No
 
 
-* YASS [http://www.yass-along.com/]
+* Yass [http://www.yass-along.com/]
 ** OS: Linux, Windows, MacOS (32 bit only)
-** License: Unknown
-** Source available: No
+** License: GPL3
+** Source available: [Yes](https://github.com/sarutasan72/Yass)
 
 
 * UltraTools [http://www.ultratools.org/] [http://sourceforge.net/projects/ultratools/]
