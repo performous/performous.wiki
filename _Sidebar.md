@@ -24,7 +24,7 @@
 * [[Real karaoke]]
 * [[Stereoscopic 3D]]
 * [[Theming]]
-* [[ultrastar-txt tags]]
+* [[Ultrastar .txt Tags]]
 
 # Development
 * [[Developing]]
