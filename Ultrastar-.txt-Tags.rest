@@ -1,0 +1,75 @@
+UltraStar .txt is a karaoke format that starts with the song metadata followed by the notes/lyrics.
+The metadata is located at the start of the .txt file. All metadata lines start with a #, followed by the tag name in caps, a colon, and the value of that tag. (e.g. #TITLE:Never Gonna Give You Up)
+Performous supports the following tags:
+
+-#TITLE
+
+	The song's title.
+
+-#ARTIST
+
+	The song's artist.
+
+-#GENRE
+
+	The song's genre.
+
+-#EDITION
+
+	Edition of the song, usually either the game it was ripped from or the TV show it was featured in.
+
+-#CREATOR
+
+	The user who timed/created the song.
+
+-#LANGUAGE
+
+	The song's language.
+
+-#COVER
+
+	The relative path to the cover image.
+
+-#MP3
+
+	The relative path to the music, this is a bit misleading since an ogg, m4a, flac or almost any other audio file type works as well.
+
+-#VOCALS
+
+	If the song at #MP3 is an instrumental version you can add an audio file containing the vocals here.
+
+-#VIDEO
+
+	The relative path to the video.
+
+-#BACKGROUND
+
+	The relative path to the background image. If the song has a video, this will only be shown if: video playback is disabled in the settings; the system cannot render the video smoothly enough; the video is shorter than the song, the background will be shown after the video has ended.
+
+-#BPM
+
+	The BPM of the lyrics (usually the same as the song, but not always. Almost always automatically filled by whatever program you used to time the lyrics.)
+
+-#RELATIVE
+
+	Boolean value (YES/NO) that indicates whether the note timestamps are relative to the previous note (YES) or to the start of the song (NO). Default is NO.
+
+-#GAP
+
+	Enter a number in milliseconds to shift the timing of ALL the lyrics along by that amount. Positive numbers delay the lyrics, negative numbers do the opposite.
+
+-#VIDEOGAP
+
+	Enter a number in seconds to delay the video playback. For example: a VIDEOGAP of 5 will cause the video to start after the music has been playing for 5 seconds.
+
+-#PREVIEWSTART
+
+	While selected in the song browser, a short preview of the song will play, starting at this many seconds in. Defaults to halfway through the song.
+
+-#DUETSINGERP1
+
+-#DUETSINGERP2
+
+	These change the names displayed when assigning microphones at the start of a duet.
+
+There are many more UltraStar tags out there, but these are not supported by Performous.
