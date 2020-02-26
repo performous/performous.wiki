@@ -187,7 +187,7 @@ When building later, replace the plain cmake command with these commands:
 
 ==== Visual Studio ====
 
-All dependencies could be obtained from [vcpkg](https://github.com/microsoft/vcpkg).
+All dependencies could be obtained from https://github.com/microsoft/vcpkg.
 
 Suppose we want to build x64.
 
@@ -204,7 +204,7 @@ pause
 
 Note that vcpkg will print a hint about toolchain file CMake parameter - it will be useful later.
 
-Ensure that all libraries has been installed. [One possible issue source is paths encoding and experimental Windows UTF-8 support](https://gitlab.kitware.com/cmake/cmake/issues/19102#note_558431)
+Ensure that all libraries has been installed. One possible issue source is paths encoding and experimental Windows UTF-8 support, as described here: https://gitlab.kitware.com/cmake/cmake/issues/19102#note_558431
 
 2. Clone Performous, open folder with Visual Studio's folder view feature. Tested at VS2019, but should also works at VS2017.
 
@@ -215,7 +215,7 @@ Ensure that all libraries has been installed. [One possible issue source is path
   * BUILD_SHARED_LIBS to true
 * try to generate CMake cache. CMake should automatically find most dependencies, in case of errors we have to set some options manually. Note that all of libraries will live at %vcpkg_directory%/installed/x64-windows/ folder at subdirectories _debug/lib_, _lib_, and _include_ respectfully. Don't mix debug and release libraries.
 
-4. Probably you could get some compile errors caused by small compilers differences. In that case you could quickfix them [like in that pull request](https://github.com/performous/performous/pull/414). Also there some linker errors could be.
+4. Probably you could get some compile errors caused by small compilers differences. In that case you could quickfix them (example is https://github.com/performous/performous/pull/414) Also there some linker errors could be.
 
 5. Now that you could build and debug the game.
 
