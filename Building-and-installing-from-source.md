@@ -185,6 +185,42 @@ When building later, replace the plain cmake command with these commands:
   -DBoost_THREAD_LIBRARY_RELEASE=$MXE_PREFIX/usr/$MXE_TARGET/bin/libboost_thread_win32-mt.dll \
   -DENABLE_WEBCAM=OFF
 
+==== Visual Studio ====
+
+All dependencies could be obtained from [vcpkg](https://github.com/microsoft/vcpkg).
+
+Suppose we want to build x64.
+
+1. Install vcpkg and required packages:
+
+```cmd
+git clone https://github.com/Microsoft/vcpkg
+cd vcpkg
+call .\bootstrap-vcpkg.bat
+vcpkg install gtk:x64-windows sdl2:x64-windows portaudio:x64-windows portmidi:x64-windows opencv:x64-windows librsvg:x64-windows libsigcpp:x64-windows glibmm:x64-windows libxmlpp:x64-windows glm:x64-windows ffmpeg:x64-windows boost:x64-windows icu:x64-windows --keep-going
+vcpkg integrate install
+pause
+```
+
+Note that vcpkg will print a hint about toolchain file CMake parameter - it will be useful later.
+
+Ensure that all libraries has been installed. [One possible issue source is paths encoding and experimental Windows UTF-8 support](https://gitlab.kitware.com/cmake/cmake/issues/19102#note_558431)
+
+2. Clone Performous, open folder with Visual Studio's folder view feature. Tested at VS2019, but should also works at VS2017.
+
+3. Configure CMake:
+* set toolchain file (via GUI at VS2019 or directly in CMakeSettings.json at VS2017)
+* set options:
+  * ENABLE_SERVER to false (server requires additional libraries, you could try to additinally install them via vcpkg)
+  * BUILD_SHARED_LIBS to true
+* try to generate CMake cache. CMake should automatically find most dependencies, in case of errors we have to set some options manually. Note that all of libraries will live at %vcpkg_directory%/installed/x64-windows/ folder at subdirectories _debug/lib_, _lib_, and _include_ respectfully. Don't mix debug and release libraries.
+
+4. Probably you could get some compile errors caused by small compilers differences. In that case you could quickfix them [like in that pull request](https://github.com/performous/performous/pull/414). Also there some linker errors could be.
+
+5. Now that you could build and debug the game.
+
+Possibly you could get some issues with on or even all steps, but stay strong and you will fix them :)
+
 == Downloading and installing the sources ==
 
 === Obtain latest code ===
