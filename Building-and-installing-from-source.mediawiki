@@ -202,7 +202,7 @@ vcpkg integrate install
 pause
 ```
 
-Note that vcpkg will print a hint about toolchain file CMake parameter - it will be useful later.
+Note that vcpkg will print CMake's toolchain variable ``CMAKE_TOOLCHAIN_FILE``. We will need it a bit later.
 
 Ensure that all libraries has been installed. One possible issue source is paths encoding and experimental Windows UTF-8 support, as described here: https://gitlab.kitware.com/cmake/cmake/issues/19102#note_558431
 
@@ -211,9 +211,9 @@ Ensure that all libraries has been installed. One possible issue source is paths
 3. Configure CMake:
 * set toolchain file (via GUI at VS2019 or directly in CMakeSettings.json at VS2017)
 * set options:
-  * ENABLE_SERVER to false (server requires additional libraries, you could try to additinally install them via vcpkg)
-  * BUILD_SHARED_LIBS to true
-* try to generate CMake cache. CMake should automatically find most dependencies, in case of errors we have to set some options manually. Note that all of libraries will live at %vcpkg_directory%/installed/x64-windows/ folder at subdirectories _debug/lib_, _lib_, and _include_ respectfully. Don't mix debug and release libraries.
+  * ENABLE_WEBSERVER to OFF (server requires additional libraries, you could try to additinally install them via vcpkg)
+  * BUILD_SHARED_LIBS to ON
+* try to generate CMake cache. CMake should automatically find most dependencies, in case of errors we have to set some options manually. Note that all of libraries will live at ''%vcpkg_directory%/installed/x64-windows/'' subdirectories ''debug/lib'', ''lib'', and ''include'' respectfully. Don't mix debug and release libraries.
 
 4. Probably you could get some compile errors caused by small compilers differences. In that case you could quickfix them (example is https://github.com/performous/performous/pull/414) Also there some linker errors could be.
 
