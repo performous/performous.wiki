@@ -5,7 +5,7 @@ Performous currently supports songs in [UltraStar](UltraStar-format) (singing),
 # Finding songs
 
 -   Some free songs are available on [our homepage](http://performous.org/songs).
--   [USDB](http://usdb.animux.de/) has a lot of songs in [UltraStar-format](UltraStar format),
+-   [USDB](http://usdb.animux.de/) has a lot of songs in [UltraStar format](UltraStar-format),
     due to copyright issues only the timecodes are provided,
     you need to find the corresponding audio/video file yourself.
 -   Search the homepage/wiki/forum of other games; e.g. there are some guitar-only songs on
