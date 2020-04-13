@@ -5,7 +5,7 @@ Performous currently supports songs in [UltraStar](UltraStar-format) (singing),
 # Finding songs
 
 -   Some free songs are available on [our homepage](http://performous.org/songs).
--   [USDB](http://usdb.animux.de/) has a lot of songs in [UltraStar format](UltraStar format),
+-   [USDB](http://usdb.animux.de/) has a lot of songs in [UltraStar-format](UltraStar format),
     due to copyright issues only the timecodes are provided,
     you need to find the corresponding audio/video file yourself.
 -   Search the homepage/wiki/forum of other games; e.g. there are some guitar-only songs on
@@ -15,7 +15,7 @@ Performous currently supports songs in [UltraStar](UltraStar-format) (singing),
     [FoF](http://www.google.com/search?q=frets+on+fire+filetype:torrent).
 -   For dance songs you can use stepmania-online's huge
     [repository](http://stepmaniaonline.net/index.php?page=downloads).
--   Additionally, Performous comes with a [tool](SingStar ripper) that can be used for
+-   Additionally, Performous comes with a [tool](SingStar-ripper) that can be used for
     extracting your SingStar DVDs.
 
 # Installing songs
