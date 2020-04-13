@@ -1,4 +1,4 @@
-Performous currently supports songs in [UltraStar](UltraStar format) (singing),
+Performous currently supports songs in [UltraStar](UltraStar-format) (singing),
 [Frets on Fire](FoF format) (singing, instruments) and
 [StepMania](StepMania format) (dancing) formats.
 
