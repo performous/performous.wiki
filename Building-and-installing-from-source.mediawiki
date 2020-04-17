@@ -263,6 +263,8 @@ Tarballs of stable releases are also available for distributors but they are not
 
 === Build and install ===
 
+==== CMake ====
+
  cd performous      # Where you downloaded the sources
  mkdir build        # Make the build in a separate folder that you can easily clean up
  cd build
@@ -280,3 +282,15 @@ Optionally, if you want to change installation path or do other compile-time con
 There are also graphical interfaces for CMake, e.g. cmake-qt-gui on Ubuntu. Running cmake or ccmake is not required with GUI tools.
 
 Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
+
+==== Meson Build ====
+
+Experimental support is available for [https://mesonbuild.com/ Meson build system], which can be used instead of CMake.
+
+```
+meson build
+cd build
+ninja
+```
+
+Note: The Aubio library is not compiled in Meson build but needs to be installed on system, in addition to the usual dependencies listed in previous section. CMake compiles Aubio within Performous tree.
