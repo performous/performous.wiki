@@ -72,11 +72,11 @@ The only inputs are your microphone and drums. Exit when you are done.
 
 <code>Ctrl</code> + <code>S</code>: Toggle synthesizer mode.
 
-<code>Ctrl</code> + <code>F1</code>/<code>F2</code>: Adjust A/V delay (when the notes cross the black line).
+<code>Ctrl</code> + <code>,</code>/<code>.</code>: Adjust A/V delay (when the notes cross the black line).
 
-<code>Ctrl</code> + <code>F3</code>/<code>F4</code>: Adjust audio round-trip latency (easier with the synth mode enabled).
+<code>Ctrl</code> + <code>-</code>/<code>=</code>: Adjust audio round-trip latency (easier with the synth mode enabled).
 
-<code>Ctrl</code> + <code>F5</code>/<code>F6</code>: Adjust controller delay.
+<code>Ctrl</code> + <code>[</code>/<code>]</code>: Adjust controller delay.
 
 <code>Ctrl</code> + <code>A</code>: Toggle webcam background.
 
