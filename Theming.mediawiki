@@ -13,7 +13,7 @@ For dynamically modified text (e.g. song lyrics) text style (font, fill and outl
 
 You should verify that your theme works properly in very tall and very wide displays, over the range of aspect ratios supported by Performous (try resizing while running in windowed mode).
 
-3d objects are in the simple [http://en.wikipedia.org/wiki/Obj Wavefront Obj] format, which almost any 3d modelling program can export. Just be careful with alignment and normals so that your object appears the right way (especially Blender has been found to mess up things easily). Only the most basic features are supported.
+3d objects are in the simple [https://en.wikipedia.org/wiki/Wavefront_.obj_file Wavefront Obj] format, which almost any 3d modelling program can export. Just be careful with alignment and normals so that your object appears the right way (especially Blender has been found to mess up things easily). Only the most basic features are supported.
 
 === Notes ===
 * We ship all the fonts that we use together with Performous. Currently it is not possible to include fonts with themes.
