@@ -70,6 +70,20 @@ are supported.
 -   You cannot use `text-anchor:middle` in `tspan` as a bug in the SVG
     rendering library, *librsvg*, causes a segfault/crash on Windows.
     (Tronic's note in 2013: is this still relevant to current versions?)
+-   SVGs are rendered into PNG files and cached.  As of 57ad2fc7, there
+    does not seem to be any mechanism to seeing if cached images are
+    stale.  To update the cache, one must exit and restart Performous.
+-   In the default theme the document size for `intro_*.svg` files (e.g.
+    `intro_bg.svg`, `intro_configure.svg`, etc) is 1000px x 800px.
+-   SVG images in the default theme were created with an old version of
+    Inkscape.  When opening these images in a modern version of Inkscape
+    users may encounter the following dialog window.  Testing of updated
+    images utilizing 96 dots per inch (as opposed to the previously used
+    90 dots per inch) does not seem to affect presentation of themes.
+    It's assumed that this is a safe operation.
+
+![inkscape-update-dialog](https://user-images.githubusercontent.com/57542/105615738-ad09c980-5d87-11eb-9d10-da730a0d1cc9.png)
+
 
   [Wavefront Obj]: https://en.wikipedia.org/wiki/Wavefront_.obj_file
 
