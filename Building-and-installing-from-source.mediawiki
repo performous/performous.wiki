@@ -291,12 +291,18 @@ Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't wa
 
 ==== Meson Build ====
 
-Experimental support is available for [https://mesonbuild.com/ Meson build system], which can be used instead of CMake.
+Experimental support is available for the [https://mesonbuild.com/ Meson build system], which can be used instead of CMake.
+
+Instructions to build the application:
 
 ```
 meson build
 cd build
 ninja
 ```
+Finally, to install Performous:
+```
+ninja install
+```
 
-Note: The Aubio library is not compiled in Meson build but needs to be installed on system, in addition to the usual dependencies listed in previous section. CMake compiles Aubio within Performous tree.
+Note: The Aubio library is not compiled in the Meson build but must be installed on system, in addition to the usual dependencies listed in previous section (CMake compiles Aubio within Performous tree).
