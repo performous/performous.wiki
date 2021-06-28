@@ -289,7 +289,7 @@ There are also graphical interfaces for CMake, e.g. cmake-qt-gui on Ubuntu. Runn
 
 Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
 
-==== Meson Build ====
+==== Experimental Meson Build ====
 
 Experimental support is available for the [https://mesonbuild.com/ Meson build system], which can be used instead of CMake.
 
@@ -300,9 +300,21 @@ meson build
 cd build
 ninja
 ```
+
 Finally, to install Performous:
+
 ```
 ninja install
 ```
 
-Note: The Aubio library is not compiled in the Meson build but must be installed on system, in addition to the usual dependencies listed in previous section (CMake compiles Aubio within Performous tree).
+Building with [https://clang.llvm.org/ clang] is possible with the following instructions:
+
+```
+CC=clang CXX=clang++ meson buildclang
+cd buildclang
+ninja
+```
+
+By default, the build is debug optimized (eg, compiled with the options -g and -O2).
+
+Note: The Aubio library is not compiled in the Meson build but must be pre-installed on system, in addition to the usual dependencies listed in previous section (CMake compiles Aubio within Performous tree).
