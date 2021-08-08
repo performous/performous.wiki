@@ -311,7 +311,7 @@ CC=clang CXX=clang++ meson setup build.clang
 The following arguments are supported: usewebcam, usemididrum and usewebcam
 By default, meson build the application without support for the above.  To enable support, use:
 ```
-meson setup build.gcc -Dusewebcan=true -Dusemididrum=true -Dusewebcam=true
+meson setup build.gcc -Dusewebserver=true -Dusemididrum=true -Dusewebcam=true
 ...
 ```
 
@@ -328,3 +328,19 @@ meson uninstall -C build.gcc
 ```
 
 Note: At present time, the build scripts have not been tested with MSVC.
+
+==== Building an AppImage (Experimental) ====
+
+To build an [https://appimage.org/ AppImage] for performous, do the following:
+1. Install [https://appimage-builder.readthedocs.io/en/latest/intro/install.html AppImage-Builder]
+2. Setup, compile and install performous into an AppDir folder, using a modified prefix:
+``` 
+meson setup --prefix=/usr build.gcc -Dusewebcam=true -Dusewebserver=true -Dusemididrum=true
+meson compile -C build.gcc
+DESTDIR=./AppDir meson install -C build.gcc
+```
+3. Build the AppImage from the AppDir, using the recipe provided for performous, which contains all needed dependencies:
+```
+appimage-builder --recipe AppImageBuilder.yml --skip-test
+```
+Note that it is highly recommended to build the AppImage on the oldest LTS supported version of Ubuntu.
