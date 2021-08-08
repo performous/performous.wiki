@@ -291,7 +291,7 @@ Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't wa
 
 ==== Meson Build (Experimental) ====
 
-Experimental support is available for the [https://mesonbuild.com/ Meson build system], which can be used instead of CMake.
+Experimental support is available for the [https://mesonbuild.com/ Meson build system].
 
 Instructions to build and install the application:
 
@@ -322,7 +322,7 @@ meson setup --buildtype=release build.gcc
 ...
 ```
 
-Finally, the uninstall target can be used to remove previously installed files:
+Finally, the uninstall target can be used to remove all previously installed files:
 ```
 meson uninstall -C build.gcc
 ```
