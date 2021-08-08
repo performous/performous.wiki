@@ -340,7 +340,7 @@ meson setup --prefix=/usr build.gcc -Dusewebcam=true -Dusewebserver=true -Dusemi
 meson compile -C build.gcc
 DESTDIR=./AppDir meson install -C build.gcc
 ```
-# Build the AppImage from the AppDir, using the recipe provided for performous, which contains all needed dependencies:
+#: Build the AppImage from the AppDir, using the recipe provided for performous, which contains all needed dependencies:
 ```
 appimage-builder --recipe AppImageBuilder.yml --skip-test
 ```
