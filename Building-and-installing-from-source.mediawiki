@@ -193,7 +193,7 @@ Each come with their own difficulties but are explained in the sections ahead.
 
 We used Visual Studio Community Edition 2019 to create our native Windows builds.
 As package manager we use the latest master of [https://github.com/micrsoft/vcpkg vcpkg]
-
+We assume you have Git configured and are able to run commands at the commandline or from PowerShell.
 To be able to build a 64bit Performous we'll have to go through a few simple steps:
 
 1. Download + Install vcpkg:
@@ -201,8 +201,8 @@ To be able to build a 64bit Performous we'll have to go through a few simple ste
 ```cmd
 git clone https://github.com/Microsoft/vcpkg
 cd vcpkg
-call .\bootstrap-vcpkg.bat
-vcpkg integrate install
+.\bootstrap-vcpkg.bat
+.\vcpkg.exe integrate install
 ```
 2. Set some environment variable to configure vcpkg (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable):
 ```
