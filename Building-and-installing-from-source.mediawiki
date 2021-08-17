@@ -227,7 +227,7 @@ VALUE = C:\Users\baklap4\source\repos\performous\pkg-config\bin\pkg-config.exe
 
 6. Clone Performous, open folder with Visual Studio's folder view feature. Tested at VS2019, but should also works at VS2017.
 
-7. Wait for cmake to generate cache
+7. Wait for cmake to generate cache -> The initial generate can take up quite some time: anywhere from 30 minutes to well over 2 hours if running on slower machines. Go grab a cup of coffee.
 
 8. Start a build (ctrl + shift + b) and wait for it to finish
 
