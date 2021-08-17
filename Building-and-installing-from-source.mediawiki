@@ -223,10 +223,6 @@ VALUE = versions
 ```
 KEY = PKG_CONFIG_EXECUTABLE
 VALUE = C:\Users\baklap4\source\repos\performous\pkg-config\bin\pkg-config.exe
-
-KEY = PKG_CONFIG_PATH
-VALUE = C:\Users\baklap4\source\repos\performous\performous-master\out\build\x64-Debug\vcpkg_installed\x64-windows\debug\lib\pkgconfig
-        C:\Users\baklap4\source\repos\performous\performous-master\out\build\x64-Debug\vcpkg_installed\x64-windows\lib\pkgconfig
 ```
 
 6. Clone Performous, open folder with Visual Studio's folder view feature. Tested at VS2019, but should also works at VS2017.
