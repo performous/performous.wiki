@@ -192,6 +192,7 @@ Each come with their own difficulties but are explained in the sections ahead.
 ==== Visual Studio ====
 
 We used Visual Studio Community Edition 2019 to create our native Windows builds.
+You'll need to have the <code>C++ MFC for latest v142 build tools (x86 & x64)</code> component of Visual Studio installed.
 As package manager we use the latest master of [https://github.com/micrsoft/vcpkg vcpkg]
 We assume you have Git configured and are able to run commands at the commandline or from PowerShell.
 To be able to build a 64bit Performous we'll have to go through a few simple steps:
