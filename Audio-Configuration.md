@@ -20,8 +20,8 @@ Some systems running pulse audio needs to be configured to make performous work 
         source: 2 <alsa_input.usb-Nam_Tai_E_E_Products_Ltd._Wireless_Mic__123024859-00.iec958-stereo>  
         source: 2 <alsa_input.usb-Nam_Tai_E_E_Products_Ltd._Wireless_Mic__123024859-00.iec958-stereo>  
         source: 3 <alsa_input.usb-Nam_Tai_E_E_Products_Ltd._Wireless_Mic__123024859-00.iec958-stereo.remapped>  
-7. Configure performous:
-  
+7. Configure performous. Hard to believe but both players and output too is assigned to the same device:
+![Device configuration](https://media.discordapp.net/attachments/883379602414768149/884500683427024937/Performous_5.png)  
   
   
 
