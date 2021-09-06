@@ -21,3 +21,9 @@ Some systems running pulse audio needs to be configured to make performous work 
         source: 2 <alsa_input.usb-Nam_Tai_E_E_Products_Ltd._Wireless_Mic__123024859-00.iec958-stereo>  
         source: 3 <alsa_input.usb-Nam_Tai_E_E_Products_Ltd._Wireless_Mic__123024859-00.iec958-stereo.remapped>  
 7. Configure performous:
+  
+  
+  
+
+***
+Thanks go to glatkobrasno who provides this solution.
