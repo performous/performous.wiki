@@ -1,7 +1,7 @@
 Begriffe:
 
-Song: Song
-Playlist: Abspielliste
-Timeout: Dauer
+* Song: Song  
+* Playlist: Abspielliste  
+* Timeout: Dauer  
 
 
