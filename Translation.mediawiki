@@ -14,7 +14,7 @@
 |-
 | [[Translations (Danish)|Danish (da)]] || style="background-color: #990000;" | 9&nbsp;% || 37 || 64 || 270 || '''371''' || [https://github.com/performous/performous/tree/master/lang/da.po da.po] ||
 |-
-| [[Translations (German)|German (de)]] || style="background-color: #CCEE00;" | 79&nbsp;% || 295 || 4 || 72 || '''371''' || [https://github.com/performous/performous/tree/master/lang/de.po de.po] ||
+| [[Translations (German)|German (de)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/de.po de.po] ||
 |-
 | [[Translations (Spanish)|Spanish (es)]] || style="background-color: #CC9900;" | 70&nbsp;% || 261 || 33 || 77 || '''371''' || [https://github.com/performous/performous/tree/master/lang/es.po es.po] ||
 |-
@@ -42,7 +42,7 @@
 |-
 | [[Translations (Chinese)|Chinese (zh)]] || style="background-color: #CC0000;" | 38&nbsp;% || 142 || 42 || 187 || '''371''' || [https://github.com/performous/performous/tree/master/lang/zh.po zh.po] ||
 |}
-Table last updated: 2021-09-11 00:33:06+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/0b1f9e707fd6b82832ba3a843e26d466017a9bdc 0b1f9e70]</tt> @ 2021-09-11 00:13:29 +0200)
+Table last updated: 2021-09-13 18:07:52+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/f6af6e531f780e6d7bf7d89e424bdb6accb3920f f6af6e53]</tt> @ 2021-09-13 17:58:44 +0200)
 
 = General consistency stuff =
 * ''Ctrl + K'' vs ''Ctrl+K'', ''Enter'' vs ''enter'' vs ''ENTER'', etc
