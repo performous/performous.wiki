@@ -44,6 +44,35 @@
 |}
 Table last updated: 2021-09-13 18:07:52+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/f6af6e531f780e6d7bf7d89e424bdb6accb3920f f6af6e53]</tt> @ 2021-09-13 17:58:44 +0200)
 
+= Translating =
+
+There is a README in the repository folder '''lang''' which contains additional information.  
+
+We recommend using POEdit (http://www.poedit.net/). For Windows, download it from the website. Most Linux distros have it in their repositories.
+
+== Updating existing translations ==
+1. Open the .po file in POEdit.  
+2. Hit the Synchronize to source button in the toolbar.  
+3. Start translating.  
+4. Remember to save.  
+
+== Configuring the Performous XML parser ==
+Sometimes there are new strings in the file '''config/data/schema.xml'''. They must be extracted with the help of the python script '''lang/xml_gettext.py'''. The following steps show how to setup POEdit to use the script:  
+  
+1. Click Edit -> Preferences  
+2. Click the Parsers tab  
+3. Click the New button and fill out the form like this:  
+[[https://media.discordapp.net/attachments/273434633138470913/888926223944802314/Screen_Shot_2021-09-18_at_20.15.02.png?width=620&height=764]]
+       Language: Performous XML  
+       List of extensions: *.xml  
+       Parser command: $SOURCE_ROOT/lang/xml_gettext.py %o %F  
+       An item in keywords list:  
+       An item in input files list: %f  
+       Source code charset:  
+     Where $SOURCE_ROOT is the path to the performous sources root.  
+4. Click Okay
+
+
 = General consistency stuff =
 * ''Ctrl + K'' vs ''Ctrl+K'', ''Enter'' vs ''enter'' vs ''ENTER'', etc
 * ''[START]'' vs ''Start/Enter'', etc
