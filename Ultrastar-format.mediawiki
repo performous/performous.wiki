@@ -3,12 +3,12 @@ Ultrastar format is based on .txt text files.
 An overview over the Ultrastar-Tags implemented in performous can be found [https://github.com/performous/performous/wiki/Ultrastar-.txt-Tags here].
 For an in-depth description of the file-format see [http://thebrickyblog.wordpress.com/2011/01/27/ultrastar-txt-files-in-more-depth/ here].
 
-Performous currently supports the following notes:
-: regular note
-* golden note
-F freestyle note (scored)
-R rap notes (treated as freestyle notes; requires performous-1.2.0)
-G golden rap notes (treated as golden notes; requires performous-1.2.0)
+Performous currently supports the following notes:<br>
+':' regular note<br>
+'*' golden note<br>
+'F' freestyle note (scored)<br>
+'R' rap notes (treated as freestyle notes; requires performous-1.2.0)<br>
+'G' golden rap notes (treated as golden notes; requires performous-1.2.0)
 
 There are several tools available to create songs:
 [https://github.com/performous/composer performous-composer]
