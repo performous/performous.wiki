@@ -10,8 +10,8 @@ Performous currently supports the following notes:<br>
 'R' rap notes (treated as freestyle notes; requires performous-1.2.0)<br>
 'G' golden rap notes (treated as golden notes; requires performous-1.2.0)
 
-There are several tools available to create songs:
-[https://github.com/performous/composer performous-composer]
-[https://github.com/UltraStar-Deluxe/UltraStar-Creator UltraStar-Creator]
+There are several tools available to create songs:<br>
+[https://github.com/performous/composer performous-composer]<br>
+[https://github.com/UltraStar-Deluxe/UltraStar-Creator UltraStar-Creator]<br>
 An old collection of tools can also be accessed through the [https://web.archive.org/web/20080923230001/http://ultrastardeluxe.xtremeweb-hosting.net/wiki/doku.php?id=tools:creation web-archive]. Many of which are however not available anymore.
 
