@@ -202,9 +202,11 @@ To be able to build a 64bit Performous we'll have to go through a few simple ste
 ```cmd
 git clone https://github.com/Microsoft/vcpkg
 cd vcpkg
+git checkout 8c092e5cb6c275906758f0b5b54dde4ce6afaaa0 # latest version can be found under the key builtin-baseline at: [https://github.com/performous/performous/blob/master/vcpkg.json]
 .\bootstrap-vcpkg.bat
 .\vcpkg.exe integrate install
 ```
+
 2. Set some environment variable to configure vcpkg (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable):
 ```
 KEY = VCPKG_ROOT
