@@ -16,6 +16,12 @@ This disables optimizations and makes Performous run somewhat slower. Debugging 
 
 First make sure that Performous is not in full screen mode because otherwise you will not be able to Alt+Tab away from it once it gets frozen by the debugger. By default Performous runs in a window but if you have changed the setting, start Performous without debugger, hit Alt+Enter to switch into windowed mode and then hit Ctrl+S in configuration to save the setting.
 
+== Configure performous root path ==
+
+If performous is executed it needs to find various files. One can configure the path by the environment variable PERFORMOUS_ROOT. For example in bash:
+
+  build$ PERFORMOUS_ROOT=/usr/share/games/performous/ ./performous
+
 == Run with gdb ==
 
  gdb performous
