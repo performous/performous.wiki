@@ -22,6 +22,10 @@ If performous is executed it needs to find various files. One can configure the 
 
   build$ PERFORMOUS_ROOT=/usr/share/games/performous/ ./performous
 
+If the configuration is extended and one want to test it the path must reference the local git repository. For example: If the build directory is on the same level as the performous (git repository):
+
+  build$ PERFORMOUS_ROOT=../performous/ ./performous
+
 == Run with gdb ==
 
  gdb performous
