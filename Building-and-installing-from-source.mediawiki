@@ -191,7 +191,7 @@ Each come with their own difficulties but are explained in the sections ahead.
 
 ==== Visual Studio ====
 
-We used Visual Studio Community Edition 2019 to create our native Windows builds.
+We used Visual Studio Community Edition 2022 to create our native Windows builds.
 You'll need to have the <code>C++ MFC for latest v142 build tools (x86 & x64)</code> component of Visual Studio installed.
 As package manager we use the latest master of [https://github.com/micrsoft/vcpkg vcpkg]
 We assume you have Git configured and are able to run commands at the commandline or from PowerShell.
@@ -202,7 +202,7 @@ To be able to build a 64bit Performous we'll have to go through a few simple ste
 ```cmd
 git clone https://github.com/Microsoft/vcpkg
 cd vcpkg
-git checkout 8c092e5cb6c275906758f0b5b54dde4ce6afaaa0 # latest version can be found under the key builtin-baseline at: [https://github.com/performous/performous/blob/master/vcpkg.json]
+git checkout af2287382b1991dbdcb7e5112d236f3323b9dd7a # latest version can be found under the key builtin-baseline at: [https://github.com/performous/performous/blob/master/vcpkg.json]
 .\bootstrap-vcpkg.bat
 .\vcpkg.exe integrate install
 ```
