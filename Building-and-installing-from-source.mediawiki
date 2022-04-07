@@ -172,12 +172,19 @@ and also these, in ~/.macports/macports.conf (largely they're the same things as
 
 === macOS with Homebrew ===
 
-Building with Homebrew is easier than with MacPorts. However, creation of a software bundle from a Homebrew-build fails, so you will need to run Performous from console.
+Building with Homebrew is easier than with MacPorts. 
 
- brew install boost cmake ffmpeg help2man icu4c portaudio portmidi \
-    opencv libepoxy librsvg libxml++3 sdl2
+```sh
+brew install boost cmake ffmpeg@4 help2man icu4c portaudio portmidi opencv libepoxy librsvg libxml++3 sdl2 dylibbundler asio fftw glm
+brew link ffmpeg@4
+```
 
 Then follow the usual Performous build instructions. No special flags are required and you can do make install without sudo.
+
+You can also generate a Mac App and dmg with:
+```sh
+chmod +x ./performous-app-build.sh && ./performous-app-build.sh
+```
 
 === Windows ===
 
