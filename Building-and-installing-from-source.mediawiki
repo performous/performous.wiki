@@ -355,6 +355,7 @@ meson uninstall -C build.gcc
 Note: At present time, the build scripts have not been tested with MSVC.
 
 ==== Building an AppImage (Experimental) ====
+Note: It is highly recommended to build the AppImage on the oldest LTS supported version of Ubuntu. The version of Ubuntu that is used to build the AppImage must also match the target dependencies being pulled in to the AppImage, for example having the host machine running Ubuntu Focal while pulling in dependencies from the Ubuntu Focal deb repo. You will need all of the development packages needed to build Performous on the host machine as well.  
 
 To build an [https://appimage.org/ AppImage] for performous, do the following:
 
@@ -362,13 +363,17 @@ To build an [https://appimage.org/ AppImage] for performous, do the following:
 
 2. Setup, compile and install performous into an AppDir folder, using a modified prefix:
 ``` 
-meson setup --prefix=/usr build.gcc -Dusewebcam=true -Dusewebserver=true -Dusemididrum=true
-meson compile -C build.gcc
-DESTDIR=./AppDir meson install -C build.gcc
+# Set The performous version
+export PACKAGE_VERSION="<Insert Version Here>"
+sed -i s/@@VERSION@@/${PACKAGE_VERSION}/ AppImageBuilder.yml
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DENABLE_WEBSERVER=ON -DENABLE_WEBCAM=ON -DPERFORMOUS_VERSION=$PACKAGE_VERSION ..
+make -j$(nproc) install DESTDIR=../AppDir
+cd ..
 ```
 
 3. Build the AppImage from the AppDir, using the recipe provided for performous, which contains all needed dependencies:
 ```
 appimage-builder --recipe AppImageBuilder.yml --skip-test
 ```
-Note that it is highly recommended to build the AppImage on the oldest LTS supported version of Ubuntu.
