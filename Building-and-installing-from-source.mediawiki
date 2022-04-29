@@ -314,46 +314,6 @@ There are also graphical interfaces for CMake, e.g. cmake-qt-gui on Ubuntu. Runn
 
 Before installing vo "make install", modify CMAKE_INSTALL_PREFIX if you don't want it installed in /usr/local/.
 
-==== Meson Build (Experimental) ====
-
-Experimental support is available for the [https://mesonbuild.com/ Meson build system].
-
-Instructions to build and install the application:
-
-```
-meson setup build.gcc
-meson compile -C build.gcc
-meson install -C build.gcc
-```
-
-Building with [https://clang.llvm.org/ clang] is achieved with:
-
-```
-CC=clang CXX=clang++ meson setup build.clang
-...
-```
-
-The following arguments are supported: usewebcam, usemididrum and usewebcam
-By default, meson build the application without support for the above.  To enable support, use:
-```
-meson setup build.gcc -Dusewebserver=true -Dusemididrum=true -Dusewebcam=true
-...
-```
-
-By default, the build is debug optimized (e.g., compiled with the options -g and -O2). 
-To build a "release" type application, optimized at -O3 level and without debug symbols, use:
-```
-meson setup --buildtype=release build.gcc
-...
-```
-
-Finally, the uninstall target can be used to remove all previously installed files:
-```
-meson uninstall -C build.gcc
-```
-
-Note: At present time, the build scripts have not been tested with MSVC.
-
 ==== Building an AppImage (Experimental) ====
 Note: It is highly recommended to build the AppImage on the oldest LTS supported version of Ubuntu. The version of Ubuntu that is used to build the AppImage must also match the target dependencies being pulled in to the AppImage, for example having the host machine running Ubuntu Focal while pulling in dependencies from the Ubuntu Focal deb repo. You will need all of the development packages needed to build Performous on the host machine as well.  
 
