@@ -32,6 +32,7 @@
 * [[Sourcecode basic outline]]
 * [[Translation]]
 * [[Debugging]]
+* [[Testing]]
 * [[Coding Style]]
 * [[Development Model]]
 * [[Release Process]]
