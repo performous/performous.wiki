@@ -18,5 +18,9 @@ Usually not every developer has all by Performous supported platforms for compil
 
 Developers should do so if they want to test compatibility between OS'ses.
 
+# Artifacts
 
+Also if not all builds are successful one can download the artifacts of the successful parts. Go the the actions and select a workflow run. At the bottom of this page all available artifacts are listed and can be downloaded.
+
+This enables you to download only selected platforms.
 
