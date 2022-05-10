@@ -9,7 +9,7 @@ The developers will add labels to the PR's if it's in need of testing.
 
 Usually not every developer has all by Performous supported platforms for compiling and testing available. But developers can use the CI for compiling the sources on all platforms.
 
-1. Create a PR as _Draft Pull Request_
+1. Create a PR as _Draft Pull Request_, set yourself as assignee and add label: _In Progress_
 2. Every push will start the CI.
 3. Once your feature is finished youre free to download any of the produced binaries, unzip it and run it.
 4. If the PR is ready for testing add the label: _needs testing_
