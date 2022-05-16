@@ -1,7 +1,0 @@
-To make songs without backgrounds/videos look nicer, Performous can use random background images. You can put images into following locations:
-* <code>~/.local/share/games/performous/backgrounds/</code> (*nix)
-* <code>INSTALL_DIR/backgrounds/</code> (e.g. /usr/share/games/performous/ on *nix and C:\Program Files\Performous on Windows)
-* <code>C:\Users\<USERNAME>\AppData\Roaming\performous\backgrounds</code> (on Windows)
-<!-- TODO: Add info about adding DATADIRs into config.xml -->
-
-Supported formats: <code>svg, png, jpeg</code>
