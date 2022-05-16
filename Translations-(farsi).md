@@ -2,12 +2,10 @@
 
 برای اجرای بازی به زبان فارسی در لینوکس، دستور زیر را در ترمینال وارد کنید
 
-<tt> LC_ALL=fa_IR.utf8 performous </tt>
+`LC_ALL=fa_IR.utf8 performous`
 
 در صورت داشتن مشکل برای اجرای بازی به زبان فارسی مشکل خود را به یکی از طرق زیر مطرح کنید:
 
-در کانال IRC زیر مطرح کنید:
-
-[http://webchat.freenode.net/?channels=#performous]
+در کانال [Discord](https://discord.gg/NS3m3ad) زیر مطرح کنید
 
 
