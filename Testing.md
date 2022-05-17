@@ -18,7 +18,7 @@ Usually not every developer has all by Performous supported platforms for compil
 
 Developers should do so if they want to test compatibility between OS'ses.
 
-**Not everyone has the permission to set labels. In this case ask for help on discord.**
+**Not everyone has the permission to set labels. In this case ask for help on [discord](https://discord.gg/NS3m3ad).**
 
 # Artifacts
 
