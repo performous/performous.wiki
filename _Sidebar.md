@@ -30,6 +30,7 @@
 * [[Developing]]
 * [[Code Walkthrough]]
 * [[Sourcecode basic outline]]
+* [[Building and installing from source]]
 * [[Translation]]
 * [[Debugging]]
 * [[Testing]]
