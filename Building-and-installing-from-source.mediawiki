@@ -35,7 +35,9 @@ Gettext (localization), Help2Man (UNIX manual pages), OpenCV (webcam support) an
                    libglm-dev \
                    libboost-all-dev \
                    nlohmann-json3-dev \
-                   libaubio-dev
+                   libaubio-dev \
+                   libfmt-dev
+
 
 
 ==== With MIDI Drum Support ====
