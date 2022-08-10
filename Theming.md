@@ -440,3 +440,6 @@ out the following:
 [igtavdp-it]: http://tavmjong.free.fr/INKSCAPE/MANUAL_v14/html_it/index.html
 [roytorley]: https://roy-torley.github.io/Inkscape_Tutorial/Inkscape_Tutorial_Contents.html
 [57ad2fc]: https://github.com/performous/performous/tree/57ad2fc71f625a432f5e82b15bcf44081a29e8f8
+
+# Other online resources
+* https://maketext.io/
