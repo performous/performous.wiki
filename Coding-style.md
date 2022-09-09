@@ -3,17 +3,10 @@
 Use good C++ style. No C strings (char*), atoi or other things you may have
 become familiar with when coding "C/C++".
 
-We are using the new C++11 standard but since the compiler still lacks some of the features, we try to be careful not to use any new features not supported by recent versions of GCC, Clang and MSVC. The compiler support is actually very good but you will quickly run into trouble with the new library additions.
+We are using the C++17 standard but since the compiler may lack some of the features, we try to be careful not to use any new features not supported by recent versions of GCC, Clang and MSVC. The compiler support is actually very good but you will quickly run into trouble with the new library additions.
 
 We do not use delete, delete[] or new[] and we avoid using "new". Instead,
-standard library containers are used when arrays are needed and
-Boost.ptr_containers (e.g. boost::ptr_vector) are used when containers of
-non-movable or polymorphic objects (i.e. something that you need to allocate
-with new) need to be stored. Additionally, boost::scoped_ptr is similarly used
-when there is only one object. All these Boost tools automatically call delete
-on their contents once done, so we can avoid having to do that manually.
-
-(no more memory leaks, yay)
+standard library containers and smart pointers are used when necessary.
 
 We use references instead of pointers whenever possible. Resources are always
 managed by RAII (see http://www.hackcraft.net/raii/ ). We generally avoid
