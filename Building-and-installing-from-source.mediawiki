@@ -226,15 +226,20 @@ To be able to build a 64bit Performous we'll have to go through a few simple ste
 ```cmd
 git clone https://github.com/Microsoft/vcpkg
 cd vcpkg
-git checkout af2287382b1991dbdcb7e5112d236f3323b9dd7a # latest version can be found under the key builtin-baseline at: [https://github.com/performous/performous/blob/master/vcpkg.json]
+git checkout master
+git pull
 .\bootstrap-vcpkg.bat
 .\vcpkg.exe integrate install
+.\vcpkg.exe install aubio boost-iostreams boost-locale boost-program-options boost-system cairo cpprestsdk ffmpeg fftw3 fmt fontconfig gdk-pixbuf gettext glibmm glm gtest icu libepoxy librsvg libsigcpp libxml2 libxmlpp nlohmann-json openblas opencv openssl pango portaudio portmidi pthreads sdl2
 ```
 
 2. Set some environment variable to configure vcpkg (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable):
 ```
 KEY = VCPKG_ROOT
 VALUE = C:\Users\baklap4\source\repos\performous\vcpkg
+
+KEY = VCPKG_DEFAULT_TRIPLET
+VALUE = x64-windows
 
 KEY = VCPKG_FEATURE_FLAGS
 VALUE = versions
@@ -253,9 +258,9 @@ KEY = PKG_CONFIG_EXECUTABLE
 VALUE = C:\Users\baklap4\source\repos\performous\pkg-config\bin\pkg-config.exe
 ```
 
-6. Clone Performous (<code>git clone https://github.com/performous/performous.git</code>), open folder with Visual Studio's folder view feature. Tested at VS2019, but should also works at VS2017.
+6. Clone Performous (<code>git clone https://github.com/performous/performous.git</code>), open folder with Visual Studio's folder view feature. Tested at VS2022, but should also works with VS2019 and VS2017.
 
-7. Wait for cmake to generate cache -> The initial generate can take up quite some time: anywhere from 30 minutes to well over 2 hours if running on slower machines. Go grab a cup of coffee.
+7. Wait for cmake to generate cache
 
 8. Start a build (ctrl + shift + b) and wait for it to finish
 
