@@ -2,7 +2,7 @@ Git is a distributed revision control system. Unlike Subversion and
 others, there is no main-repository. Every developer has an equivalent 
 copy of the projects source code and its history.
 
-== Getting started ==
+## Getting started
 
 Most probably you figured the clone part out by yourself:
 
@@ -17,7 +17,7 @@ If this is the first time you are using Git, be also sure to set your name and e
 
 <code>$ git config --global user.email "myemail@example.com"</code>
 
-== Hacking ==
+## Hacking
 
 To update your working copy do a simple:
 
@@ -64,7 +64,7 @@ your local repository.
 If you are not sure what you should do next, git status usually provides
 some good suggestions.
 
-== Sharing ==
+## Sharing
 
 When you become a developer of performous, you'll probably already have
 a clone of the performous repository. To be able to push, you need to
@@ -77,7 +77,7 @@ To push your changes into the internet simply do:
 
 <code>$ git push</code>
 
-== Branching ==
+## Branching
 
 Doing development happens usually on private branches, only existing in 
 your own repository and invisible to others. You can create a new branch 
@@ -110,14 +110,14 @@ can destroy **your local** repository):
 <code>$ git rebase master</code>
 
 In other words, the command above will make your local branch look as if you just had branched from master, then made your changes on top of that.
-If you want a more detailed explanation of what rebasing does (compared to merging) the following article might provide the light you look for: [http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/ git merge vs git rebase]
+If you want a more detailed explanation of what rebasing does (compared to merging) the following article might provide the light you look for: [git merge vs git rebase](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)
 
-== Tricks ==
+## Tricks
 
 If you have already learned the basics of Git, you may find the following
 things useful.
 
-=== Stash ===
+### Stash
 
 If you e.g. need to do a hot-fix or switch branch, but you are in a middle
 of some hacking you don't want to commit just yet, you can use stash to
@@ -132,7 +132,7 @@ When you are ready to continue, just type:
 If you want to keep the stuff in the stash, use 'apply' instead of 'pop'.
 You can have multiple things stashed away at once.
 
-=== Bisect ===
+### Bisect
 
 If you find a bug and don't know when it was introduced, git bisect is handy.
 It will give you commits to test using binary search, allowing for a quick
@@ -152,7 +152,7 @@ When the search is ready, you get the first dirty commit and it shouldn't be too
 
 <code>$ git bisect reset</code>
 
-=== Cherry-pick ===
+### Cherry-pick
 
 If you e.g. committed to a wrong branch and don't want to merge the whole
 branch, you can cherry-pick (merge) just the one commit:
