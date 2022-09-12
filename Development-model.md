@@ -1,9 +1,9 @@
 Development model: (adding a new feature)
 
-# Make things work (with minimal functionality)
-# Clean up the code (trying to minimize the amount of code)
-# Add functionality
-# Repeat from step 2 until the feature is done
+1. Make things work (with minimal functionality)
+2. Clean up the code (trying to minimize the amount of code)
+3. Add functionality
+4. Repeat from step 2 until the feature is done
 
 Each step includes the necessary testing to make sure that the code works. At
 least one git commit should be done for each step. Atomic commits are preferred.
