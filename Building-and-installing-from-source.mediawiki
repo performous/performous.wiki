@@ -192,7 +192,7 @@ and also these, in ~/.macports/macports.conf (largely they're the same things as
 Building with Homebrew is easier than with MacPorts. 
 
 ```sh
-brew install boost cmake ffmpeg@4 help2man icu4c portaudio portmidi opencv libepoxy librsvg libxml++3 sdl2 dylibbundler asio fftw glm
+brew install boost cmake ffmpeg@4 help2man icu4c portaudio portmidi opencv libepoxy librsvg libxml++3 sdl2 dylibbundler asio fftw glm nlohmann-json
 brew link ffmpeg@4
 ```
 
