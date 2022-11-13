@@ -57,6 +57,8 @@ create a link from one of Performous' dir to your real song folder.
 
 You can add your songs in the GUI via the main menu: "Settings" -> "Audio Paths". Then navigate to a folder you want to add and select "add path". Paths can be removed in a similar manner.
 
+Folders may also be added via less direct methods, as per below.
+
 ### Option 1
 
 Give song folders as command line arguments.
