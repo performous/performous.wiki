@@ -52,7 +52,7 @@ We recommend using POEdit (http://www.poedit.net/). For Windows, download it fro
 
 == Updating existing translations ==
 # Open the .po file in POEdit.
-# Hit the Synchronize to source button in the toolbar.
+# Hit the <tt>Synchronize to source</tt> button in the toolbar.
 # Start translating.  
 # Remember to save.  
 
