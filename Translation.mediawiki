@@ -10,39 +10,39 @@
 |-
 |                                                '''%''' || '''Translated''' || '''Fuzzy''' || '''Untranslated''' || '''Total'''
 |-
-| [[Translations (Asturian)|Asturian (ast)]] || style="background-color: #CC0000;" | 26&nbsp;% || 99 || 30 || 242 || '''371''' || [https://github.com/performous/performous/tree/master/lang/ast.po ast.po] ||
+| [[Translations (Asturian)|Asturian (ast)]] || style="background-color: #CC0000;" | 26&nbsp;% || 99 || 30 || 242 || '''371''' || [https://github.com/performous/performous/tree/master/lang/ast.po ast.po] || 
 |-
-| [[Translations (Danish)|Danish (da)]] || style="background-color: #990000;" | 9&nbsp;% || 37 || 64 || 270 || '''371''' || [https://github.com/performous/performous/tree/master/lang/da.po da.po] ||
+| [[Translations (Danish)|Danish (da)]] || style="background-color: #990000;" | 9&nbsp;% || 37 || 64 || 270 || '''371''' || [https://github.com/performous/performous/tree/master/lang/da.po da.po] || 
 |-
-| [[Translations (German)|German (de)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/de.po de.po] ||
+| [[Translations (German)|German (de)]] || style="background-color: #00FF00;" | 99&nbsp;% || 392 || 2 || 0 || '''394''' || [https://github.com/performous/performous/tree/master/lang/de.po de.po] || 
 |-
-| [[Translations (Spanish)|Spanish (es)]] || style="background-color: #CC9900;" | 70&nbsp;% || 261 || 33 || 77 || '''371''' || [https://github.com/performous/performous/tree/master/lang/es.po es.po] ||
+| [[Translations (Spanish)|Spanish (es)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/es.po es.po] || 
 |-
 | [[Translations (Persian)|Persian (fa)]] || style="background-color: #CC9900;" | 60&nbsp;% || 224 || 26 || 121 || '''371''' || [https://github.com/performous/performous/tree/master/lang/fa.po fa.po] || work in progress...
 |-
-| [[Translations (Finnish)|Finnish (fi)]] || style="background-color: #CC9900;" | 62&nbsp;% || 232 || 26 || 113 || '''371''' || [https://github.com/performous/performous/tree/master/lang/fi.po fi.po] ||
+| [[Translations (Finnish)|Finnish (fi)]] || style="background-color: #CC9900;" | 62&nbsp;% || 232 || 26 || 113 || '''371''' || [https://github.com/performous/performous/tree/master/lang/fi.po fi.po] || 
 |-
-| [[Translations (French)|French (fr)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/fr.po fr.po] ||
+| [[Translations (French)|French (fr)]] || style="background-color: #00FF00;" | 99&nbsp;% || 370 || 1 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/fr.po fr.po] || 
 |-
-| [[Translations (Hungarian)|Hungarian (hu)]] || style="background-color: #CC9900;" | 57&nbsp;% || 215 || 25 || 131 || '''371''' || [https://github.com/performous/performous/tree/master/lang/hu.po hu.po] ||
+| [[Translations (Hungarian)|Hungarian (hu)]] || style="background-color: #CC9900;" | 57&nbsp;% || 215 || 25 || 131 || '''371''' || [https://github.com/performous/performous/tree/master/lang/hu.po hu.po] || 
 |-
-| [[Translations (Italian)|Italian (it)]] || style="background-color: #CC0000;" | 39&nbsp;% || 146 || 42 || 183 || '''371''' || [https://github.com/performous/performous/tree/master/lang/it.po it.po] ||
+| [[Translations (Italian)|Italian (it)]] || style="background-color: #CCEE00;" | 94&nbsp;% || 352 || 1 || 18 || '''371''' || [https://github.com/performous/performous/tree/master/lang/it.po it.po] || 
 |-
 | [[Translations (Japanese)|Japanese (ja)]] || style="background-color: #CC0000;" | 39&nbsp;% || 148 || 25 || 198 || '''371''' || [https://github.com/performous/performous/tree/master/lang/ja.po ja.po] || Translations not ready for release.
 |-
-| [[Translations (Dutch)|Dutch (nl)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/nl.po nl.po] ||
+| [[Translations (Dutch)|Dutch (nl)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 393 || 0 || 0 || '''393''' || [https://github.com/performous/performous/tree/master/lang/nl.po nl.po] || 
 |-
-| [[Translations (Polish)|Polish (pl)]] || style="background-color: #CC9900;" | 63&nbsp;% || 234 || 26 || 111 || '''371''' || [https://github.com/performous/performous/tree/master/lang/pl.po pl.po] ||
+| [[Translations (Polish)|Polish (pl)]] || style="background-color: #CC9900;" | 63&nbsp;% || 234 || 26 || 111 || '''371''' || [https://github.com/performous/performous/tree/master/lang/pl.po pl.po] || 
 |-
-| [[Translations (Portuguese)|Portuguese (pt_BR)]] || style="background-color: #CC0000;" | 41&nbsp;% || 153 || 41 || 177 || '''371''' || [https://github.com/performous/performous/tree/master/lang/pt_BR.po pt_BR.po] ||
+| [[Translations (Portuguese)|Portuguese (pt_BR)]] || style="background-color: #CC0000;" | 41&nbsp;% || 153 || 41 || 177 || '''371''' || [https://github.com/performous/performous/tree/master/lang/pt_BR.po pt_BR.po] || 
 |-
-| [[Translations (Slovak)|Slovak (sk)]] || style="background-color: #CCEE00;" | 93&nbsp;% || 347 || 5 || 19 || '''371''' || [https://github.com/performous/performous/tree/master/lang/sk.po sk.po] ||
+| [[Translations (Slovak)|Slovak (sk)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 371 || 0 || 0 || '''371''' || [https://github.com/performous/performous/tree/master/lang/sk.po sk.po] || 
 |-
-| [[Translations (Swedish)|Swedish (sv)]] || style="background-color: #CC0000;" | 38&nbsp;% || 142 || 40 || 189 || '''371''' || [https://github.com/performous/performous/tree/master/lang/sv.po sv.po] ||
+| [[Translations (Swedish)|Swedish (sv)]] || style="background-color: #CC0000;" | 38&nbsp;% || 142 || 40 || 189 || '''371''' || [https://github.com/performous/performous/tree/master/lang/sv.po sv.po] || 
 |-
-| [[Translations (Chinese)|Chinese (zh)]] || style="background-color: #CC0000;" | 38&nbsp;% || 142 || 42 || 187 || '''371''' || [https://github.com/performous/performous/tree/master/lang/zh.po zh.po] ||
+| [[Translations (Chinese)|Chinese (zh)]] || style="background-color: #CC0000;" | 38&nbsp;% || 142 || 42 || 187 || '''371''' || [https://github.com/performous/performous/tree/master/lang/zh.po zh.po] || 
 |}
-Table last updated: 2021-09-13 18:07:52+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/f6af6e531f780e6d7bf7d89e424bdb6accb3920f f6af6e53]</tt> @ 2021-09-13 17:58:44 +0200)
+Table last updated: 2023-05-09 11:59:25-04:00 (based on git commit <tt>[https://github.com/performous/performous/commit/19b9b8fabd54d5e55fde1c259f2dc9c851ac4020 19b9b8fa]</tt> @ 2023-04-24 21:19:35 +0200)
 
 = Translating =
 
