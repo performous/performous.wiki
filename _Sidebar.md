@@ -7,8 +7,9 @@
 * [[Keys]]
 * [[Gameplay]]
 * Tools
-  * [[Composer]]
-  * [[SingStar ripper]]
+  * [[Composer]] (Performous)
+  * [[SingStar ripper]] (Performous)
+  * [[Separation tools]]
 
 # Documentation
 * [[Troubleshooting]]
