@@ -31,14 +31,14 @@ deactivate
 ```
 
 ## Splitting a track with `spleeter`
-Spleeter can split tracks into differing levels of `stems`, or separate audio tracks split from the source. [More information can be found in the REAMDE for the project.](https://github.com/deezer/spleeter). To separate vocals and all other instruments and effects, run a 2 stem split:  
+Spleeter can split tracks into differing levels of `stems`, or separate audio tracks split from the source. [More information can be found in the REAMDE for the project.](https://github.com/deezer/spleeter). To separate vocals from all other instruments and effects, run a 2 stem split:  
 ```sh
 cd spleeter/
 
 ## Activate the virtualenv to access the spleeter installation
 . bin/activate
 
-## Run the split, creating the output folder where the stems will be sotred
+## Run the split, creating the output folder where the stems will be stored
 spleeter separate -p spleeter:2stems -o output/ <Your_Song_File_Name.mp3/flac/m4v/etc>
 
 ## Deactivate the virtualenv and get your regular environment back when you're done
