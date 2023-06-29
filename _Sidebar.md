@@ -10,6 +10,7 @@
   * [[Composer]] (Performous)
   * [[SingStar ripper]] (Performous)
   * [[Separation tools]]
+  * [[Song creating tools]]
 
 # Documentation
 * [[Troubleshooting]]
