@@ -27,7 +27,8 @@
 |-
 | [[Translations (Italian)|Italian (it)]] || style="background-color: #CCEE00;" | 87&nbsp;% || 348 || 11 || 41 || '''400''' || [https://github.com/performous/performous/tree/master/lang/it.po it.po] ||
 |-
-| [[Translations (Japanese)|Japanese (ja)]] || style="background-color: #CC0000;" | 36&nbsp;% || 146 || 34 || 220 || '''400''' || [https://github.com/performous/performous/tree/master/lang/ja.po ja.po] || Translations not ready for release.|-
+| [[Translations (Japanese)|Japanese (ja)]] || style="background-color: #CC0000;" | 36&nbsp;% || 146 || 34 || 220 || '''400''' || [https://github.com/performous/performous/tree/master/lang/ja.po ja.po] || Translations not ready for release.
+|-
 | [[Translations (Dutch)|Dutch (nl)]] || style="background-color: #00FF00; font-weight: bold;" | 100&nbsp;% || 400 || 0 || 0 || '''400''' || [https://github.com/performous/performous/tree/master/lang/nl.po nl.po] ||
 |-
 | [[Translations (Polish)|Polish (pl)]] || style="background-color: #CC9900;" | 58&nbsp;% || 232 || 34 || 134 || '''400''' || [https://github.com/performous/performous/tree/master/lang/pl.po pl.po] ||
@@ -40,7 +41,7 @@
 |-
 | [[Translations (Chinese)|Chinese (zh)]] || style="background-color: #CC0000;" | 35&nbsp;% || 140 || 50 || 210 || '''400''' || [https://github.com/performous/performous/tree/master/lang/zh.po zh.po] ||
 |}
-Table last updated: 2023-08-06 14:51:18+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/0be83408583db3a4e74c483dc6b08d66a231f581 0be83408]</tt> @ 2023-08-06 14:50:48 +0200)
+Table last updated: 2023-08-07 14:43:18+02:00 (based on git commit <tt>[https://github.com/performous/performous/commit/e10f1272c99db258c380a98531ee7f4a0eff6ebe e10f1272]</tt> @ 2023-08-07 14:42:30 +0200)
 = Translating =
 
 There is a README in the repository folder '''lang''' which contains additional information.  
