@@ -1,3 +1,6 @@
+
+![performous-web-ui2](https://github.com/performous/performous/assets/63517874/a5a1df5b-d3a2-4bef-b338-72ce6b2768ec)
+
 ### Compiling the webserver branch
 For the webserver branch you need `cpp-netlib`, installing `cpp-netlib` is as easy as copying the "boost" folder from the `cpp-netlib` archive to `/usr/include` (when using MXE place it in `/where/mxe/is/installed/usr/i686-W64-mingw32.shared/include`).
 Note that `cpp-netlib 0.10` needs `boost 1.54` to work and `cpp-netlib 0.11` needs `boost 1.57` and `libssl-dev` to work!
