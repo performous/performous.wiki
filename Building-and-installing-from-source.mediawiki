@@ -234,7 +234,7 @@ git checkout master
 git pull
 .\bootstrap-vcpkg.bat
 .\vcpkg.exe integrate install
-.\vcpkg.exe install aubio boost-iostreams boost-locale boost-program-options boost-system cairo cpprestsdk ffmpeg fftw3 fmt fontconfig gdk-pixbuf gettext glibmm glm gtest icu libepoxy librsvg libsigcpp libxml2 libxmlpp nlohmann-json openblas opencv openssl pango portaudio portmidi pthreads sdl2
+.\vcpkg.exe install aubio boost-asio boost-iostreams boost-locale boost-program-options boost-system cairo cpprestsdk ffmpeg fftw3 fmt fontconfig gdk-pixbuf gettext glibmm glm gtest icu libepoxy librsvg libsigcpp libxml2 libxmlpp nlohmann-json openblas opencv openssl pango portaudio portmidi pthreads sdl2
 ```
 
 2. Set some environment variable to configure vcpkg (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable):
