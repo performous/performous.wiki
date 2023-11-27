@@ -1,0 +1,1 @@
+Did you found what you're looking for? If you still got questions. Look into ❔[FAQ](https://www.open-music-games.org/help/frequently-asked-questions) or go to 💬[help desk](https://discord.gg/tNEXZw2QJX) of Vocaluxe & Co Community on Discord.
