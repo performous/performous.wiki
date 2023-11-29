@@ -248,7 +248,7 @@ VALUE = x64-windows
 KEY = VCPKG_FEATURE_FLAGS
 VALUE = versions
 ```
-3. Download [https://jztkft.dl.sourceforge.net/project/pkgconfiglite/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip pkg-config]
+3. Download [https://jztkft.dl.sourceforge.net/project/pkgconfiglite/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip pkg-config] or [https://sourceforge.net/projects/pkgconfiglite/files/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip/download here]
 
 4. Extract your zip next to the vcpkg folder so you'll get a structure like this:
 ```
