@@ -27,3 +27,15 @@ Some systems running pulse audio needs to be configured to make performous work 
 
 ***
 Thanks go to glatkobrasno who provides this solution.
+
+# Windows
+## Singstar microphones
+If you have the original Singstar microphones and you want to use both simultaneous follow the instructions.
+1. Open Systemcontrol
+2. Select Hardware and Sound
+3. Select Audiodevices
+4. Switch to tab Recording where you get a list of devices
+5. Select the device (for example "Wireless Mic #123456789)
+6. Click the button Properties
+7. Now switch to tab Advanced
+8. In section Default Format select "2 Channel, 16 Bit, 48000 Hz"
