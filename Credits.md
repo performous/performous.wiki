@@ -8,7 +8,7 @@ Big ups for your time and open source spirit! Keep contributing or re-join and m
 ### 📊 Production
 
 #### Project Leader
-* Arjan Speiard ("Asgard Sings") (2018-today)
+* Arjan Speiard ("Asgard Sings") (2015-today)
 * In progress
 
 #### Project Management
