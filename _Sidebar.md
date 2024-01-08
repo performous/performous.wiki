@@ -1,4 +1,4 @@
-# Getting Started
+# 👋🏻 Getting Started
 * Download & Install
   * [[Binaries|http://performous.org/download]]
   * [[From Source|Building and installing from source]]
@@ -12,7 +12,7 @@
   * [[Separation tools]]
   * [[Song creating tools]]
 
-# Documentation
+# 📚 Documentation
 * [[Troubleshooting]]
 * [[Audio Configuration]]
 * [[Audio equipment guide]]
@@ -28,7 +28,7 @@
 * [[Theming]]
 * [[Ultrastar .txt Tags]]
 
-# Development
+# ⚙️ Development
 * [[Developing]]
 * [[Code Walkthrough]]
 * [[Sourcecode basic outline]]
