@@ -248,27 +248,30 @@ VALUE = x64-windows
 KEY = VCPKG_FEATURE_FLAGS
 VALUE = versions
 ```
-3. Download [https://jztkft.dl.sourceforge.net/project/pkgconfiglite/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip pkg-config] or [https://sourceforge.net/projects/pkgconfiglite/files/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip/download here]
 
-4. Extract your zip next to the vcpkg folder so you'll get a structure like this:
+3. Important for Visual Studios use of the CMakePresets.json settings instead Visual Studios own is the following configuration. Open the "Options" dialog -> CMake -> General -> CMake configuration file. Select "Never use CMake Presets".  
+
+4. Download [https://jztkft.dl.sourceforge.net/project/pkgconfiglite/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip pkg-config] or [https://sourceforge.net/projects/pkgconfiglite/files/0.28-1/pkg-config-lite-0.28-1_bin-win32.zip/download here]
+
+5. Extract your zip next to the vcpkg folder so you'll get a structure like this:
 ```
 <root>
   |_>vcpkg/
   |_>pkg-config/
 ```
-5. Setup some environment variables to configure pkgconfig (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable)
+6. Setup some environment variables to configure pkgconfig (Windows Button + R -> sysdm.cpl -> go to "Advanced" tab -> "Environment variables" -> New Uservariable)
 ```
 KEY = PKG_CONFIG_EXECUTABLE
 VALUE = C:\Users\baklap4\source\repos\performous\pkg-config\bin\pkg-config.exe
 ```
 
-6. Clone Performous (<code>git clone https://github.com/performous/performous.git</code>), open folder with Visual Studio's folder view feature. Tested at VS2022, but should also works with VS2019 and VS2017.
+7. Clone Performous (<code>git clone https://github.com/performous/performous.git</code>), open folder with Visual Studio's folder view feature. Tested at VS2022, but should also works with VS2019 and VS2017.
 
-7. Wait for cmake to generate cache
+8. Wait for cmake to generate cache
 
-8. Start a build (ctrl + shift + b) and wait for it to finish
+9. Start a build (ctrl + shift + b) and wait for it to finish
 
-9. Start playing and debugging the game.
+10. Start playing and debugging the game.
 
 ==== Cross-compilation ====
 
