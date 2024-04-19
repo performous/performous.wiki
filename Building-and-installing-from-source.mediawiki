@@ -227,7 +227,7 @@ To be able to build a 64bit Performous we'll have to go through a few simple ste
 
 1. Download + Install vcpkg:
 
-* determine correct vcpkg revision by checking [https://github.com/performous/performous/blob/master/.github/workflows/windows.yml#L45 .github/workflows/windows.yml], look for the step that uses the Lord-Kamina/vcpkg-action@update_cache action
+* determine the correct vcpkg revision by checking [https://github.com/performous/performous/blob/master/.github/workflows/windows.yml#L45 .github/workflows/windows.yml], look for the step that uses the Lord-Kamina/vcpkg-action@update_cache action and copy the value of the "revision" variable
 
 ```cmd
 git clone https://github.com/Microsoft/vcpkg
