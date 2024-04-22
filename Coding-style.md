@@ -60,7 +60,21 @@ Some Doxygen comments may seem trivial in code but you have to remember that in 
 
 ## Whitespace and formatting
 
-Indentation is one tab character per a pair of {}. Long lines that are
+* Indentation is one tab character per a pair of {}. 
+* Long lines that are split over several use one indent. 
+* Labels (public/private, case/default) are one level "higher" than they should (i.e. one less tab).
+* if-/else-blocks start with a { at the same line and continues with the next line.
+
+Do not try to align anything with the next/previous line of code. Maintaining
+the alignment wastes time and it also easily breaks with Emacs (which cannot
+understand that it should not convert those spaces that you used for alignment
+into tab characters).
+
+Deprecated in 2024:
+
+In 2024 we decided to use only "normal" indents and drop the "small indents".
+
+> Indentation is one tab character per a pair of {}. Long lines that are
 split over several use "small indent" of two spaces. Labels (public/private,
 case/default) are one level "higher" than they should (i.e. one less tab).
 Do not try to align anything with the next/previous line of code. Maintaining
@@ -82,9 +96,8 @@ The C++11 for-each loop should be used whenever possible:
 
 ## Conditional statements
 
-We prefer short and simple code. E.g. if (foo) bar(); is easiest to read when it
-is all on one line, so don't make it three or four lines long by adding braces,
-no matter what your Java professor said (he is simply wrong).
+We prefer short and simple code. E.g. if (foo) bar(); is easiest to read and debug when it
+is on separate lines.
 
 When you can, use "if" with return, break, continue and throw to handle
 conditional situations instead of using if-elses. This makes the code much
