@@ -26,11 +26,15 @@ Include files usually assume certain macros to be defined before they are includ
 
 No copyright declarations of any kind are used in source code files. Such information belongs to docs/License.txt, should it matter.
 
+Use one header (or .hh/.cc pair) per struct/class.
+
+Put the implementation into the .cc-file. Put template code beneath the class/struct-declaration.
+
 ## Code comments
 
-Write more comments than we do!
+Write comments only where needed! Don't comment things that are obvious.
 
-Describe the intention, larger logical blocks of code and the external behavior of functions, but do not duplicate your C++ in English.
+If something is difficult to read and understand or works unexpected think twice if this could be made simpler. Often writing a new function with a descriptive name is better than writing a comment.
 
 Source code files should be documented with the following Doxygen comment structure (note: Doxygen comments use three slashes)
 
