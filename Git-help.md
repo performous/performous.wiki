@@ -112,6 +112,18 @@ can destroy **your local** repository):
 In other words, the command above will make your local branch look as if you just had branched from master, then made your changes on top of that.
 If you want a more detailed explanation of what rebasing does (compared to merging) the following article might provide the light you look for: [git merge vs git rebase](http://www.jarrodspillers.com/2009/08/19/git-merge-vs-git-rebase-avoiding-rebase-hell/)
 
+### Upstream
+
+Working with github you often has to sync your local master branch with the upsteam master branch.
+
+<code>
+$ git fetch upstream
+$ git merge upstream/master
+$ git push
+</code>
+
+Now you should do a rebase onto master for all your pending feature branches.
+
 ## Tricks
 
 If you have already learned the basics of Git, you may find the following
