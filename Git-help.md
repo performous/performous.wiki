@@ -117,10 +117,11 @@ If you want a more detailed explanation of what rebasing does (compared to mergi
 Working with github you often has to sync your local master branch with the upsteam master branch.
 
 <code>
+$ git switch master
 $ git fetch upstream
 $ git merge upstream/master
 $ git push
-</code>
+</code><br>
 
 Now you should do a rebase onto master for all your pending feature branches.
 
