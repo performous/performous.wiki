@@ -118,7 +118,7 @@ Working with github you often has to sync your local master branch with the upst
 
 <code>
 $ git switch master
-$ git fetch upstream
+$ git fetch upstream # requires 'git remote add upstream git@github.com:performous/performous.git'
 $ git merge upstream/master
 $ git push
 </code><br>
