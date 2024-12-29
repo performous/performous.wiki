@@ -171,3 +171,16 @@ If you e.g. committed to a wrong branch and don't want to merge the whole
 branch, you can cherry-pick (merge) just the one commit:
 
 <code>$ git cherry-pick <commit-hash></code>
+
+### Rebase explained
+So for starters;
+With rebasing you put your changes on top of another branch, this ensures that you will always test with the latest version
+You can easily rebase with <code>git fetch origin</code> & <code>git rebase -i origin/master</code>. This rebases your changes upon remote master. The <code>-i</code> is for interactive mode. This opens up an editor where you can pick different modes per commit. The ones im using most: <code>fixup</code>, <code>pick</code>, <code>drop</code>
+
+<code>Fixup</code>: squashes the current commit into the previous one and removes the current commit.
+<code>Pick</code>: keeps the commit
+<code>Drop</code>: drops the commit
+
+You can also reorder commits by moving the entire line to another line
+
+If merge conflicts occcur, solve them in your favorite editor
